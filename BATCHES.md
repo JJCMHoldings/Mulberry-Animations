@@ -896,3 +896,50 @@ Reviewed 50 symbols from `cut_,_to.svg` through `dessert.svg`. Animated 17 and l
 - `desiring_lady.svg`
 - `desiring_man.svg`
 - `desk.svg`
+
+## Batch 20
+
+Reviewed 50 symbols from `dessert_menu.svg` through `dolphin.svg`. Animated 10 and left 40 still.
+
+### Left still
+
+- `dessert_menu.svg`
+- `dial_,_to.svg`
+- `diamond.svg`
+- `dice_,_to.svg`
+- `dictionary.svg`
+- `die_,_to.svg`
+- `dig_2_,_to.svg`
+- `dining_table.svg`
+- `dinner.svg`
+- `dinner_2_people.svg`
+- `dinner_3_people.svg`
+- `dinner_lady_1a.svg`
+- `dinner_lady_1b.svg`
+- `dinner_time.svg`
+- `dinner_time_1.svg`
+- `dip_food_,_to.svg`
+- `dirty.svg`
+- `dirty_dishes.svg`
+- `disabled_sign.svg`
+- `disabled_toilet.svg`
+- `dish.svg`
+- `dish_cloth.svg`
+- `dish_partitioned.svg`
+- `dishes.svg`
+- `dishwasher.svg`
+- `dishwasher_powder.svg`
+- `dive_,_to.svg`
+- `divide.svg`
+- `doctor_1a.svg`
+- `doctor_1b.svg`
+- `doctor_2a.svg`
+- `doctor_2b.svg`
+- `dog_basket.svg`
+- `dog_bed.svg`
+- `dog_biscuits.svg`
+- `dog_chew.svg`
+- `dog_food.svg`
+- `dog_kennel.svg`
+- `doidy_cup.svg`
+- `doll.svg`

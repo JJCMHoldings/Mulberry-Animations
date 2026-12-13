@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-193 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+203 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -15,6 +15,12 @@ For native apps, [layers.json](layers.json) contains the base and moving SVGs wi
 ## Categories
 
 Browse [all animation folders](symbols/) by [Mulberry English categories](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/scripts/data/symbol-info.csv). Each folder appears when its first animation is added.
+
+### [Animal Activity Grooming](symbols/Animal%20Activity%20Grooming/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Dog coat](symbols/Animal%20Activity%20Grooming/dog_coat.svg) | [Dog coat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dog_coat.svg) | The animal moves forward. |
 
 ### [Animal Birds](symbols/Animal%20Birds/)
 
@@ -38,6 +44,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Beak](symbols/Animal%20Features/beak.svg) | [Beak](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beak.svg) | The arrow points down at the beak. |
+
+### [Animal Fish and Marine mammals](symbols/Animal%20Fish%20and%20Marine%20mammals/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Dolphin](symbols/Animal%20Fish%20and%20Marine%20mammals/dolphin.svg) | [Dolphin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dolphin.svg) | The dolphin leaps upward. |
 
 ### [Animal Habitat](symbols/Animal%20Habitat/)
 
@@ -65,6 +77,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Chipmunk 3](symbols/Animal%20Mammal/chipmunk_3.svg) | [Chipmunk 3](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chipmunk_3.svg) | The chipmunk hops. |
 | [Cow](symbols/Animal%20Mammal/cow.svg) | [Cow](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cow.svg) | The cow moves left. |
 | [Deer](symbols/Animal%20Mammal/deer.svg) | [Deer](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/deer.svg) | The deer moves left. |
+| [Dog](symbols/Animal%20Mammal/dog.svg) | [Dog](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dog.svg) | The animal moves forward. |
 
 ### [Animal Reptiles and Amphibians](symbols/Animal%20Reptiles%20and%20Amphibians/)
 
@@ -247,6 +260,13 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Delicious drink](symbols/Food%20Feeding%20and%20eating/delicious_drink.svg) | [Delicious drink](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/delicious_drink.svg) | The heart lifts beside the face. |
 | [Delicious food](symbols/Food%20Feeding%20and%20eating/delicious_food.svg) | [Delicious food](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/delicious_food.svg) | The heart lifts beside the face. |
+| [Dinner hot](symbols/Food%20Feeding%20and%20eating/dinner_hot.svg) | [Dinner hot](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dinner_hot.svg) | Steam rises. |
+
+### [Food Meals and snacks](symbols/Food%20Meals%20and%20snacks/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Dinner cold](symbols/Food%20Meals%20and%20snacks/dinner_cold.svg) | [Dinner cold](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dinner_cold.svg) | The snowflake fades and returns. |
 
 ### [Food Sweets and desserts](symbols/Food%20Sweets%20and%20desserts/)
 
@@ -302,6 +322,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Bubbles blow](symbols/Leisure%20Toys/bubbles_blow.svg) | [Bubbles blow](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bubbles_blow.svg) | The bubbles float upward. |
 | [Bus](symbols/Leisure%20Toys/bus.svg) | [Bus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bus.svg) | The bus drives right. |
 | [Car toy](symbols/Leisure%20Toys/car_toy.svg) | [Car toy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/car_toy.svg) | The car drives right. |
+| [Dinosaur](symbols/Leisure%20Toys/dinosaur.svg) | [Dinosaur](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dinosaur.svg) | The dinosaur moves forward. |
 
 ### [Music Instrument](symbols/Music%20Instrument/)
 
@@ -331,6 +352,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Angry man](symbols/People%20Feelings/angry_man.svg) | [Angry man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/angry_man.svg) | The head shakes briefly. |
 | [Confused lady](symbols/People%20Feelings/confused_lady.svg) | [Confused lady](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/confused_lady.svg) | The head tilts in puzzlement. |
 | [Confused man](symbols/People%20Feelings/confused_man.svg) | [Confused man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/confused_man.svg) | The head tilts in puzzlement. |
+| [Disgusted lady](symbols/People%20Feelings/disgusted_lady.svg) | [Disgusted lady](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/disgusted_lady.svg) | The head shakes in disgust. |
+| [Disgusted man](symbols/People%20Feelings/disgusted_man.svg) | [Disgusted man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/disgusted_man.svg) | The head shakes in disgust. |
 
 ### [People Profession](symbols/People%20Profession/)
 
@@ -387,6 +410,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Boccia](symbols/Sport/boccia.svg) | [Boccia](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/boccia.svg) | The ball travels away from the player. |
 | [Cricket](symbols/Sport/cricket.svg) | [Cricket](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cricket.svg) | The ball moves away from the bat. |
 | [Cycle](symbols/Sport/cycle_,_to.svg) | [Cycle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cycle_,_to.svg) | The cyclist rides forward. |
+| [Dive 2](symbols/Sport/dive_2_,_to.svg) | [Dive 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dive_2_,_to.svg) | The diver drops downward. |
 
 ### [Sport Accessories](symbols/Sport%20Accessories/)
 
@@ -460,6 +484,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Dance 3](symbols/Verb/dance_3_,_to.svg) | [Dance 3](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dance_3_,_to.svg) | The dancers sway together. |
 | [Daydream](symbols/Verb/daydream_,_to.svg) | [Daydream](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/daydream_,_to.svg) | The thought bubble fades and returns. |
 | [Deliver 2](symbols/Verb/deliver_2_,_to.svg) | [Deliver 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/deliver_2_,_to.svg) | The person carries the parcel forward. |
+| [Dig](symbols/Verb/dig_,_to.svg) | [Dig](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dig_,_to.svg) | The person rocks forward with the spade. |
 | [Go](symbols/Verb/go_,_to.svg) | [Go](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_,_to.svg) | The arrow moves forward. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 

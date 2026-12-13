@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-47 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+55 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -16,6 +16,12 @@ For native apps, [layers.json](layers.json) contains the base and moving SVGs wi
 
 Browse [all animation folders](symbols/) by [Mulberry English categories](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/scripts/data/symbol-info.csv). Each folder appears when its first animation is added.
 
+### [Animal Features](symbols/Animal%20Features/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Beak](symbols/Animal%20Features/beak.svg) | [Beak](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beak.svg) | The arrow points down at the beak. |
+
 ### [Animal Habitat](symbols/Animal%20Habitat/)
 
 | Symbol | Original | Change |
@@ -30,12 +36,20 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Antelope](symbols/Animal%20Mammal/antelope.svg) | [Antelope](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/antelope.svg) | The animal moves left. |
 | [Badger](symbols/Animal%20Mammal/badger.svg) | [Badger](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/badger.svg) | The badger moves left. |
 | [Badger 2](symbols/Animal%20Mammal/badger_2.svg) | [Badger 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/badger_2.svg) | The badger moves left. |
+| [Bat](symbols/Animal%20Mammal/bat.svg) | [Bat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bat.svg) | The bat flies upward. |
+| [Bear](symbols/Animal%20Mammal/bear.svg) | [Bear](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bear.svg) | The bear moves forward. |
 
 ### [Animal Spiders and Insects](symbols/Animal%20Spiders%20and%20Insects/)
 
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Ant](symbols/Animal%20Spiders%20and%20Insects/ant.svg) | [Ant](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ant.svg) | The ant crawls forward. |
+
+### [Celebration Item](symbols/Celebration%20Item/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Balloon](symbols/Celebration%20Item/balloon.svg) | [Balloon](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/balloon.svg) | The balloon rises. |
 
 ### [Communication Conversation](symbols/Communication%20Conversation/)
 
@@ -97,6 +111,19 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Acne spots](symbols/Healthcare%20Medical%20conditions/acne_spots.svg) | [Acne spots](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/acne_spots.svg) | The spots fade and return. |
 | [Back ache](symbols/Healthcare%20Medical%20conditions/back_ache.svg) | [Back ache](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/back_ache.svg) | The pain marks fade and return. |
 
+### [Holiday and travel](symbols/Holiday%20and%20travel/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Beach](symbols/Holiday%20and%20travel/beach.svg) | [Beach](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beach.svg) | The rays dim and brighten. |
+
+### [Leisure Toys](symbols/Leisure%20Toys/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Ball](symbols/Leisure%20Toys/ball.svg) | [Ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ball.svg) | The ball bounces twice. |
+| [Ball beach](symbols/Leisure%20Toys/ball_beach.svg) | [Ball beach](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ball_beach.svg) | The ball bounces twice. |
+
 ### [Number Activity](symbols/Number%20Activity/)
 
 | Symbol | Original | Change |
@@ -145,6 +172,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Aerobics dance](symbols/Sport/aerobics_dance.svg) | [Aerobics dance](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/aerobics_dance.svg) | The dancer shifts from side to side. |
 | [Badminton](symbols/Sport/badminton.svg) | [Badminton](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/badminton.svg) | The shuttlecock drops toward the racket. |
+
+### [Sport Accessories](symbols/Sport%20Accessories/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Basketball ball](symbols/Sport%20Accessories/basketball_ball.svg) | [Basketball ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/basketball_ball.svg) | The ball bounces twice. |
 
 ### [Transport Air](symbols/Transport%20Air/)
 

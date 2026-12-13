@@ -73,3 +73,52 @@ Reviewed 50 symbols from `archery_target.svg` through `baked_beans.svg`. Animate
 - `bagel_2.svg`
 - `bake_,_to.svg`
 - `baked_beans.svg`
+
+## Batch 03
+
+Reviewed 50 symbols from `baked_beans_2.svg` through `bear.svg`. Animated 8 and left 42 still.
+
+### Left still
+
+- `baked_beans_2.svg`
+- `baker_1a.svg`
+- `baker_1b.svg`
+- `baker_2a.svg`
+- `baker_2b.svg`
+- `baking_powder.svg`
+- `baking_tray.svg`
+- `ball_pool.svg`
+- `banana.svg`
+- `banana_bunch.svg`
+- `bank.svg`
+- `bank_card.svg`
+- `banquet_buffet.svg`
+- `bap.svg`
+- `barbeque.svg`
+- `barbeque_,_to.svg`
+- `base_rock.svg`
+- `baseball_base.svg`
+- `baseball_bat.svg`
+- `baseball_game.svg`
+- `baseball_glove.svg`
+- `baseball_player.svg`
+- `basket.svg`
+- `basket_2.svg`
+- `basketball.svg`
+- `basketball_game.svg`
+- `bath.svg`
+- `bath_animal_,_to.svg`
+- `bath_mat.svg`
+- `bathe_,_to.svg`
+- `battery_1.svg`
+- `battery_1a.svg`
+- `battery_2.svg`
+- `battery_2a.svg`
+- `beach_bag.svg`
+- `beach_towel.svg`
+- `beads.svg`
+- `beaker_1.svg`
+- `beaker_2.svg`
+- `beanbag.svg`
+- `beans_on_toast.svg`
+- `beansprouts.svg`

@@ -1136,3 +1136,7 @@ Reviewed 50 symbols from `fire_engine.svg` through `flag_Belgium.svg`. Animated 
 - `five.svg`
 - `five_dots.svg`
 - `flag_Ajman_Dubia_-_UAE.svg`
+
+## Batch 26
+
+Reviewed 50 symbols from `flag_Belize.svg` through `flag_Finland.svg`. Animated 50 and left 0 still.

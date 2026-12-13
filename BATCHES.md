@@ -491,3 +491,47 @@ Reviewed 50 symbols from `chimpanzee.svg` through `cleaner_1a.svg`. Animated 11 
 - `clean_shoes_,_to.svg`
 - `clean_window_,_to.svg`
 - `cleaner_1a.svg`
+
+## Batch 12
+
+Reviewed 50 symbols from `cleaner_1b.svg` through `comb_animal_,_to.svg`. Animated 13 and left 37 still.
+
+### Left still
+
+- `cleaner_1b.svg`
+- `cleaner_2a.svg`
+- `cleaner_2b.svg`
+- `cleaner_spray.svg`
+- `cleaning_box.svg`
+- `climbing_wall.svg`
+- `clingfilm.svg`
+- `clip_nails_,_to.svg`
+- `clipboard.svg`
+- `clock_radio.svg`
+- `close_,_to.svg`
+- `close_door_,_to.svg`
+- `closed_shop.svg`
+- `clothes_extra_large.svg`
+- `clothes_female.svg`
+- `clothes_generic.svg`
+- `clothes_hanger.svg`
+- `clothes_male.svg`
+- `clothes_neat.svg`
+- `clothes_peg.svg`
+- `clover.svg`
+- `coat.svg`
+- `coated_spoon.svg`
+- `coconut.svg`
+- `coffee.svg`
+- `coffee_instant.svg`
+- `coffee_maker.svg`
+- `coffee_table.svg`
+- `colander.svg`
+- `collar_1.svg`
+- `collar_pet.svg`
+- `collect_,_to.svg`
+- `colour.svg`
+- `coloured_paper.svg`
+- `colouring_book.svg`
+- `comb.svg`
+- `comb_animal_,_to.svg`

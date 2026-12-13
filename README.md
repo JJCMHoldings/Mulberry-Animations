@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-142 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+155 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -24,6 +24,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Budgie](symbols/Animal%20Birds/budgie.svg) | [Budgie](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/budgie.svg) | The budgie rocks gently. |
 | [Chick](symbols/Animal%20Birds/chick.svg) | [Chick](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chick.svg) | The bird hops. |
 | [Chicken live](symbols/Animal%20Birds/chicken_live.svg) | [Chicken live](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chicken_live.svg) | The bird hops. |
+| [Cockatiel](symbols/Animal%20Birds/cockatiel.svg) | [Cockatiel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cockatiel.svg) | The bird hops. |
+| [Cockerel](symbols/Animal%20Birds/cockerel.svg) | [Cockerel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cockerel.svg) | The bird hops. |
 
 ### [Animal Features](symbols/Animal%20Features/)
 
@@ -149,6 +151,16 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Between](symbols/Descriptive%20Position/between.svg) | [Between](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/between.svg) | The dotted square shifts between the two boxes. |
 | [Bottom](symbols/Descriptive%20Position/bottom.svg) | [Bottom](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bottom.svg) | The arrow rises back toward the dotted box. |
 | [Bottom 2](symbols/Descriptive%20Position/bottom_2.svg) | [Bottom 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bottom_2.svg) | The arrow moves left toward the bottom box. |
+| [Close to](symbols/Descriptive%20Position/close_to.svg) | [Close to](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/close_to.svg) | The dotted square moves away and then returns close to the box. |
+| [Closed](symbols/Descriptive%20Position/closed.svg) | [Closed](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/closed.svg) | The arrow dips toward the dotted line. |
+
+### [Descriptive Quantity](symbols/Descriptive%20Quantity/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Clothes large](symbols/Descriptive%20Quantity/clothes_large.svg) | [Clothes large](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clothes_large.svg) | The arrow rises and dips toward the large shirt. |
+| [Clothes medium](symbols/Descriptive%20Quantity/clothes_medium.svg) | [Clothes medium](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clothes_medium.svg) | The arrow rises and dips toward the medium shirt. |
+| [Clothes small](symbols/Descriptive%20Quantity/clothes_small.svg) | [Clothes small](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clothes_small.svg) | The arrow rises and dips toward the small shirt. |
 
 ### [Descriptive State](symbols/Descriptive%20State/)
 
@@ -180,6 +192,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Cctv](symbols/Electrical%20Media/cctv.svg) | [Cctv](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cctv.svg) | The camera tilts on its mount. |
+
+### [Environment Weather](symbols/Environment%20Weather/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Cloudy](symbols/Environment%20Weather/cloudy.svg) | [Cloudy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cloudy.svg) | The clouds drift across. |
 
 ### [Healthcare Body parts](symbols/Healthcare%20Body%20parts/)
 
@@ -294,6 +312,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Bowling ball](symbols/Sport%20Accessories/bowling_ball.svg) | [Bowling ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bowling_ball.svg) | The bowling ball spins. |
 | [Bowling gutter](symbols/Sport%20Accessories/bowling_gutter.svg) | [Bowling gutter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bowling_gutter.svg) | The arrow moves back and then toward the pins. |
 | [Bowling strike](symbols/Sport%20Accessories/bowling_strike.svg) | [Bowling strike](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bowling_strike.svg) | The pins tumble around the ball. |
+| [Climbing rock](symbols/Sport%20Accessories/climbing_rock.svg) | [Climbing rock](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climbing_rock.svg) | The climber moves up. |
 
 ### [Transport Air](symbols/Transport%20Air/)
 
@@ -313,6 +332,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Car transporter](symbols/Transport%20Road/car_transporter.svg) | [Car transporter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/car_transporter.svg) | The truck moves forward. |
 | [Caravan](symbols/Transport%20Road/caravan.svg) | [Caravan](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/caravan.svg) | The caravan rolls to the right. |
 | [Cart](symbols/Transport%20Road/cart.svg) | [Cart](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cart.svg) | The cart rolls left. |
+| [Coach](symbols/Transport%20Road/coach.svg) | [Coach](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/coach.svg) | The coach drives forward. |
 
 ### [Transport Water](symbols/Transport%20Water/)
 
@@ -339,6 +359,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Change mind](symbols/Verb/change_mind_,_to.svg) | [Change mind](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/change_mind_,_to.svg) | The thought bubble fades and returns. |
 | [Change weather](symbols/Verb/change_weather_,_to.svg) | [Change weather](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/change_weather_,_to.svg) | The raindrops fall below the clouds. |
 | [Chase](symbols/Verb/chase_,_to.svg) | [Chase](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chase_,_to.svg) | The runners move left together. |
+| [Climb down](symbols/Verb/climb_down_,_to.svg) | [Climb down](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climb_down_,_to.svg) | The climber moves down. |
+| [Climb tree](symbols/Verb/climb_tree_,_to.svg) | [Climb tree](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climb_tree_,_to.svg) | The climber moves up. |
+| [Climb up](symbols/Verb/climb_up_,_to.svg) | [Climb up](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climb_up_,_to.svg) | The climber moves up. |
 | [Go](symbols/Verb/go_,_to.svg) | [Go](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_,_to.svg) | The arrow moves forward. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 

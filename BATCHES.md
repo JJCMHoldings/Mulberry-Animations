@@ -2780,3 +2780,27 @@ Reviewed 50 symbols from `wheelchair_and_switch_mount.svg` through `wrapping_pap
 - `worksheet.svg`
 - `wrap_,_to.svg`
 - `wrapping_paper.svg`
+
+## Batch 69
+
+Reviewed 31 symbols from `wrench.svg` through `zoom_,_to.svg`. Animated 14 and left 17 still.
+
+### Left still
+
+- `wrinkled.svg`
+- `write_cheque_,_to.svg`
+- `write_letter_,_to.svg`
+- `X.svg`
+- `x_-_lower_case.svg`
+- `xray.svg`
+- `xylophone.svg`
+- `Y.svg`
+- `y_-_lower_case.svg`
+- `yawn_,_to.svg`
+- `yellow.svg`
+- `yogurt.svg`
+- `yorkshire_pudding.svg`
+- `Z.svg`
+- `z_-_lower_case.svg`
+- `zebra_crossing.svg`
+- `Zero.svg`

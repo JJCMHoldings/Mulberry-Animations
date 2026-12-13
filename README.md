@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-667 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+686 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -68,6 +68,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Fish koi carp](symbols/Animal%20Fish%20and%20Marine%20mammals/fish_koi_carp.svg) | [Fish koi carp](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fish_koi_carp.svg) | The fish swims left. |
 | [Fish tropical](symbols/Animal%20Fish%20and%20Marine%20mammals/fish_tropical.svg) | [Fish tropical](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fish_tropical.svg) | The fish swims left. |
 | [Goldfish](symbols/Animal%20Fish%20and%20Marine%20mammals/goldfish.svg) | [Goldfish](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/goldfish.svg) | The goldfish swims left. |
+| [Killer whale](symbols/Animal%20Fish%20and%20Marine%20mammals/killer_whale.svg) | [Killer whale](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/killer_whale.svg) | The orca leaps. |
 
 ### [Animal Habitat](symbols/Animal%20Habitat/)
 
@@ -110,6 +111,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Hippopotamus](symbols/Animal%20Mammal/hippopotamus.svg) | [Hippopotamus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hippopotamus.svg) | The hippo moves forward. |
 | [Horse](symbols/Animal%20Mammal/horse.svg) | [Horse](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/horse.svg) | The horse moves forward. |
 | [Kangaroo](symbols/Animal%20Mammal/kangaroo.svg) | [Kangaroo](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kangaroo.svg) | The kangaroo hops. |
+| [Lamb 2](symbols/Animal%20Mammal/lamb_2.svg) | [Lamb 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lamb_2.svg) | The lamb moves forward. |
 
 ### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
 
@@ -155,6 +157,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Broom](symbols/Building%20Contents/broom.svg) | [Broom](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/broom.svg) | The broom sweeps from side to side. |
 | [Chandelier](symbols/Building%20Contents/chandelier.svg) | [Chandelier](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chandelier.svg) | The chandelier swings from its hanging point. |
 | [Iron](symbols/Building%20Contents/iron.svg) | [Iron](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/iron.svg) | The iron slides left. |
+| [Lampshade](symbols/Building%20Contents/lampshade.svg) | [Lampshade](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lampshade.svg) | The lampshade sways. |
+| [Lampshade 2](symbols/Building%20Contents/lampshade_2.svg) | [Lampshade 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lampshade_2.svg) | The arrow points toward the shade. |
 
 ### [Building Furniture](symbols/Building%20Furniture/)
 
@@ -548,6 +552,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Finished](symbols/Descriptive%20Direction/finish.svg) | [Finish](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/finish.svg) | The arrow reaches its destination. |
 | [Forward](symbols/Descriptive%20Direction/forward.svg) | [Forward](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/forward.svg) | The arrow moves forward. |
 | [Forwards](symbols/Descriptive%20Direction/forwards.svg) | [Forwards](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/forwards.svg) | The arrow moves forward. |
+| [Left](symbols/Descriptive%20Direction/left.svg) | [Left](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/left.svg) | The arrow moves left. |
 
 ### [Descriptive Position](symbols/Descriptive%20Position/)
 
@@ -569,6 +574,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [First 2](symbols/Descriptive%20Position/first_2.svg) | [First 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/first_2.svg) | The arrow dips toward the first runner. |
 | [Highest](symbols/Descriptive%20Position/highest.svg) | [Highest](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/highest.svg) | The dotted square rises above the others. |
 | [In](symbols/Descriptive%20Position/in.svg) | [In](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/in.svg) | The arrow dips into the box. |
+| [Last](symbols/Descriptive%20Position/last.svg) | [Last](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/last.svg) | The arrow dips toward the last square. |
+| [Last 2](symbols/Descriptive%20Position/last_2.svg) | [Last 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/last_2.svg) | The arrow points to the last runner. |
 
 ### [Descriptive Quantity](symbols/Descriptive%20Quantity/)
 
@@ -590,6 +597,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Heavy](symbols/Descriptive%20Quantity/heavy.svg) | [Heavy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/heavy.svg) | The dotted weight moves down. |
 | [Hot](symbols/Descriptive%20Quantity/hot.svg) | [Hot](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hot.svg) | The heat waves rise. |
 | [How many](symbols/Descriptive%20Quantity/how_many.svg) | [How many](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/how_many.svg) | The question mark fades and returns. |
+| [Large](symbols/Descriptive%20Quantity/large.svg) | [Large](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/large.svg) | The arrow dips toward the selected square. |
 
 ### [Descriptive Shape](symbols/Descriptive%20Shape/)
 
@@ -624,6 +632,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Date](symbols/Descriptive%20Time/date.svg) | [Date](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/date.svg) | The sun brightens. |
 | [Day](symbols/Descriptive%20Time/day.svg) | [Day](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/day.svg) | The sun brightens above the horizon. |
 | [Future](symbols/Descriptive%20Time/future.svg) | [Future](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/future.svg) | The arrow moves forward from the clock. |
+| [Last month](symbols/Descriptive%20Time/last_month.svg) | [Last month](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/last_month.svg) | The arrow turns toward the previous calendar. |
 
 ### [Drink Containers and measures](symbols/Drink%20Containers%20and%20measures/)
 
@@ -748,6 +757,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Heart](symbols/Healthcare%20Body%20parts/heart.svg) | [Heart](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/heart.svg) | The heart pulses upward twice. |
 | [Heel](symbols/Healthcare%20Body%20parts/heel.svg) | [Heel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/heel.svg) | The arrow points toward the heel. |
 | [Hips](symbols/Healthcare%20Body%20parts/hips.svg) | [Hips](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hips.svg) | The arrows draw attention to both hips. |
+| [Knee](symbols/Healthcare%20Body%20parts/knee.svg) | [Knee](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/knee.svg) | The arrow points toward the knee. |
+| [Left hand](symbols/Healthcare%20Body%20parts/left_hand.svg) | [Left hand](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/left_hand.svg) | The arrow points to the left hand. |
 
 ### [Healthcare Grooming activities](symbols/Healthcare%20Grooming%20activities/)
 
@@ -796,6 +807,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Dinosaur](symbols/Leisure%20Toys/dinosaur.svg) | [Dinosaur](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dinosaur.svg) | The dinosaur moves forward. |
 | [Drumsticks](symbols/Leisure%20Toys/drumsticks.svg) | [Drumsticks](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drumsticks.svg) | The drumsticks lift. |
 | [Jack in box](symbols/Leisure%20Toys/jack_in_box.svg) | [Jack in box](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jack_in_box.svg) | The figure appears above the open box. |
+| [Kite](symbols/Leisure%20Toys/kite.svg) | [Kite](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kite.svg) | The kite drifts right. |
+| [Koosh ball](symbols/Leisure%20Toys/koosh_ball.svg) | [Koosh ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/koosh_ball.svg) | The ball swings on its cord. |
 
 ### [Music Instrument](symbols/Music%20Instrument/)
 
@@ -833,6 +846,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Excited man](symbols/People%20Feelings/excited_man.svg) | [Excited man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/excited_man.svg) | The face lifts with excitement. |
 | [Happy lady](symbols/People%20Feelings/happy_lady.svg) | [Happy lady](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/happy_lady.svg) | The smiling face lifts. |
 | [Happy man](symbols/People%20Feelings/happy_man.svg) | [Happy man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/happy_man.svg) | The smiling face lifts. |
+| [Laughing lady](symbols/People%20Feelings/laughing_lady.svg) | [Laughing lady](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/laughing_lady.svg) | The face bobs with laughter. |
+| [Laughing man](symbols/People%20Feelings/laughing_man.svg) | [Laughing man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/laughing_man.svg) | The face bobs with laughter. |
 
 ### [People Profession](symbols/People%20Profession/)
 
@@ -855,6 +870,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Daisy](symbols/Plants%20and%20Trees/daisy.svg) | [Daisy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/daisy.svg) | The flower sways. |
 | [Flower](symbols/Plants%20and%20Trees/flower.svg) | [Flower](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flower.svg) | The flower sways. |
 | [Ground](symbols/Plants%20and%20Trees/ground.svg) | [Ground](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ground.svg) | The arrow dips toward the ground. |
+| [Leaf](symbols/Plants%20and%20Trees/leaf.svg) | [Leaf](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/leaf.svg) | The leaf sways. |
+| [Leaves](symbols/Plants%20and%20Trees/leaves.svg) | [Leaves](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/leaves.svg) | The leaves sway. |
 
 ### [Religion Festival](symbols/Religion%20Festival/)
 
@@ -915,6 +932,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Climbing rock](symbols/Sport%20Accessories/climbing_rock.svg) | [Climbing rock](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climbing_rock.svg) | The climber moves up. |
 | [Cricket ball](symbols/Sport%20Accessories/cricket_ball.svg) | [Cricket ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cricket_ball.svg) | The cricket ball spins. |
 | [Football](symbols/Sport%20Accessories/football.svg) | [Football](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football.svg) | The football turns once. |
+
+### [Tools Garden](symbols/Tools%20Garden/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Lawnmower](symbols/Tools%20Garden/lawnmower.svg) | [Lawnmower](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lawnmower.svg) | The mower moves forward. |
 
 ### [Tools Workshop](symbols/Tools%20Workshop/)
 
@@ -1014,6 +1037,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Jump](symbols/Verb/jump_,_to.svg) | [Jump](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jump_,_to.svg) | The person jumps and lands. |
 | [Jump 2](symbols/Verb/jump_2_,_to.svg) | [Jump 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jump_2_,_to.svg) | The person jumps and lands. |
 | [Kick ball](symbols/Verb/kick_ball_,_to.svg) | [Kick ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kick_ball_,_to.svg) | The ball moves away from the foot. |
+| [Knock](symbols/Verb/knock_,_to.svg) | [Knock](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/knock_,_to.svg) | The fist moves toward the door. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)

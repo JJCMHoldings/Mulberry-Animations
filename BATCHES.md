@@ -1499,3 +1499,41 @@ Reviewed 50 symbols from `J.svg` through `kick_person_,_to.svg`. Animated 16 and
 - `key_2.svg`
 - `keyboard_electric.svg`
 - `kick_person_,_to.svg`
+
+## Batch 39
+
+Reviewed 50 symbols from `kick_swimming_,_to.svg` through `leg.svg`. Animated 19 and left 31 still.
+
+### Left still
+
+- `kick_swimming_,_to.svg`
+- `kidneys.svg`
+- `kill_,_to.svg`
+- `kiwi.svg`
+- `knickers.svg`
+- `knife.svg`
+- `knife_adapted.svg`
+- `knife_adapted_2.svg`
+- `knit_,_to.svg`
+- `knock_down_,_to.svg`
+- `koala.svg`
+- `L.svg`
+- `l_-_lower_case.svg`
+- `labels.svg`
+- `ladies_toilet.svg`
+- `ladle.svg`
+- `lady_-_face.svg`
+- `lager.svg`
+- `lamb.svg`
+- `lamp.svg`
+- `lantern.svg`
+- `lantern_2.svg`
+- `laptop.svg`
+- `lasagne.svg`
+- `Last_Supper.svg`
+- `laundry_basket.svg`
+- `lava_lamp.svg`
+- `lead.svg`
+- `leek.svg`
+- `left_click.svg`
+- `leg.svg`

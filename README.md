@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-651 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+667 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -109,12 +109,14 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Hedgehog](symbols/Animal%20Mammal/hedgehog.svg) | [Hedgehog](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hedgehog.svg) | The hedgehog moves forward. |
 | [Hippopotamus](symbols/Animal%20Mammal/hippopotamus.svg) | [Hippopotamus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hippopotamus.svg) | The hippo moves forward. |
 | [Horse](symbols/Animal%20Mammal/horse.svg) | [Horse](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/horse.svg) | The horse moves forward. |
+| [Kangaroo](symbols/Animal%20Mammal/kangaroo.svg) | [Kangaroo](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kangaroo.svg) | The kangaroo hops. |
 
 ### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
 
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Earthworm](symbols/Animal%20Other%20Invertebrates/earthworm.svg) | [Earthworm](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/earthworm.svg) | The earthworm slides forward. |
+| [Jellyfish](symbols/Animal%20Other%20Invertebrates/jellyfish.svg) | [Jellyfish](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jellyfish.svg) | The jellyfish floats up. |
 
 ### [Animal Reptiles and Amphibians](symbols/Animal%20Reptiles%20and%20Amphibians/)
 
@@ -716,6 +718,13 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Dessert](symbols/Food%20Sweets%20and%20desserts/dessert.svg) | [Dessert](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dessert.svg) | The arrow returns toward dessert. |
+| [Jelly](symbols/Food%20Sweets%20and%20desserts/jelly.svg) | [Jelly](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jelly.svg) | The jelly wobbles. |
+
+### [Food Vegetables and salads](symbols/Food%20Vegetables%20and%20salads/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Jacket potato 1](symbols/Food%20Vegetables%20and%20salads/jacket_potato_1.svg) | [Jacket potato 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jacket_potato_1.svg) | Steam rises from the potato. |
 
 ### [Healthcare Body parts](symbols/Healthcare%20Body%20parts/)
 
@@ -762,6 +771,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Beach](symbols/Holiday%20and%20travel/beach.svg) | [Beach](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beach.svg) | The rays dim and brighten. |
 | [Big wheel](symbols/Holiday%20and%20travel/big_wheel.svg) | [Big wheel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/big_wheel.svg) | The wheel turns on its stand. |
 
+### [Leisure Games](symbols/Leisure%20Games/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Jigsaw puzzle piece](symbols/Leisure%20Games/jigsaw_puzzle_piece.svg) | [Jigsaw puzzle piece](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jigsaw_puzzle_piece.svg) | The arrow highlights the loose piece. |
+
 ### [Leisure General](symbols/Leisure%20General/)
 
 | Symbol | Original | Change |
@@ -780,6 +795,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Car toy](symbols/Leisure%20Toys/car_toy.svg) | [Car toy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/car_toy.svg) | The car drives right. |
 | [Dinosaur](symbols/Leisure%20Toys/dinosaur.svg) | [Dinosaur](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dinosaur.svg) | The dinosaur moves forward. |
 | [Drumsticks](symbols/Leisure%20Toys/drumsticks.svg) | [Drumsticks](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drumsticks.svg) | The drumsticks lift. |
+| [Jack in box](symbols/Leisure%20Toys/jack_in_box.svg) | [Jack in box](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jack_in_box.svg) | The figure appears above the open box. |
 
 ### [Music Instrument](symbols/Music%20Instrument/)
 
@@ -871,6 +887,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Comet](symbols/Science%20Astronomy/comet.svg) | [Comet](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/comet.svg) | The comet streaks left. |
 | [Earth](symbols/Science%20Astronomy/Earth.svg) | [Earth](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Earth.svg) | The globe turns once. |
+| [Jupiter](symbols/Science%20Astronomy/Jupiter.svg) | [Jupiter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Jupiter.svg) | The planet turns. |
 
 ### [Sport](symbols/Sport/)
 
@@ -883,6 +900,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Cycle](symbols/Sport/cycle_,_to.svg) | [Cycle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cycle_,_to.svg) | The cyclist rides forward. |
 | [Dive 2](symbols/Sport/dive_2_,_to.svg) | [Dive 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dive_2_,_to.svg) | The diver drops downward. |
 | [Dribble football](symbols/Sport/dribble_football_,_to.svg) | [Dribble football](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dribble_football_,_to.svg) | The player advances with the ball. |
+| [Judo](symbols/Sport/judo.svg) | [Judo](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/judo.svg) | The pair shifts balance. |
+| [Kick ball 1](symbols/Sport/kick_ball_1_,_to.svg) | [Kick ball 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kick_ball_1_,_to.svg) | The ball moves forward. |
+| [Kick ball 2](symbols/Sport/kick_ball_2_,_to.svg) | [Kick ball 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kick_ball_2_,_to.svg) | The ball moves forward. |
 
 ### [Sport Accessories](symbols/Sport%20Accessories/)
 
@@ -911,6 +931,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Hangar](symbols/Transport%20Air/hangar.svg) | [Hangar](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hangar.svg) | The plane flies above the hangar. |
 | [Helicopter](symbols/Transport%20Air/helicopter.svg) | [Helicopter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/helicopter.svg) | The helicopter lifts off. |
 | [Hot air balloon](symbols/Transport%20Air/hot_air_balloon.svg) | [Hot air balloon](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hot_air_balloon.svg) | The balloon rises. |
+| [Jet plane](symbols/Transport%20Air/jet_plane.svg) | [Jet plane](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jet_plane.svg) | The jet flies left. |
 
 ### [Transport Road](symbols/Transport%20Road/)
 
@@ -928,6 +949,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Dumper truck](symbols/Transport%20Road/dumper_truck.svg) | [Dumper truck](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dumper_truck.svg) | The truck drives left. |
 | [Fire engine](symbols/Transport%20Road/fire_engine.svg) | [Fire engine](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fire_engine.svg) | The fire engine drives left. |
 | [Fork lift truck](symbols/Transport%20Road/fork_lift_truck.svg) | [Fork lift truck](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fork_lift_truck.svg) | The forklift moves forward. |
+| [Jeep](symbols/Transport%20Road/jeep.svg) | [Jeep](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jeep.svg) | The jeep drives left. |
 
 ### [Transport Water](symbols/Transport%20Water/)
 
@@ -988,6 +1010,10 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Hit something](symbols/Verb/hit_something_,_to.svg) | [Hit something](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hit_something_,_to.svg) | The movement marks fade and return. |
 | [Hop](symbols/Verb/hop_,_to.svg) | [Hop](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hop_,_to.svg) | The person hops. |
 | [Hop 2](symbols/Verb/hop_2_,_to.svg) | [Hop 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hop_2_,_to.svg) | The person hops. |
+| [Jog](symbols/Verb/jog_,_to.svg) | [Jog](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jog_,_to.svg) | The jogger moves forward. |
+| [Jump](symbols/Verb/jump_,_to.svg) | [Jump](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jump_,_to.svg) | The person jumps and lands. |
+| [Jump 2](symbols/Verb/jump_2_,_to.svg) | [Jump 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jump_2_,_to.svg) | The person jumps and lands. |
+| [Kick ball](symbols/Verb/kick_ball_,_to.svg) | [Kick ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kick_ball_,_to.svg) | The ball moves away from the foot. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)

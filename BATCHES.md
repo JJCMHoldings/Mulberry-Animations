@@ -1458,3 +1458,44 @@ Reviewed 50 symbols from `hose.svg` through `ivy_2.svg`. Animated 9 and left 41 
 - `IT_room.svg`
 - `ivy.svg`
 - `ivy_2.svg`
+
+## Batch 38
+
+Reviewed 50 symbols from `J.svg` through `kick_person_,_to.svg`. Animated 16 and left 34 still.
+
+### Left still
+
+- `J.svg`
+- `j_-_lower_case.svg`
+- `jacket.svg`
+- `jacket_-_mans.svg`
+- `jacket_2.svg`
+- `jam.svg`
+- `jam_tart.svg`
+- `jar.svg`
+- `jealous_lady.svg`
+- `jealous_man.svg`
+- `jeans.svg`
+- `jelly_beans.svg`
+- `Jesus.svg`
+- `jewellery.svg`
+- `jigsaw_puzzle.svg`
+- `join_,_to.svg`
+- `join_2_,_to.svg`
+- `join_3.svg`
+- `Joseph.svg`
+- `joystick_PennyGiles.svg`
+- `Judas.svg`
+- `judo_belt.svg`
+- `jumper.svg`
+- `jungle_gym.svg`
+- `K.svg`
+- `k_-_lower_case.svg`
+- `kebab.svg`
+- `keep_,_to.svg`
+- `kennel.svg`
+- `kettle.svg`
+- `key_1.svg`
+- `key_2.svg`
+- `keyboard_electric.svg`
+- `kick_person_,_to.svg`

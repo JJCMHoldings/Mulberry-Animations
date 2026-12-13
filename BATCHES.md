@@ -2348,3 +2348,50 @@ Reviewed 50 symbols from `snow.svg` through `spotty.svg`. Animated 20 and left 3
 - `spoon_adapted.svg`
 - `spot_light.svg`
 - `spotty.svg`
+
+## Batch 59
+
+Reviewed 50 symbols from `spotty_2.svg` through `stir_fry.svg`. Animated 10 and left 40 still.
+
+### Left still
+
+- `spotty_2.svg`
+- `spread_,_to.svg`
+- `spring.svg`
+- `spring_onions.svg`
+- `square.svg`
+- `square_setsquare.svg`
+- `squash.svg`
+- `squash_,_to.svg`
+- `squeak_,_to.svg`
+- `squirt_,_to.svg`
+- `stable.svg`
+- `stable_1.svg`
+- `stable_2.svg`
+- `stairs.svg`
+- `stand_,_to.svg`
+- `standard_lamp.svg`
+- `staple_,_to.svg`
+- `stapler.svg`
+- `star_2.svg`
+- `star_stacker.svg`
+- `starfish.svg`
+- `steak.svg`
+- `steal_,_to.svg`
+- `steamer.svg`
+- `step_brother.svg`
+- `step_dad_parent.svg`
+- `step_daughter_1.svg`
+- `step_daughter_2.svg`
+- `step_mum_parent.svg`
+- `step_sister.svg`
+- `step_son_1.svg`
+- `step_son_2.svg`
+- `stereo.svg`
+- `stethoscope.svg`
+- `stick.svg`
+- `stickers.svg`
+- `sticky.svg`
+- `sting_bee.svg`
+- `stir_,_to.svg`
+- `stir_fry.svg`

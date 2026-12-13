@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-958 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+968 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -137,6 +137,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Sheep](symbols/Animal%20Mammal/sheep.svg) | [Sheep](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sheep.svg) | The sheep moves forward. |
 | [Shrew](symbols/Animal%20Mammal/shrew.svg) | [Shrew](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/shrew.svg) | The small animal scurries left. |
 | [Skunk](symbols/Animal%20Mammal/skunk.svg) | [Skunk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/skunk.svg) | The skunk shifts its balance. |
+| [Squirrel 1a](symbols/Animal%20Mammal/squirrel_1a.svg) | [Squirrel 1a](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/squirrel_1a.svg) | The squirrel hops. |
+| [Squirrel 1b](symbols/Animal%20Mammal/squirrel_1b.svg) | [Squirrel 1b](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/squirrel_1b.svg) | The squirrel hops. |
+| [Stag](symbols/Animal%20Mammal/stag.svg) | [Stag](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/stag.svg) | The stag moves left. |
 
 ### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
 
@@ -310,6 +313,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Sensory tube](symbols/Communication%20Aid/sensory_tube.svg) | [Sensory tube](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sensory_tube.svg) | The tube shakes side to side. |
+| [Step by step](symbols/Communication%20Aid/step_by_step.svg) | [Step by step](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/step_by_step.svg) | The shoe drops toward the button. |
 
 ### [Communication Conversation](symbols/Communication%20Conversation/)
 
@@ -819,6 +823,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Melt](symbols/Food%20Kitchen%20actions/melt_,_to.svg) | [Melt](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/melt_,_to.svg) | Steam rises from the toast. |
 | [Set timer](symbols/Food%20Kitchen%20actions/set_timer_,_to.svg) | [Set timer](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/set_timer_,_to.svg) | The timer hand becomes clear. |
 | [Sieve](symbols/Food%20Kitchen%20actions/sieve_,_to.svg) | [Sieve](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sieve_,_to.svg) | The sieve shakes. |
+| [Sprinkle](symbols/Food%20Kitchen%20actions/sprinkle_,_to.svg) | [Sprinkle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sprinkle_,_to.svg) | The grains fall below the fingers. |
 
 ### [Food Kitchen items](symbols/Food%20Kitchen%20items/)
 
@@ -1129,6 +1134,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Neptune](symbols/Science%20Astronomy/Neptune.svg) | [Neptune](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Neptune.svg) | The planet turns once. |
 | [Satellite](symbols/Science%20Astronomy/satellite.svg) | [Satellite](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/satellite.svg) | The satellite tilts. |
 | [Saturn](symbols/Science%20Astronomy/Saturn.svg) | [Saturn](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Saturn.svg) | Saturn and its rings tilt together. |
+| [Star](symbols/Science%20Astronomy/star.svg) | [Star](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/star.svg) | The star brightens. |
 
 ### [Science Eco](symbols/Science%20Eco/)
 
@@ -1201,6 +1207,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Parachute](symbols/Transport%20Air/parachute.svg) | [Parachute](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/parachute.svg) | The parachute descends. |
 | [Plane landing](symbols/Transport%20Air/plane_landing.svg) | [Plane landing](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/plane_landing.svg) | The plane descends toward the runway. |
 | [Plane take off](symbols/Transport%20Air/plane_take_off.svg) | [Plane take off](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/plane_take_off.svg) | The plane climbs away from the runway. |
+
+### [Transport Rail](symbols/Transport%20Rail/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Steam train](symbols/Transport%20Rail/steam_train.svg) | [Steam train](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/steam_train.svg) | The steam train moves forward. |
 
 ### [Transport Road](symbols/Transport%20Road/)
 
@@ -1353,6 +1365,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Slide forwards](symbols/Verb/slide_forwards_,_to.svg) | [Slide forwards](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/slide_forwards_,_to.svg) | The arrow moves right. |
 | [Sneak](symbols/Verb/sneak_,_to.svg) | [Sneak](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sneak_,_to.svg) | The person sneaks forward. |
 | [Spin](symbols/Verb/spin_,_to.svg) | [Spin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/spin_,_to.svg) | The person turns with the arrow. |
+| [Spray](symbols/Verb/spray_,_to.svg) | [Spray](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/spray_,_to.svg) | The spray appears at the nozzle. |
+| [Squeeze](symbols/Verb/squeeze_,_to.svg) | [Squeeze](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/squeeze_,_to.svg) | The arrows point inward. |
+| [Stamp](symbols/Verb/stamp_,_to.svg) | [Stamp](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/stamp_,_to.svg) | The arrow drops beneath the foot. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)

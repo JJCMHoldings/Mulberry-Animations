@@ -584,3 +584,58 @@ Reviewed 50 symbols from `come_,_to.svg` through `corner_cabinet_2.svg`. Animate
 - `corned_beef.svg`
 - `corner_cabinet.svg`
 - `corner_cabinet_2.svg`
+
+## Batch 14
+
+Reviewed 50 symbols from `cornet.svg` through `country_Chile.svg`. Animated 2 and left 48 still.
+
+### Left still
+
+- `cornet.svg`
+- `cornflakes.svg`
+- `cot.svg`
+- `cottage_cheese.svg`
+- `cotton_bud.svg`
+- `count_,_to.svg`
+- `count_2_,_to.svg`
+- `counters.svg`
+- `country_Afghanistan.svg`
+- `country_Alaska.svg`
+- `country_Albania.svg`
+- `country_Alderney.svg`
+- `country_Algeria.svg`
+- `country_American_Samoa.svg`
+- `country_Andorra.svg`
+- `country_Angola.svg`
+- `country_Anguilla.svg`
+- `country_Antartica.svg`
+- `country_Antigua_Barbuda.svg`
+- `country_Argentina.svg`
+- `country_Armenia.svg`
+- `country_Aruba.svg`
+- `country_Austria.svg`
+- `country_Azerbaijan.svg`
+- `country_Bahrain.svg`
+- `country_Bangladesh.svg`
+- `country_Barbados.svg`
+- `country_Belarus.svg`
+- `country_Belgium.svg`
+- `country_Belize.svg`
+- `country_Benin.svg`
+- `country_Bermuda.svg`
+- `country_Bhutan.svg`
+- `country_blank.svg`
+- `country_Bonaire.svg`
+- `country_Bosnia_Herzegovina.svg`
+- `country_Botswana.svg`
+- `country_Bulgaria.svg`
+- `country_Burkina_Faso.svg`
+- `country_Burundi.svg`
+- `country_Cambodia.svg`
+- `country_Cameroon.svg`
+- `country_Canada.svg`
+- `country_Canary_Islands.svg`
+- `country_Cape_Verde.svg`
+- `country_Cayman_Islands.svg`
+- `country_Chad.svg`
+- `country_Chile.svg`

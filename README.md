@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-163 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+165 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -179,6 +179,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Break 2](symbols/Descriptive%20State/break_2.svg) | [Break 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/break_2.svg) | The arrows turn outward above the hands. |
 | [Clean dishes](symbols/Descriptive%20State/clean_dishes.svg) | [Clean dishes](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clean_dishes.svg) | The sparkles brighten. |
 | [Clean room](symbols/Descriptive%20State/clean_room.svg) | [Clean room](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clean_room.svg) | The sparkles brighten. |
+| [Correct](symbols/Descriptive%20State/correct.svg) | [Correct](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/correct.svg) | The check mark comes into view. |
 
 ### [Descriptive Time](symbols/Descriptive%20Time/)
 
@@ -267,6 +268,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Answer](symbols/Number%20Activity/answer.svg) | [Answer](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/answer.svg) | The arrow fades and returns beside the answer. |
+
+### [People Descriptive](symbols/People%20Descriptive/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Correct thought](symbols/People%20Descriptive/correct_thought.svg) | [Correct thought](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/correct_thought.svg) | The check mark in the thought bubble becomes clear. |
 
 ### [People Feelings](symbols/People%20Feelings/)
 

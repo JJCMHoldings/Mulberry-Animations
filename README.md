@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-919 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+938 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -58,6 +58,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Crab](symbols/Animal%20Crustacean%20and%20Molluscs/crab.svg) | [Crab](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/crab.svg) | The crab scuttles sideways. |
+| [Slug](symbols/Animal%20Crustacean%20and%20Molluscs/slug.svg) | [Slug](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/slug.svg) | The slug crawls right. |
+| [Snail](symbols/Animal%20Crustacean%20and%20Molluscs/snail.svg) | [Snail](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/snail.svg) | The snail slides forward. |
 
 ### [Animal Features](symbols/Animal%20Features/)
 
@@ -134,6 +136,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Rhinoceros](symbols/Animal%20Mammal/rhinoceros.svg) | [Rhinoceros](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rhinoceros.svg) | The rhino moves forward. |
 | [Sheep](symbols/Animal%20Mammal/sheep.svg) | [Sheep](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sheep.svg) | The sheep moves forward. |
 | [Shrew](symbols/Animal%20Mammal/shrew.svg) | [Shrew](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/shrew.svg) | The small animal scurries left. |
+| [Skunk](symbols/Animal%20Mammal/skunk.svg) | [Skunk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/skunk.svg) | The skunk shifts its balance. |
 
 ### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
 
@@ -152,6 +155,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Frog](symbols/Animal%20Reptiles%20and%20Amphibians/frog.svg) | [Frog](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/frog.svg) | The frog hops. |
 | [Lizard](symbols/Animal%20Reptiles%20and%20Amphibians/lizard.svg) | [Lizard](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lizard.svg) | The lizard crawls forward. |
 | [Rattle snake](symbols/Animal%20Reptiles%20and%20Amphibians/rattle_snake.svg) | [Rattle snake](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rattle_snake.svg) | The snake glides right. |
+| [Snake](symbols/Animal%20Reptiles%20and%20Amphibians/snake.svg) | [Snake](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/snake.svg) | The snake slithers right. |
 
 ### [Animal Spiders and Insects](symbols/Animal%20Spiders%20and%20Insects/)
 
@@ -910,6 +914,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Headache](symbols/Healthcare%20Medical%20conditions/headache.svg) | [Headache](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/headache.svg) | The pain mark fades and returns. |
 | [Itch](symbols/Healthcare%20Medical%20conditions/itch.svg) | [Itch](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/itch.svg) | The scratching gesture repeats. |
 | [Rash](symbols/Healthcare%20Medical%20conditions/rash.svg) | [Rash](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rash.svg) | The arm rocks as the rash is scratched. |
+| [Sneeze cold](symbols/Healthcare%20Medical%20conditions/sneeze_cold.svg) | [Sneeze cold](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sneeze_cold.svg) | The head jolts briefly. |
 
 ### [Holiday and travel](symbols/Holiday%20and%20travel/)
 
@@ -986,6 +991,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Correct thought](symbols/People%20Descriptive/correct_thought.svg) | [Correct thought](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/correct_thought.svg) | The check mark in the thought bubble becomes clear. |
 | [Lost](symbols/People%20Descriptive/lost.svg) | [Lost](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lost.svg) | The question and arrows reappear. |
 | [Scary](symbols/People%20Descriptive/scary.svg) | [Scary](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/scary.svg) | The person shivers. |
+| [Slippery](symbols/People%20Descriptive/slippery.svg) | [Slippery](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/slippery.svg) | The person tips as the foot slips. |
 
 ### [People Feelings](symbols/People%20Feelings/)
 
@@ -1090,6 +1096,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Ozone layer](symbols/Science/ozone_layer.svg) | [Ozone layer](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ozone_layer.svg) | The arrow highlights the outer layer. |
 | [Pottery](symbols/Science/pottery.svg) | [Pottery](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pottery.svg) | The hands rock the clay. |
 | [Shooting star](symbols/Science/shooting_star.svg) | [Shooting star](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/shooting_star.svg) | The star shoots left. |
+| [Smooth](symbols/Science/smooth.svg) | [Smooth](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/smooth.svg) | The arrow moves left across the surface. |
 
 ### [Science Astronomy](symbols/Science%20Astronomy/)
 
@@ -1129,6 +1136,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Race athletics](symbols/Sport/race_athletics.svg) | [Race athletics](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/race_athletics.svg) | The runners race left. |
 | [Ride horse](symbols/Sport/ride_horse_,_to.svg) | [Ride horse](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ride_horse_,_to.svg) | The horse and rider move forward. |
 | [Run](symbols/Sport/run_,_to.svg) | [Run](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/run_,_to.svg) | The runner moves forward. |
+| [Ski](symbols/Sport/ski_,_to.svg) | [Ski](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ski_,_to.svg) | The skier glides right. |
 
 ### [Sport Accessories](symbols/Sport%20Accessories/)
 
@@ -1205,6 +1213,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Refuse lorry](symbols/Transport%20Road/refuse_lorry.svg) | [Refuse lorry](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/refuse_lorry.svg) | The truck drives left. |
 | [Seat belt](symbols/Transport%20Road/seat_belt.svg) | [Seat belt](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/seat_belt.svg) | The arrow points back to the belt. |
 | [Signpost 1](symbols/Transport%20Road/signpost_1.svg) | [Signpost 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/signpost_1.svg) | The arrow moves right along the sign. |
+| [Skateboard](symbols/Transport%20Road/skateboard.svg) | [Skateboard](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/skateboard.svg) | The skateboard tilts. |
+| [Sledge](symbols/Transport%20Road/sledge.svg) | [Sledge](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sledge.svg) | The sledge slides left. |
+| [Sleigh](symbols/Transport%20Road/sleigh.svg) | [Sleigh](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sleigh.svg) | The sleigh slides forward. |
 
 ### [Transport Space](symbols/Transport%20Space/)
 
@@ -1314,6 +1325,14 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Shout](symbols/Verb/shout_,_to.svg) | [Shout](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/shout_,_to.svg) | The sound marks appear beside the mouth. |
 | [Sign](symbols/Verb/sign_,_to.svg) | [Sign](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sign_,_to.svg) | The arrow turns above the hand. |
 | [Sing](symbols/Verb/sing_,_to.svg) | [Sing](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sing_,_to.svg) | The musical notes appear. |
+| [Sink 2](symbols/Verb/sink_2_,_to.svg) | [Sink 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sink_2_,_to.svg) | The boat tips in the waves. |
+| [Skate](symbols/Verb/skate_,_to.svg) | [Skate](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/skate_,_to.svg) | The skater glides left. |
+| [Skid](symbols/Verb/skid_,_to.svg) | [Skid](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/skid_,_to.svg) | The car skids sideways. |
+| [Skip](symbols/Verb/skip_,_to.svg) | [Skip](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/skip_,_to.svg) | The person skips. |
+| [Slide](symbols/Verb/slide_,_to.svg) | [Slide](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/slide_,_to.svg) | The motion marks show the slide. |
+| [Slide backwards](symbols/Verb/slide_backwards_,_to.svg) | [Slide backwards](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/slide_backwards_,_to.svg) | The arrow moves left. |
+| [Slide forwards](symbols/Verb/slide_forwards_,_to.svg) | [Slide forwards](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/slide_forwards_,_to.svg) | The arrow moves right. |
+| [Sneak](symbols/Verb/sneak_,_to.svg) | [Sneak](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sneak_,_to.svg) | The person sneaks forward. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)

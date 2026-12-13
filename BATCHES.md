@@ -2273,3 +2273,41 @@ Reviewed 50 symbols from `sharpen_,_to.svg` through `sink_,_to.svg`. Animated 22
 - `single_bed.svg`
 - `sink.svg`
 - `sink_,_to.svg`
+
+## Batch 57
+
+Reviewed 50 symbols from `sink_2.svg` through `sneeze_cold.svg`. Animated 19 and left 31 still.
+
+### Left still
+
+- `sink_2.svg`
+- `sister.svg`
+- `sit_,_to.svg`
+- `sit_2_,_to.svg`
+- `sit_at_computer_,_to.svg`
+- `sit_at_computer_,_to_2.svg`
+- `sit_in_beanbag_,_to.svg`
+- `sit_on_floor_,_to.svg`
+- `six.svg`
+- `six_dots.svg`
+- `sixteen.svg`
+- `sixty.svg`
+- `skate_park.svg`
+- `skeleton.svg`
+- `skin.svg`
+- `skirt.svg`
+- `skis.svg`
+- `skull.svg`
+- `sleep_female_,_to.svg`
+- `sleep_male_,_to.svg`
+- `sleep_on_side_,_to.svg`
+- `sleep_suit_baby.svg`
+- `slice.svg`
+- `slide.svg`
+- `sling.svg`
+- `slippers.svg`
+- `smear_,_to.svg`
+- `smile_,_to.svg`
+- `smoke_,_to.svg`
+- `sneering_lady.svg`
+- `sneering_man.svg`

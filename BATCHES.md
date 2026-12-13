@@ -2,6 +2,84 @@
 
 Each batch reviews 50 original English SVGs in case-insensitive filename order, excluding the five animations already present at the start. The final batch covers the remainder. The [animation table](README.md) describes each change and links to the original. The lists below record the files left still. They include static concepts and scenes where moving a part in isolation would distort the drawing or imply a different meaning.
 
+## Review index
+
+The 69 batches cover 3,431 symbols. They add 1,105 animations to the five already in the repository. The 2,326 files listed below remain still. Some originals already reach the canvas edge or have joined outlines that make it difficult to move one part cleanly.
+
+[Browse categories](symbols/README.md) · [View the upstream English SVGs](https://github.com/mulberrysymbols/mulberry-symbols/tree/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN)
+
+| Batch | Reviewed | Animated | Left still | Commit |
+| --- | ---: | ---: | ---: | --- |
+| [01](#batch-01) | 50 | 28 | 22 | [`6a45388`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/6a4538826e59f498e1148b38c57a38779e69fb7a) |
+| [02](#batch-02) | 50 | 14 | 36 | [`3322477`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/33224772720294d1e724d1b6b0f27c00df8815f4) |
+| [03](#batch-03) | 50 | 8 | 42 | [`aab79c2`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/aab79c26d903d8767543c58250d67e80ca46439f) |
+| [04](#batch-04) | 50 | 14 | 36 | [`4e3d981`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/4e3d981ab95061302821e30937c67a5a9b8158e6) |
+| [05](#batch-05) | 50 | 16 | 34 | [`0c9572a`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/0c9572a0f96409c58ad7df90aea991d860b93980) |
+| [06](#batch-06) | 50 | 5 | 45 | [`cc7fd70`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/cc7fd70ddd6374c36feb417661bfd973350378ed) |
+| [07](#batch-07) | 50 | 7 | 43 | [`bfe89ed`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/bfe89ed4d178c755e266736691b5794ec4527d38) |
+| [08](#batch-08) | 50 | 9 | 41 | [`eac681c`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/eac681c66e2d1d99e0f4a88e47c0e7192a18c54a) |
+| [09](#batch-09) | 50 | 16 | 34 | [`8b155a1`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/8b155a158b206b2937b30961403146b214662844) |
+| [10](#batch-10) | 50 | 9 | 41 | [`582c908`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/582c908d7f10ae99e1f77b734d456712074d79cc) |
+| [11](#batch-11) | 50 | 11 | 39 | [`a287828`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/a287828fd9815994764e203ce8acec68aaf7eebe) |
+| [12](#batch-12) | 50 | 13 | 37 | [`472d180`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/472d1808e49d775ef57b3dd531bf455de4168973) |
+| [13](#batch-13) | 50 | 8 | 42 | [`4bd460a`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/4bd460aee8460cc237de50312a02c5b79f3b6999) |
+| [14](#batch-14) | 50 | 2 | 48 | [`7238ea7`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/7238ea7e5f202589b5d942dd9e0160f1ef3cbb2e) |
+| [15](#batch-15) | 50 | 0 | 50 | [`003131e`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/003131e8619d2984f77eefe511099f28bce61792) |
+| [16](#batch-16) | 50 | 0 | 50 | [`a0e1369`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/a0e13696c3f1ee7821df8d47e4663f1d524f4043) |
+| [17](#batch-17) | 50 | 0 | 50 | [`b907eef`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/b907eef6e235337886c8df797cf1ec5282869efd) |
+| [18](#batch-18) | 50 | 11 | 39 | [`85bb520`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/85bb520ddbd358907710960e5b185c3b539f2b77) |
+| [19](#batch-19) | 50 | 17 | 33 | [`7901837`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/7901837d75aab583d9de07db2e403ec63c842f25) |
+| [20](#batch-20) | 50 | 10 | 40 | [`679bded`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/679bded2def180af565eb197702d23524e4faa33) |
+| [21](#batch-21) | 50 | 18 | 32 | [`6b644e7`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/6b644e7a6c808a07212aaf3a18e23505aadb381f) |
+| [22](#batch-22) | 50 | 10 | 40 | [`a160dd1`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/a160dd10f75a48f0e8f028650dbf48ff8398f0f3) |
+| [23](#batch-23) | 50 | 15 | 35 | [`4cc1964`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/4cc1964972cfb285d532ff585ba496851280773a) |
+| [24](#batch-24) | 50 | 14 | 36 | [`11f725e`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/11f725e6813ba376e489346103a70b1973d62e2f) |
+| [25](#batch-25) | 50 | 35 | 15 | [`3948834`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/394883406ad05ddd7167225585a7975b44a29fd3) |
+| [26](#batch-26) | 50 | 50 | 0 | [`e44914f`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/e44914fe7dcc998134c038ad37f467591580cd6a) |
+| [27](#batch-27) | 50 | 48 | 2 | [`e89af96`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/e89af964dab264aa6cbaa6baaa9cbf62c72dfe25) |
+| [28](#batch-28) | 50 | 48 | 2 | [`541fdab`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/541fdab713bc4aaeccfc857329d4bbaea787f02e) |
+| [29](#batch-29) | 50 | 50 | 0 | [`20a96aa`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/20a96aae683ec1453994b4ed4c25b52b34ecd562) |
+| [30](#batch-30) | 50 | 38 | 12 | [`8e97031`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/8e97031064a32459d988007e4e2c321d918f3782) |
+| [31](#batch-31) | 50 | 45 | 5 | [`223fd11`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/223fd11aab74086e099999f207308d1a59153d4d) |
+| [32](#batch-32) | 50 | 17 | 33 | [`aa071ed`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/aa071ed71eb5f4efe8293e342afdec38c1065bad) |
+| [33](#batch-33) | 50 | 19 | 31 | [`3bf378a`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/3bf378a013a313718e58a15a5ce577d44252021f) |
+| [34](#batch-34) | 50 | 7 | 43 | [`48fc9e5`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/48fc9e5e5dd3ebdd8cd383d165f68a6d2d60c516) |
+| [35](#batch-35) | 50 | 8 | 42 | [`977d320`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/977d32070fd76e4ccd02a7765940bf94e72d3883) |
+| [36](#batch-36) | 50 | 17 | 33 | [`64fc9c1`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/64fc9c1fce514c396d69a600f9af00272e0213e3) |
+| [37](#batch-37) | 50 | 9 | 41 | [`798a5d4`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/798a5d4df70d14cee8d852450f4e8c933a20b122) |
+| [38](#batch-38) | 50 | 16 | 34 | [`4c8ed4e`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/4c8ed4eec632fa9bdfd5d4915e622b8401e4bdc6) |
+| [39](#batch-39) | 50 | 19 | 31 | [`93bfd92`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/93bfd92eeaa80fa777d2de33669b20272b1d3b70) |
+| [40](#batch-40) | 50 | 12 | 38 | [`211e027`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/211e027e5eebd63e4b1e4bb3275784261d488730) |
+| [41](#batch-41) | 50 | 7 | 43 | [`6a8cd56`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/6a8cd562a645685305b83f46ca935144dfd891b7) |
+| [42](#batch-42) | 50 | 14 | 36 | [`bb5f633`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/bb5f6332002886a26c0c45fe0673d75f3456939e) |
+| [43](#batch-43) | 50 | 20 | 30 | [`56db053`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/56db053c4cc3183c8c5450bd96b279809397d431) |
+| [44](#batch-44) | 50 | 14 | 36 | [`92d9b0c`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/92d9b0c6fdddd3b3a6b8d6f738cf50ec07066fbd) |
+| [45](#batch-45) | 50 | 11 | 39 | [`7c2e63c`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/7c2e63c377ca85c38388f6354d9b3971865a1c55) |
+| [46](#batch-46) | 50 | 15 | 35 | [`d53f7cb`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/d53f7cbcfa08367da8b20bfabc4dcd7c62714edf) |
+| [47](#batch-47) | 50 | 6 | 44 | [`b50c5ae`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/b50c5aee9b0bef5ef393dfe7bc82a9880a76809d) |
+| [48](#batch-48) | 50 | 13 | 37 | [`7bc72d0`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/7bc72d0e074c56414febbcadc2013a259707506b) |
+| [49](#batch-49) | 50 | 16 | 34 | [`b2bb443`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/b2bb44353a49dd1b9df1d79bd7774720d3a675ca) |
+| [50](#batch-50) | 50 | 7 | 43 | [`67c5775`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/67c577508a64d4359160238f1becd05085736c5e) |
+| [51](#batch-51) | 50 | 16 | 34 | [`a8bfd75`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/a8bfd754528dad977f26f2637cfc3e0ae6c0724c) |
+| [52](#batch-52) | 50 | 11 | 39 | [`5eb96cf`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/5eb96cfed98a14a124d37c2218cc136c720a5fe5) |
+| [53](#batch-53) | 50 | 18 | 32 | [`12ee872`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/12ee872ac4dded595b8e28411db81f3d2cca8062) |
+| [54](#batch-54) | 50 | 11 | 39 | [`3cc24b0`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/3cc24b0c0e71265918bccb020f0c64e0cdfa9f1c) |
+| [55](#batch-55) | 50 | 20 | 30 | [`d9c2485`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/d9c24853e1b1692c76c61ba446616ea6444ee698) |
+| [56](#batch-56) | 50 | 22 | 28 | [`e365ef8`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/e365ef86cf796322732832f60d7c3a90dc8b3541) |
+| [57](#batch-57) | 50 | 19 | 31 | [`18c951a`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/18c951acc74c0ee1c0deeacaef44fe0357c104dc) |
+| [58](#batch-58) | 50 | 20 | 30 | [`0758211`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/0758211554610954c4b3ededf3846416e27e6500) |
+| [59](#batch-59) | 50 | 10 | 40 | [`7aa6f27`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/7aa6f27f27189740e80d9ff9a7a2ae17b874ad48) |
+| [60](#batch-60) | 50 | 12 | 38 | [`36b6364`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/36b636480cc8edc8b2bd8b7a02f445b3765424d6) |
+| [61](#batch-61) | 50 | 8 | 42 | [`ddf4dd7`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/ddf4dd7bf69b4f100460f870f1adc3baf32f6070) |
+| [62](#batch-62) | 50 | 18 | 32 | [`96639e4`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/96639e4f5d3449d4ec2c8045898dd19db635caeb) |
+| [63](#batch-63) | 50 | 12 | 38 | [`586922b`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/586922b623066c2383595efdf74b6e25eac8ad32) |
+| [64](#batch-64) | 50 | 11 | 39 | [`02153c2`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/02153c2b788878628468e135599c4b25a79a0316) |
+| [65](#batch-65) | 50 | 15 | 35 | [`c42fa46`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/c42fa46633356adc472220e28472e3518680fa5a) |
+| [66](#batch-66) | 50 | 14 | 36 | [`d51a956`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/d51a95613899dc48d16a90613d4364f751947721) |
+| [67](#batch-67) | 50 | 16 | 34 | [`2417264`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/24172641f3e5dcc65ccc91188928ac30a3962b9f) |
+| [68](#batch-68) | 50 | 22 | 28 | [`73603ce`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/73603cef15229c78a32a11826f4e31a601eed5bb) |
+| [69](#batch-69) | 31 | 14 | 17 | [`fa3a37e`](https://github.com/JJCMHoldings/Mulberry-Animations/commit/fa3a37ed74fe405f0734b6a83ef68b37787e92b4) |
+
 ## Batch 01
 
 Reviewed 50 symbols from `A.svg` through `archery.svg`. Animated 28 and left 22 still.

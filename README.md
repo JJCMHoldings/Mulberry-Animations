@@ -2,11 +2,13 @@
 
 1110 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
+[Browse by category](symbols/README.md) · [Review all 69 batches](BATCHES.md) · [Native layers](layers.json)
+
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
 For native apps, [layers.json](layers.json) contains the base and moving SVGs with equal-time keyframes in viewBox units, degrees or opacity. The duration is in milliseconds. Overlay the part on the base at the same size, starting at the first keyframe. Keep motion optional.
 
-[Batch review and symbols left still](BATCHES.md)
+The original five filenames now live under `symbols/<Mulberry category>/` alongside the new animations. Native layer keys are unchanged. The [batch log](BATCHES.md) lists every symbol left still.
 
 ## License and attribution
 
@@ -14,7 +16,7 @@ For native apps, [layers.json](layers.json) contains the base and moving SVGs wi
 
 ## Categories
 
-Browse [all animation folders](symbols/) by [Mulberry English categories](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/scripts/data/symbol-info.csv). Each folder appears when its first animation is added.
+Browse [all animation folders](symbols/) by [Mulberry English categories](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/scripts/data/symbol-info.csv). The [category index](symbols/README.md) includes counts and links to each table. Categories without animated files appear in the index only.
 
 ### [Animal Activity Feeding](symbols/Animal%20Activity%20Feeding/)
 

@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-33 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+47 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -28,6 +28,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Ant eater](symbols/Animal%20Mammal/ant_eater.svg) | [Ant eater](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ant_eater.svg) | The animal moves left. |
 | [Antelope](symbols/Animal%20Mammal/antelope.svg) | [Antelope](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/antelope.svg) | The animal moves left. |
+| [Badger](symbols/Animal%20Mammal/badger.svg) | [Badger](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/badger.svg) | The badger moves left. |
+| [Badger 2](symbols/Animal%20Mammal/badger_2.svg) | [Badger 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/badger_2.svg) | The badger moves left. |
 
 ### [Animal Spiders and Insects](symbols/Animal%20Spiders%20and%20Insects/)
 
@@ -46,6 +48,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Across](symbols/Descriptive%20Direction/across.svg) | [Across](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/across.svg) | The arrow travels across the box. |
+| [Around](symbols/Descriptive%20Direction/around.svg) | [Around](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/around.svg) | The arrows circle the green disc. |
+| [Away](symbols/Descriptive%20Direction/away.svg) | [Away](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/away.svg) | The dotted square moves farther away. |
+| [Backwards](symbols/Descriptive%20Direction/backwards.svg) | [Backwards](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/backwards.svg) | The arrow moves backward. |
 | [Finished](symbols/Descriptive%20Direction/finish.svg) | [Finish](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/finish.svg) | The arrow reaches its destination. |
 
 ### [Descriptive Position](symbols/Descriptive%20Position/)
@@ -62,12 +67,14 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Absent](symbols/Descriptive%20State/absent.svg) | [Absent](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/absent.svg) | The arrow points down toward the empty seat. |
+| [Bad](symbols/Descriptive%20State/bad.svg) | [Bad](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bad.svg) | The hand rocks at the wrist. |
 
 ### [Descriptive Time](symbols/Descriptive%20Time/)
 
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Afternoon](symbols/Descriptive%20Time/afternoon.svg) | [Afternoon](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/afternoon.svg) | The rays fade and return above the sun. |
+| [Autumn](symbols/Descriptive%20Time/autumn.svg) | [Autumn](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/autumn.svg) | The falling leaf drifts down. |
 
 ### [Electrical General](symbols/Electrical%20General/)
 
@@ -81,12 +88,14 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Airways](symbols/Healthcare%20Body%20parts/airways.svg) | [Airways](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/airways.svg) | The breath marks move out from the mouth. |
 | [Ankle](symbols/Healthcare%20Body%20parts/ankle.svg) | [Ankle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ankle.svg) | The arrow points in toward the ankle. |
+| [Back 1](symbols/Healthcare%20Body%20parts/back_1.svg) | [Back 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/back_1.svg) | The arrow points toward the back. |
 
 ### [Healthcare Medical conditions](symbols/Healthcare%20Medical%20conditions/)
 
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Acne spots](symbols/Healthcare%20Medical%20conditions/acne_spots.svg) | [Acne spots](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/acne_spots.svg) | The spots fade and return. |
+| [Back ache](symbols/Healthcare%20Medical%20conditions/back_ache.svg) | [Back ache](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/back_ache.svg) | The pain marks fade and return. |
 
 ### [Number Activity](symbols/Number%20Activity/)
 
@@ -124,11 +133,18 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Angel](symbols/Religion%20Person/angel.svg) | [Angel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/angel.svg) | The angel floats upward. |
 
+### [Science](symbols/Science/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Atom](symbols/Science/atom.svg) | [Atom](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/atom.svg) | The atom turns around its nucleus. |
+
 ### [Sport](symbols/Sport/)
 
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Aerobics dance](symbols/Sport/aerobics_dance.svg) | [Aerobics dance](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/aerobics_dance.svg) | The dancer shifts from side to side. |
+| [Badminton](symbols/Sport/badminton.svg) | [Badminton](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/badminton.svg) | The shuttlecock drops toward the racket. |
 
 ### [Transport Air](symbols/Transport%20Air/)
 
@@ -146,5 +162,13 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 
 | Symbol | Original | Change |
 | --- | --- | --- |
+| [Ask](symbols/Verb/ask_,_to.svg) | [Ask](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ask_,_to.svg) | The question mark appears more clearly in the bubble. |
+| [Attract](symbols/Verb/attract_,_to.svg) | [Attract](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/attract_,_to.svg) | The arrow curls back above the fingertip. |
 | [Go](symbols/Verb/go_,_to.svg) | [Go](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_,_to.svg) | The arrow moves forward. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
+
+### [Work and School Timetable](symbols/Work%20and%20School%20Timetable/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Assembly](symbols/Work%20and%20School%20Timetable/assembly.svg) | [Assembly](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/assembly.svg) | The speech bubble fades and returns above the speaker. |

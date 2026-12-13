@@ -30,3 +30,46 @@ Reviewed 50 symbols from `A.svg` through `archery.svg`. Animated 28 and left 22 
 - `apron.svg`
 - `arch_lever_file.svg`
 - `archery.svg`
+
+## Batch 02
+
+Reviewed 50 symbols from `archery_target.svg` through `baked_beans.svg`. Animated 14 and left 36 still.
+
+### Left still
+
+- `archery_target.svg`
+- `arm.svg`
+- `arm_chair.svg`
+- `arms.svg`
+- `armwrestle_,_to.svg`
+- `army_tank.svg`
+- `arrest_,_to.svg`
+- `arrow_keys.svg`
+- `art.svg`
+- `art_class.svg`
+- `art_room.svg`
+- `artichoke.svg`
+- `artist_palette.svg`
+- `Ash_Wednesday.svg`
+- `asparagus.svg`
+- `at_key.svg`
+- `aubergine.svg`
+- `aunt_maternal.svg`
+- `aunt_paternal.svg`
+- `auroscope.svg`
+- `avocado.svg`
+- `awake.svg`
+- `B.svg`
+- `b_-_lower_case.svg`
+- `baby.svg`
+- `baby_oil.svg`
+- `baby_powder.svg`
+- `back.svg`
+- `back_garden.svg`
+- `backstop.svg`
+- `bacon.svg`
+- `badminton_racket.svg`
+- `bagel.svg`
+- `bagel_2.svg`
+- `bake_,_to.svg`
+- `baked_beans.svg`

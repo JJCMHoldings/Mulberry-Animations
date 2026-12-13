@@ -982,3 +982,50 @@ Reviewed 50 symbols from `donkey.svg` through `dry_hands_,_to.svg`. Animated 18 
 - `dry_hair_,_to.svg`
 - `dry_hair_2_,_to.svg`
 - `dry_hands_,_to.svg`
+
+## Batch 22
+
+Reviewed 50 symbols from `dry_hands_2_,_to.svg` through `email.svg`. Animated 10 and left 40 still.
+
+### Left still
+
+- `dry_hands_2_,_to.svg`
+- `dust_,_to.svg`
+- `DVD_player.svg`
+- `DVD_player_portable.svg`
+- `dysphagia_cup.svg`
+- `dysphagia_cup_2.svg`
+- `dysphagia_cup_3.svg`
+- `E.svg`
+- `e_-_lower_case.svg`
+- `ear.svg`
+- `ear_muffs.svg`
+- `Earth_crust.svg`
+- `Earth_inner_core.svg`
+- `Earth_mantle.svg`
+- `Earth_outer_core.svg`
+- `Earths_atmosphere.svg`
+- `Easter_egg.svg`
+- `Easter_egg_hunt.svg`
+- `eat_,_to.svg`
+- `eat_1_,_to.svg`
+- `eat_2_,_to.svg`
+- `egg.svg`
+- `egg_boiled.svg`
+- `egg_cup.svg`
+- `egg_fried.svg`
+- `egg_on_toast.svg`
+- `egg_white.svg`
+- `egg_yolk.svg`
+- `eggs.svg`
+- `eggs_scrambled.svg`
+- `eight.svg`
+- `eight_dots.svg`
+- `eighteen.svg`
+- `eighth.svg`
+- `eighty.svg`
+- `elearning.svg`
+- `eleven.svg`
+- `elf.svg`
+- `emagazine.svg`
+- `email.svg`

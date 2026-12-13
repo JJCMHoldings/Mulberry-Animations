@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-221 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+231 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -33,6 +33,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Cockatiel](symbols/Animal%20Birds/cockatiel.svg) | [Cockatiel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cockatiel.svg) | The bird hops. |
 | [Cockerel](symbols/Animal%20Birds/cockerel.svg) | [Cockerel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cockerel.svg) | The bird hops. |
 | [Dove](symbols/Animal%20Birds/dove.svg) | [Dove](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dove.svg) | The dove rises. |
+| [Duck](symbols/Animal%20Birds/duck.svg) | [Duck](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/duck.svg) | The duck moves forward. |
 
 ### [Animal Crustacean and Molluscs](symbols/Animal%20Crustacean%20and%20Molluscs/)
 
@@ -80,6 +81,13 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Deer](symbols/Animal%20Mammal/deer.svg) | [Deer](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/deer.svg) | The deer moves left. |
 | [Dog](symbols/Animal%20Mammal/dog.svg) | [Dog](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dog.svg) | The animal moves forward. |
 | [Donkey](symbols/Animal%20Mammal/donkey.svg) | [Donkey](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/donkey.svg) | The animal moves forward. |
+| [Elephant](symbols/Animal%20Mammal/elephant.svg) | [Elephant](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/elephant.svg) | The elephant moves forward. |
+
+### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Earthworm](symbols/Animal%20Other%20Invertebrates/earthworm.svg) | [Earthworm](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/earthworm.svg) | The earthworm slides forward. |
 
 ### [Animal Reptiles and Amphibians](symbols/Animal%20Reptiles%20and%20Amphibians/)
 
@@ -103,6 +111,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Crane fly](symbols/Animal%20Spiders%20and%20Insects/crane_fly.svg) | [Crane fly](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/crane_fly.svg) | The insect rises. |
 | [Cricket 2](symbols/Animal%20Spiders%20and%20Insects/cricket_2.svg) | [Cricket 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cricket_2.svg) | The cricket hops. |
 | [Dragonfly](symbols/Animal%20Spiders%20and%20Insects/dragonfly.svg) | [Dragonfly](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dragonfly.svg) | The dragonfly flies upward. |
+| [Earwig](symbols/Animal%20Spiders%20and%20Insects/earwig.svg) | [Earwig](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/earwig.svg) | The insect crawls upward. |
 
 ### [Building Contents](symbols/Building%20Contents/)
 
@@ -154,6 +163,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Christmas bell](symbols/Celebration%20Item/Christmas_bell.svg) | [Christmas bell](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Christmas_bell.svg) | The bell swings beneath the bow. |
 | [Christmas lights](symbols/Celebration%20Item/Christmas_lights.svg) | [Christmas lights](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Christmas_lights.svg) | The string of lights sways. |
 
+### [Clothes Jewellery](symbols/Clothes%20Jewellery/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Earrings](symbols/Clothes%20Jewellery/earrings.svg) | [Earrings](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/earrings.svg) | The earrings sway. |
+
 ### [Communication Conversation](symbols/Communication%20Conversation/)
 
 | Symbol | Original | Change |
@@ -178,6 +193,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Backwards](symbols/Descriptive%20Direction/backwards.svg) | [Backwards](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/backwards.svg) | The arrow moves backward. |
 | [Begin start](symbols/Descriptive%20Direction/begin_start.svg) | [Begin start](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/begin_start.svg) | The arrow moves out through the opening. |
 | [Down](symbols/Descriptive%20Direction/down.svg) | [Down](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/down.svg) | The arrow moves down. |
+| [East](symbols/Descriptive%20Direction/east.svg) | [East](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/east.svg) | The arrow moves east. |
 | [Finished](symbols/Descriptive%20Direction/finish.svg) | [Finish](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/finish.svg) | The arrow reaches its destination. |
 
 ### [Descriptive Position](symbols/Descriptive%20Position/)
@@ -205,6 +221,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Clothes medium](symbols/Descriptive%20Quantity/clothes_medium.svg) | [Clothes medium](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clothes_medium.svg) | The arrow rises and dips toward the medium shirt. |
 | [Clothes small](symbols/Descriptive%20Quantity/clothes_small.svg) | [Clothes small](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clothes_small.svg) | The arrow rises and dips toward the small shirt. |
 | [Deep](symbols/Descriptive%20Quantity/deep.svg) | [Deep](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/deep.svg) | The arrow moves down into the water. |
+| [Either](symbols/Descriptive%20Quantity/either.svg) | [Either](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/either.svg) | The question and arrows reappear over the choices. |
 
 ### [Descriptive Shape](symbols/Descriptive%20Shape/)
 
@@ -308,6 +325,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Calf](symbols/Healthcare%20Body%20parts/calf.svg) | [Calf](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/calf.svg) | The arrow points toward the calf. |
 | [Cheek](symbols/Healthcare%20Body%20parts/cheek.svg) | [Cheek](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cheek.svg) | The arrow reappears beside the cheek. |
 | [Chin](symbols/Healthcare%20Body%20parts/chin.svg) | [Chin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chin.svg) | The arrow points up to the chin. |
+| [Elbow](symbols/Healthcare%20Body%20parts/elbow.svg) | [Elbow](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/elbow.svg) | The arrow points to the elbow. |
 
 ### [Healthcare Grooming activities](symbols/Healthcare%20Grooming%20activities/)
 
@@ -425,6 +443,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Comet](symbols/Science%20Astronomy/comet.svg) | [Comet](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/comet.svg) | The comet streaks left. |
+| [Earth](symbols/Science%20Astronomy/Earth.svg) | [Earth](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Earth.svg) | The globe turns once. |
 
 ### [Sport](symbols/Sport/)
 
@@ -474,6 +493,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Caravan](symbols/Transport%20Road/caravan.svg) | [Caravan](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/caravan.svg) | The caravan rolls to the right. |
 | [Cart](symbols/Transport%20Road/cart.svg) | [Cart](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cart.svg) | The cart rolls left. |
 | [Coach](symbols/Transport%20Road/coach.svg) | [Coach](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/coach.svg) | The coach drives forward. |
+| [Dumper truck](symbols/Transport%20Road/dumper_truck.svg) | [Dumper truck](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dumper_truck.svg) | The truck drives left. |
 
 ### [Transport Water](symbols/Transport%20Water/)
 

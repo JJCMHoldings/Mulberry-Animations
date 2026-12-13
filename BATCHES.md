@@ -1537,3 +1537,48 @@ Reviewed 50 symbols from `kick_swimming_,_to.svg` through `leg.svg`. Animated 19
 - `leek.svg`
 - `left_click.svg`
 - `leg.svg`
+
+## Batch 40
+
+Reviewed 50 symbols from `leg_warmers.svg` through `low_fat_2.svg`. Animated 12 and left 38 still.
+
+### Left still
+
+- `leg_warmers.svg`
+- `lego.svg`
+- `legs.svg`
+- `lemon.svg`
+- `lemon_squash.svg`
+- `lemonade.svg`
+- `lemonade_2.svg`
+- `lens.svg`
+- `Lent.svg`
+- `lentils.svg`
+- `letter.svg`
+- `lettuce.svg`
+- `lid.svg`
+- `lid_2.svg`
+- `lie_on_back_,_to.svg`
+- `lift.svg`
+- `lightbulb.svg`
+- `lime.svg`
+- `line_diagonal.svg`
+- `line_horizontal.svg`
+- `line_parallel.svg`
+- `line_vertical.svg`
+- `lion.svg`
+- `lip_balm.svg`
+- `lips_1.svg`
+- `lipstick.svg`
+- `liquid_soap.svg`
+- `little_mac_switch.svg`
+- `locker.svg`
+- `log.svg`
+- `lollipop.svg`
+- `long.svg`
+- `long_hair.svg`
+- `long_johns.svg`
+- `look_in_mirror_,_to.svg`
+- `lotion.svg`
+- `lots_more.svg`
+- `low_fat_2.svg`

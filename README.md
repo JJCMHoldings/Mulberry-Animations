@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-686 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+698 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -112,6 +112,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Horse](symbols/Animal%20Mammal/horse.svg) | [Horse](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/horse.svg) | The horse moves forward. |
 | [Kangaroo](symbols/Animal%20Mammal/kangaroo.svg) | [Kangaroo](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kangaroo.svg) | The kangaroo hops. |
 | [Lamb 2](symbols/Animal%20Mammal/lamb_2.svg) | [Lamb 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lamb_2.svg) | The lamb moves forward. |
+| [Leopard](symbols/Animal%20Mammal/leopard.svg) | [Leopard](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/leopard.svg) | The leopard moves left. |
 
 ### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
 
@@ -128,6 +129,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Crocodile](symbols/Animal%20Reptiles%20and%20Amphibians/crocodile.svg) | [Crocodile](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/crocodile.svg) | The crocodile moves forward. |
 | [Crocodile 2](symbols/Animal%20Reptiles%20and%20Amphibians/crocodile_2.svg) | [Crocodile 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/crocodile_2.svg) | The crocodile moves forward. |
 | [Frog](symbols/Animal%20Reptiles%20and%20Amphibians/frog.svg) | [Frog](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/frog.svg) | The frog hops. |
+| [Lizard](symbols/Animal%20Reptiles%20and%20Amphibians/lizard.svg) | [Lizard](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lizard.svg) | The lizard crawls forward. |
 
 ### [Animal Spiders and Insects](symbols/Animal%20Spiders%20and%20Insects/)
 
@@ -598,6 +600,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Hot](symbols/Descriptive%20Quantity/hot.svg) | [Hot](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hot.svg) | The heat waves rise. |
 | [How many](symbols/Descriptive%20Quantity/how_many.svg) | [How many](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/how_many.svg) | The question mark fades and returns. |
 | [Large](symbols/Descriptive%20Quantity/large.svg) | [Large](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/large.svg) | The arrow dips toward the selected square. |
+| [Light](symbols/Descriptive%20Quantity/light.svg) | [Light](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/light.svg) | The dotted square rises. |
+| [Little](symbols/Descriptive%20Quantity/little.svg) | [Little](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/little.svg) | The arrow dips toward the smallest square. |
 
 ### [Descriptive Shape](symbols/Descriptive%20Shape/)
 
@@ -622,6 +626,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Flame](symbols/Descriptive%20State/flame.svg) | [Flame](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flame.svg) | The flame sways. |
 | [Great](symbols/Descriptive%20State/great.svg) | [Great](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/great.svg) | The hands move together. |
 | [Hard](symbols/Descriptive%20State/hard.svg) | [Hard](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hard.svg) | The arrow presses down against the line. |
+| [Loud](symbols/Descriptive%20State/loud.svg) | [Loud](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/loud.svg) | The sound waves radiate from the speaker. |
 
 ### [Descriptive Time](symbols/Descriptive%20Time/)
 
@@ -759,6 +764,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Hips](symbols/Healthcare%20Body%20parts/hips.svg) | [Hips](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hips.svg) | The arrows draw attention to both hips. |
 | [Knee](symbols/Healthcare%20Body%20parts/knee.svg) | [Knee](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/knee.svg) | The arrow points toward the knee. |
 | [Left hand](symbols/Healthcare%20Body%20parts/left_hand.svg) | [Left hand](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/left_hand.svg) | The arrow points to the left hand. |
+| [Lip bottom](symbols/Healthcare%20Body%20parts/lip_bottom.svg) | [Lip bottom](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lip_bottom.svg) | The arrow draws attention to the lip. |
+| [Lip top](symbols/Healthcare%20Body%20parts/lip_top.svg) | [Lip top](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lip_top.svg) | The arrow draws attention to the lip. |
 
 ### [Healthcare Grooming activities](symbols/Healthcare%20Grooming%20activities/)
 
@@ -829,6 +836,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Correct thought](symbols/People%20Descriptive/correct_thought.svg) | [Correct thought](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/correct_thought.svg) | The check mark in the thought bubble becomes clear. |
+| [Lost](symbols/People%20Descriptive/lost.svg) | [Lost](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lost.svg) | The question and arrows reappear. |
 
 ### [People Feelings](symbols/People%20Feelings/)
 
@@ -872,6 +880,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Ground](symbols/Plants%20and%20Trees/ground.svg) | [Ground](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ground.svg) | The arrow dips toward the ground. |
 | [Leaf](symbols/Plants%20and%20Trees/leaf.svg) | [Leaf](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/leaf.svg) | The leaf sways. |
 | [Leaves](symbols/Plants%20and%20Trees/leaves.svg) | [Leaves](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/leaves.svg) | The leaves sway. |
+| [Lily](symbols/Plants%20and%20Trees/lily.svg) | [Lily](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lily.svg) | The lily sways. |
 
 ### [Religion Festival](symbols/Religion%20Festival/)
 
@@ -973,6 +982,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Fire engine](symbols/Transport%20Road/fire_engine.svg) | [Fire engine](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fire_engine.svg) | The fire engine drives left. |
 | [Fork lift truck](symbols/Transport%20Road/fork_lift_truck.svg) | [Fork lift truck](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fork_lift_truck.svg) | The forklift moves forward. |
 | [Jeep](symbols/Transport%20Road/jeep.svg) | [Jeep](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jeep.svg) | The jeep drives left. |
+| [Lorry](symbols/Transport%20Road/lorry.svg) | [Lorry](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lorry.svg) | The lorry drives right. |
+| [Lorry 2](symbols/Transport%20Road/lorry_2.svg) | [Lorry 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lorry_2.svg) | The lorry drives left. |
 
 ### [Transport Water](symbols/Transport%20Water/)
 
@@ -1038,6 +1049,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Jump 2](symbols/Verb/jump_2_,_to.svg) | [Jump 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jump_2_,_to.svg) | The person jumps and lands. |
 | [Kick ball](symbols/Verb/kick_ball_,_to.svg) | [Kick ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kick_ball_,_to.svg) | The ball moves away from the foot. |
 | [Knock](symbols/Verb/knock_,_to.svg) | [Knock](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/knock_,_to.svg) | The fist moves toward the door. |
+| [Look](symbols/Verb/look_,_to.svg) | [Look](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/look_,_to.svg) | The arrows point downward. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)

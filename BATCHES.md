@@ -397,3 +397,51 @@ Reviewed 50 symbols from `carpenter_1b.svg` through `chair_computer.svg`. Animat
 - `certificate.svg`
 - `chair.svg`
 - `chair_computer.svg`
+
+## Batch 10
+
+Reviewed 50 symbols from `chair_dining.svg` through `chimney.svg`. Animated 9 and left 41 still.
+
+### Left still
+
+- `chair_dining.svg`
+- `chair_wing_back.svg`
+- `chaise_lounge.svg`
+- `chalk.svg`
+- `champagne.svg`
+- `change_,_to.svg`
+- `change_clothes_,_to.svg`
+- `change_nappy_,_to.svg`
+- `change_tv_channel_,_to.svg`
+- `channel_bbc_1.svg`
+- `chapatti.svg`
+- `charge.svg`
+- `charger_electric.svg`
+- `cheat_,_to.svg`
+- `cheese.svg`
+- `cheese_brie.svg`
+- `cheese_burger.svg`
+- `cheese_grated.svg`
+- `cheese_on_toast_,_melted.svg`
+- `cheese_slices.svg`
+- `cheese_stilton.svg`
+- `cheque_book.svg`
+- `cherry.svg`
+- `chest_female.svg`
+- `chest_male.svg`
+- `chest_of_drawers.svg`
+- `chestnuts.svg`
+- `chew_,_to.svg`
+- `chewing_gum.svg`
+- `chewy_tube.svg`
+- `chicken.svg`
+- `chicken_breast.svg`
+- `chicken_deep_fried.svg`
+- `chicken_house.svg`
+- `chicken_leg.svg`
+- `chicken_nuggets.svg`
+- `chicken_pieces.svg`
+- `chicken_run.svg`
+- `childrens_tv.svg`
+- `chilli_pepper.svg`
+- `chimney.svg`

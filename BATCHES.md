@@ -445,3 +445,49 @@ Reviewed 50 symbols from `chair_dining.svg` through `chimney.svg`. Animated 9 an
 - `childrens_tv.svg`
 - `chilli_pepper.svg`
 - `chimney.svg`
+
+## Batch 11
+
+Reviewed 50 symbols from `chimpanzee.svg` through `cleaner_1a.svg`. Animated 11 and left 39 still.
+
+### Left still
+
+- `chimpanzee.svg`
+- `chinese_cabbage.svg`
+- `chinese_food.svg`
+- `chip_and_pin_device.svg`
+- `chips.svg`
+- `chips_packet.svg`
+- `chisel.svg`
+- `chocolate.svg`
+- `chocolate_bar.svg`
+- `chocolate_box.svg`
+- `chocolate_chips.svg`
+- `chocolate_egg.svg`
+- `chocolate_log.svg`
+- `choke_,_to.svg`
+- `chop_,_to.svg`
+- `chop_wood_,_to.svg`
+- `chopping_board.svg`
+- `Christian.svg`
+- `Christmas.svg`
+- `Christmas_cake.svg`
+- `Christmas_Day.svg`
+- `Christmas_decorations.svg`
+- `Christmas_Eve.svg`
+- `Christmas_pudding.svg`
+- `Christmas_sock.svg`
+- `Christmas_tree.svg`
+- `Christmas_wreath.svg`
+- `church.svg`
+- `circle.svg`
+- `circle_time.svg`
+- `circuit.svg`
+- `clamp.svg`
+- `clap_hands_,_to.svg`
+- `class_room.svg`
+- `claw.svg`
+- `clay.svg`
+- `clean_shoes_,_to.svg`
+- `clean_window_,_to.svg`
+- `cleaner_1a.svg`

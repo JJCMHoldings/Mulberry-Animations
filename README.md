@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-131 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+142 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -52,6 +52,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Camel](symbols/Animal%20Mammal/camel.svg) | [Camel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/camel.svg) | The camel moves forward. |
 | [Cat](symbols/Animal%20Mammal/cat.svg) | [Cat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cat.svg) | The cat shifts its weight. |
 | [Cheetah](symbols/Animal%20Mammal/cheetah.svg) | [Cheetah](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cheetah.svg) | The big cat moves forward. |
+| [Chipmunk](symbols/Animal%20Mammal/chipmunk.svg) | [Chipmunk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chipmunk.svg) | The chipmunk hops. |
+| [Chipmunk 2](symbols/Animal%20Mammal/chipmunk_2.svg) | [Chipmunk 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chipmunk_2.svg) | The chipmunk hops. |
+| [Chipmunk 3](symbols/Animal%20Mammal/chipmunk_3.svg) | [Chipmunk 3](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chipmunk_3.svg) | The chipmunk hops. |
 
 ### [Animal Reptiles and Amphibians](symbols/Animal%20Reptiles%20and%20Amphibians/)
 
@@ -111,6 +114,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Broomstick](symbols/Celebration%20Item/broomstick.svg) | [Broomstick](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/broomstick.svg) | The broom sweeps from side to side. |
 | [Candle 2](symbols/Celebration%20Item/candle_2.svg) | [Candle 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/candle_2.svg) | The candle flame sways above the wick. |
 | [Catherine wheel](symbols/Celebration%20Item/catherine_wheel.svg) | [Catherine wheel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/catherine_wheel.svg) | The wheel spins once. |
+| [Christmas bauble](symbols/Celebration%20Item/Christmas_bauble.svg) | [Christmas bauble](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Christmas_bauble.svg) | The ornament swings on its hook. |
+| [Christmas bell](symbols/Celebration%20Item/Christmas_bell.svg) | [Christmas bell](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Christmas_bell.svg) | The bell swings beneath the bow. |
+| [Christmas lights](symbols/Celebration%20Item/Christmas_lights.svg) | [Christmas lights](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Christmas_lights.svg) | The string of lights sways. |
 
 ### [Communication Conversation](symbols/Communication%20Conversation/)
 
@@ -152,6 +158,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Bad](symbols/Descriptive%20State/bad.svg) | [Bad](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bad.svg) | The hand rocks at the wrist. |
 | [Break](symbols/Descriptive%20State/break_,_to.svg) | [Break](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/break_,_to.svg) | The cracks fade and reappear. |
 | [Break 2](symbols/Descriptive%20State/break_2.svg) | [Break 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/break_2.svg) | The arrows turn outward above the hands. |
+| [Clean dishes](symbols/Descriptive%20State/clean_dishes.svg) | [Clean dishes](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clean_dishes.svg) | The sparkles brighten. |
+| [Clean room](symbols/Descriptive%20State/clean_room.svg) | [Clean room](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clean_room.svg) | The sparkles brighten. |
 
 ### [Descriptive Time](symbols/Descriptive%20Time/)
 
@@ -183,6 +191,13 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Bottom 3](symbols/Healthcare%20Body%20parts/bottom_3.svg) | [Bottom 3](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bottom_3.svg) | The arrow points inward. |
 | [Calf](symbols/Healthcare%20Body%20parts/calf.svg) | [Calf](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/calf.svg) | The arrow points toward the calf. |
 | [Cheek](symbols/Healthcare%20Body%20parts/cheek.svg) | [Cheek](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cheek.svg) | The arrow reappears beside the cheek. |
+| [Chin](symbols/Healthcare%20Body%20parts/chin.svg) | [Chin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chin.svg) | The arrow points up to the chin. |
+
+### [Healthcare Grooming activities](symbols/Healthcare%20Grooming%20activities/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Clean hands](symbols/Healthcare%20Grooming%20activities/clean_hands.svg) | [Clean hands](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clean_hands.svg) | The sparkles brighten. |
 
 ### [Healthcare Medical conditions](symbols/Healthcare%20Medical%20conditions/)
 
@@ -197,6 +212,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Beach](symbols/Holiday%20and%20travel/beach.svg) | [Beach](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beach.svg) | The rays dim and brighten. |
 | [Big wheel](symbols/Holiday%20and%20travel/big_wheel.svg) | [Big wheel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/big_wheel.svg) | The wheel turns on its stand. |
+
+### [Leisure General](symbols/Leisure%20General/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Cigarette](symbols/Leisure%20General/cigarette.svg) | [Cigarette](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cigarette.svg) | The smoke rises. |
 
 ### [Leisure Toys](symbols/Leisure%20Toys/)
 

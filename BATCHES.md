@@ -1843,3 +1843,54 @@ Reviewed 50 symbols from `out.svg` through `partner.svg`. Animated 15 and left 3
 - `parents.svg`
 - `park_,_to.svg`
 - `parsnip.svg`
+
+## Batch 47
+
+Reviewed 50 symbols from `party_celebration.svg` through `permeable.svg`. Animated 6 and left 44 still.
+
+### Left still
+
+- `party_celebration.svg`
+- `party_popper.svg`
+- `passion_fruit.svg`
+- `passport.svg`
+- `pasta.svg`
+- `pasta_sauce.svg`
+- `paste.svg`
+- `pastie.svg`
+- `pastry.svg`
+- `pat_dog_,_to.svg`
+- `patch_on_clothes.svg`
+- `pate.svg`
+- `paw.svg`
+- `paw_1.svg`
+- `PE.svg`
+- `PE_class.svg`
+- `peach.svg`
+- `peacock.svg`
+- `peanut.svg`
+- `peanut_2.svg`
+- `peanut_butter.svg`
+- `pear.svg`
+- `peas.svg`
+- `pecan.svg`
+- `peel_,_to.svg`
+- `peel_orange_,_to.svg`
+- `peeler.svg`
+- `pen.svg`
+- `pen_and_paper.svg`
+- `pen_and_paper_2.svg`
+- `pencil.svg`
+- `pencil_and_paper.svg`
+- `pencil_and_paper_2.svg`
+- `pencil_box.svg`
+- `pencil_case.svg`
+- `pencil_sharpener.svg`
+- `pencil_sharpener_2.svg`
+- `penis.svg`
+- `pentagon.svg`
+- `pepper.svg`
+- `pepper_mill.svg`
+- `percent.svg`
+- `perfume.svg`
+- `perm_,_to.svg`

@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-779 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+785 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -46,6 +46,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Ostrich](symbols/Animal%20Birds/ostrich.svg) | [Ostrich](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ostrich.svg) | The ostrich moves right. |
 | [Owl](symbols/Animal%20Birds/owl.svg) | [Owl](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/owl.svg) | The owl rocks gently. |
 | [Parrot](symbols/Animal%20Birds/parrot.svg) | [Parrot](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/parrot.svg) | The parrot rocks. |
+| [Pelican](symbols/Animal%20Birds/pelican.svg) | [Pelican](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pelican.svg) | The pelican shifts its weight. |
+| [Penguin](symbols/Animal%20Birds/penguin.svg) | [Penguin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/penguin.svg) | The penguin waddles. |
 
 ### [Animal Crustacean and Molluscs](symbols/Animal%20Crustacean%20and%20Molluscs/)
 
@@ -670,6 +672,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Next week](symbols/Descriptive%20Time/next_week.svg) | [Next week](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/next_week.svg) | The arrow turns toward the next week. |
 | [Now](symbols/Descriptive%20Time/now.svg) | [Now](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/now.svg) | The arrow dips back toward the clock. |
 | [One hour](symbols/Descriptive%20Time/one_hour.svg) | [One hour](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/one_hour.svg) | The arrow turns above the clock. |
+| [Past](symbols/Descriptive%20Time/past.svg) | [Past](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/past.svg) | The arrow moves toward the past. |
 
 ### [Drink Containers and measures](symbols/Drink%20Containers%20and%20measures/)
 
@@ -784,6 +787,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Jacket potato 1](symbols/Food%20Vegetables%20and%20salads/jacket_potato_1.svg) | [Jacket potato 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jacket_potato_1.svg) | Steam rises from the potato. |
+| [Pea](symbols/Food%20Vegetables%20and%20salads/pea.svg) | [Pea](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pea.svg) | The arrow dips toward the pea. |
 
 ### [Healthcare Body parts](symbols/Healthcare%20Body%20parts/)
 
@@ -952,6 +956,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Mistletoe](symbols/Plants%20and%20Trees/mistletoe.svg) | [Mistletoe](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mistletoe.svg) | The mistletoe sways. |
 | [Oak leaf](symbols/Plants%20and%20Trees/oak_leaf.svg) | [Oak leaf](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/oak_leaf.svg) | The leaf sways. |
 | [Palm](symbols/Plants%20and%20Trees/palm.svg) | [Palm](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/palm.svg) | The palm sways. |
+| [Passion flower](symbols/Plants%20and%20Trees/passion_flower.svg) | [Passion flower](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/passion_flower.svg) | The petals rotate around the centre. |
 
 ### [Religion Festival](symbols/Religion%20Festival/)
 
@@ -993,6 +998,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Mercury](symbols/Science%20Astronomy/Mercury.svg) | [Mercury](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Mercury.svg) | The planet turns once. |
 | [Milky Way](symbols/Science%20Astronomy/Milky_Way.svg) | [Milky Way](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Milky_Way.svg) | The galaxy turns with its stars. |
 | [Neptune](symbols/Science%20Astronomy/Neptune.svg) | [Neptune](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Neptune.svg) | The planet turns once. |
+
+### [Science Eco](symbols/Science%20Eco/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Permeable](symbols/Science%20Eco/permeable.svg) | [Permeable](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/permeable.svg) | The drops pass through the surface. |
 
 ### [Sport](symbols/Sport/)
 

@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-90 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+97 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -21,6 +21,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Bird](symbols/Animal%20Birds/bird.svg) | [Bird](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bird.svg) | The bird moves left. |
+| [Budgie](symbols/Animal%20Birds/budgie.svg) | [Budgie](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/budgie.svg) | The budgie rocks gently. |
 
 ### [Animal Features](symbols/Animal%20Features/)
 
@@ -55,6 +56,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Bee bumble](symbols/Animal%20Spiders%20and%20Insects/bee_bumble.svg) | [Bee bumble](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bee_bumble.svg) | The bee lifts into the air. |
 | [Bee honey](symbols/Animal%20Spiders%20and%20Insects/bee_honey.svg) | [Bee honey](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bee_honey.svg) | The bee lifts into the air. |
 | [Beetle](symbols/Animal%20Spiders%20and%20Insects/beetle.svg) | [Beetle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beetle.svg) | The beetle crawls forward. |
+| [Butterfly](symbols/Animal%20Spiders%20and%20Insects/butterfly.svg) | [Butterfly](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/butterfly.svg) | The butterfly flutters upward. |
 
 ### [Building Contents](symbols/Building%20Contents/)
 
@@ -169,6 +171,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Ball](symbols/Leisure%20Toys/ball.svg) | [Ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ball.svg) | The ball bounces twice. |
 | [Ball beach](symbols/Leisure%20Toys/ball_beach.svg) | [Ball beach](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ball_beach.svg) | The ball bounces twice. |
+| [Bubbles](symbols/Leisure%20Toys/bubbles.svg) | [Bubbles](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bubbles.svg) | The bubbles float upward. |
+| [Bubbles blow](symbols/Leisure%20Toys/bubbles_blow.svg) | [Bubbles blow](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bubbles_blow.svg) | The bubbles float upward. |
+| [Bus](symbols/Leisure%20Toys/bus.svg) | [Bus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bus.svg) | The bus drives right. |
 
 ### [Number Activity](symbols/Number%20Activity/)
 
@@ -246,6 +251,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Ambulance](symbols/Transport%20Road/ambulance.svg) | [Ambulance](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ambulance.svg) | The ambulance travels left. |
+| [Bus double decker](symbols/Transport%20Road/bus_double_decker.svg) | [Bus double decker](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bus_double_decker.svg) | The bus drives left. |
+| [Bus single decker](symbols/Transport%20Road/bus_single_decker.svg) | [Bus single decker](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bus_single_decker.svg) | The bus drives left. |
 
 ### [Transport Water](symbols/Transport%20Water/)
 

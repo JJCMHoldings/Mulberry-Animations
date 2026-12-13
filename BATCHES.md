@@ -258,3 +258,53 @@ Reviewed 50 symbols from `boxer_shorts.svg` through `brush_animal_,_to.svg`. Ani
 - `brother.svg`
 - `brown.svg`
 - `brush_animal_,_to.svg`
+
+## Batch 07
+
+Reviewed 50 symbols from `brush_hair_,_to.svg` through `cake_tin.svg`. Animated 7 and left 43 still.
+
+### Left still
+
+- `brush_hair_,_to.svg`
+- `brush_teeth_,_to.svg`
+- `brussel_sprouts.svg`
+- `bubble_bath.svg`
+- `bubble_gum_-_blow.svg`
+- `bubble_mixture.svg`
+- `bubble_wand.svg`
+- `bubble_wrap.svg`
+- `bucket.svg`
+- `buckle.svg`
+- `bud.svg`
+- `buffalo.svg`
+- `build_,_to.svg`
+- `bulb_holder.svg`
+- `bulb_holder_2.svg`
+- `bumpy.svg`
+- `bun_-_hot_cross.svg`
+- `bun_currant.svg`
+- `bunk_beds.svg`
+- `burn.svg`
+- `burn_2_,_to.svg`
+- `bush.svg`
+- `busy.svg`
+- `butter.svg`
+- `butternut_squash.svg`
+- `button.svg`
+- `C.svg`
+- `c_-_lower_case.svg`
+- `cabbage.svg`
+- `cable_tv.svg`
+- `cactus.svg`
+- `cafe.svg`
+- `cafe_2.svg`
+- `cage.svg`
+- `cake.svg`
+- `cake_bar.svg`
+- `cake_case.svg`
+- `cake_cup_cake.svg`
+- `cake_mix.svg`
+- `cake_slice.svg`
+- `cake_slice_2.svg`
+- `cake_sponge.svg`
+- `cake_tin.svg`

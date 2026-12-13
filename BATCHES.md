@@ -2573,3 +2573,49 @@ Reviewed 50 symbols from `this_week.svg` through `tomato_juice.svg`. Animated 12
 - `toilets.svg`
 - `tomato.svg`
 - `tomato_juice.svg`
+
+## Batch 64
+
+Reviewed 50 symbols from `tomato_slice.svg` through `triangle_right-angled.svg`. Animated 11 and left 39 still.
+
+### Left still
+
+- `tomato_slice.svg`
+- `tomb_1.svg`
+- `tomb_2.svg`
+- `tongs.svg`
+- `tooth.svg`
+- `toothache.svg`
+- `toothbrush.svg`
+- `toothbrush_electric.svg`
+- `toothpaste.svg`
+- `topsoil.svg`
+- `torch.svg`
+- `torch_2.svg`
+- `torch_3.svg`
+- `toss_pancake_,_to.svg`
+- `touch_,_to.svg`
+- `touch_screen.svg`
+- `toupee.svg`
+- `towel.svg`
+- `toy_box.svg`
+- `toy_soldier.svg`
+- `toys.svg`
+- `trace_,_to.svg`
+- `tracksuit.svg`
+- `traffic_lights.svg`
+- `trainers.svg`
+- `trampoline.svg`
+- `transparent.svg`
+- `trap.svg`
+- `trapezium.svg`
+- `travel.svg`
+- `tray.svg`
+- `tree.svg`
+- `tree_ornament_chocolate.svg`
+- `tree_trunk.svg`
+- `triangle_acute.svg`
+- `triangle_equilateral.svg`
+- `triangle_isosceles.svg`
+- `triangle_obtuse.svg`
+- `triangle_right-angled.svg`

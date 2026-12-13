@@ -1162,3 +1162,22 @@ Reviewed 50 symbols from `flag_Madagascar.svg` through `flag_Red_Cross.svg`. Ani
 ## Batch 29
 
 Reviewed 50 symbols from `flag_Romania.svg` through `flag_Tonga.svg`. Animated 50 and left 0 still.
+
+## Batch 30
+
+Reviewed 50 symbols from `flag_Trinidad_and_Tobago.svg` through `food.svg`. Animated 38 and left 12 still.
+
+### Left still
+
+- `flag_Viet_Nam.svg`
+- `flannel.svg`
+- `flat_tyre.svg`
+- `flatscreen_tv.svg`
+- `flipper.svg`
+- `float.svg`
+- `flour_plain.svg`
+- `flour_self_raising.svg`
+- `flush_toilet_,_to.svg`
+- `flute.svg`
+- `fold_clothes_,_to.svg`
+- `food.svg`

@@ -2201,3 +2201,40 @@ Reviewed 50 symbols from `salt.svg` through `screw.svg`. Animated 11 and left 39
 - `scoop_,_to.svg`
 - `score_goal_,_to.svg`
 - `screw.svg`
+
+## Batch 55
+
+Reviewed 50 symbols from `screwdriver.svg` through `sharp.svg`. Animated 20 and left 30 still.
+
+### Left still
+
+- `seal_envelope_,_to.svg`
+- `secretary_1a.svg`
+- `secretary_1b.svg`
+- `secretary_2a.svg`
+- `secretary_2b.svg`
+- `seedling.svg`
+- `seizure.svg`
+- `senses.svg`
+- `sensory_room.svg`
+- `serene_lady.svg`
+- `serene_man.svg`
+- `serve_,_to.svg`
+- `serve_2_,_to.svg`
+- `serviette.svg`
+- `set_table_,_to.svg`
+- `set_the_table_,_to.svg`
+- `settee_1.svg`
+- `settee_2.svg`
+- `seven.svg`
+- `seven_dots.svg`
+- `seventeen.svg`
+- `seventy.svg`
+- `seventy_five_percent.svg`
+- `sew_,_to.svg`
+- `shampoo.svg`
+- `shampoo_animal_,_to.svg`
+- `shampoo_hair_,_to.svg`
+- `shape_puzzle.svg`
+- `shapes.svg`
+- `shapesorter.svg`

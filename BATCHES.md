@@ -535,3 +535,52 @@ Reviewed 50 symbols from `cleaner_1b.svg` through `comb_animal_,_to.svg`. Animat
 - `colouring_book.svg`
 - `comb.svg`
 - `comb_animal_,_to.svg`
+
+## Batch 13
+
+Reviewed 50 symbols from `come_,_to.svg` through `corner_cabinet_2.svg`. Animated 8 and left 42 still.
+
+### Left still
+
+- `come_,_to.svg`
+- `comedy_tv.svg`
+- `communication_aid.svg`
+- `communication_aid_2.svg`
+- `communication_aid_chat_2.svg`
+- `communication_aid_gotalk_9p.svg`
+- `communication_aid_listen_to_me.svg`
+- `communication_aid_scan4.svg`
+- `communication_aid_techspeak_32.svg`
+- `communication_board.svg`
+- `communication_book.svg`
+- `communication_book_portable.svg`
+- `communication_device.svg`
+- `computer_1.svg`
+- `computer_2.svg`
+- `computer_art.svg`
+- `computer_cable.svg`
+- `computer_folder.svg`
+- `computer_folder_open.svg`
+- `computer_game.svg`
+- `computer_game_2.svg`
+- `computer_keyboard.svg`
+- `computer_monitor.svg`
+- `computer_programme.svg`
+- `computer_speaker.svg`
+- `concentrating_lady.svg`
+- `concentrating_man.svg`
+- `conical_flask.svg`
+- `cook_,_to.svg`
+- `cook_chef_1a.svg`
+- `cook_chef_1b.svg`
+- `cook_chef_2a.svg`
+- `cook_chef_2b.svg`
+- `cook_school_1a.svg`
+- `cook_school_1b.svg`
+- `cooker.svg`
+- `cooking_oil.svg`
+- `copy.svg`
+- `copy_,_to.svg`
+- `corned_beef.svg`
+- `corner_cabinet.svg`
+- `corner_cabinet_2.svg`

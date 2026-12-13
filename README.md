@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-155 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+163 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -126,6 +126,13 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Hello](symbols/Communication%20Conversation/hello.svg) | [Hello](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hello.svg) | The hand waves at the wrist. |
 
+### [Computer Icon](symbols/Computer%20Icon/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Computer folder open](symbols/Computer%20Icon/computer_folder_open_,_to.svg) | [Computer folder open](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/computer_folder_open_,_to.svg) | The arrow turns toward the folder. |
+| [Computer mouse 1](symbols/Computer%20Icon/computer_mouse_1.svg) | [Computer mouse 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/computer_mouse_1.svg) | The mouse slides from side to side. |
+
 ### [Descriptive Direction](symbols/Descriptive%20Direction/)
 
 | Symbol | Original | Change |
@@ -179,6 +186,13 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Afternoon](symbols/Descriptive%20Time/afternoon.svg) | [Afternoon](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/afternoon.svg) | The rays fade and return above the sun. |
 | [Autumn](symbols/Descriptive%20Time/autumn.svg) | [Autumn](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/autumn.svg) | The falling leaf drifts down. |
+
+### [Electrical Computer](symbols/Electrical%20Computer/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Computer mouse 2](symbols/Electrical%20Computer/computer_mouse_2.svg) | [Computer mouse 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/computer_mouse_2.svg) | The mouse slides from side to side. |
+| [Connection](symbols/Electrical%20Computer/connection.svg) | [Connection](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/connection.svg) | The bulb and rays brighten. |
 
 ### [Electrical General](symbols/Electrical%20General/)
 
@@ -262,6 +276,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Afraid man](symbols/People%20Feelings/afraid_man.svg) | [Afraid man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/afraid_man.svg) | The face trembles briefly. |
 | [Angry lady](symbols/People%20Feelings/angry_lady.svg) | [Angry lady](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/angry_lady.svg) | The head shakes briefly. |
 | [Angry man](symbols/People%20Feelings/angry_man.svg) | [Angry man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/angry_man.svg) | The head shakes briefly. |
+| [Confused lady](symbols/People%20Feelings/confused_lady.svg) | [Confused lady](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/confused_lady.svg) | The head tilts in puzzlement. |
+| [Confused man](symbols/People%20Feelings/confused_man.svg) | [Confused man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/confused_man.svg) | The head tilts in puzzlement. |
 
 ### [People Profession](symbols/People%20Profession/)
 
@@ -295,6 +311,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Atom](symbols/Science/atom.svg) | [Atom](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/atom.svg) | The atom turns around its nucleus. |
+
+### [Science Astronomy](symbols/Science%20Astronomy/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Comet](symbols/Science%20Astronomy/comet.svg) | [Comet](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/comet.svg) | The comet streaks left. |
 
 ### [Sport](symbols/Sport/)
 
@@ -362,6 +384,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Climb down](symbols/Verb/climb_down_,_to.svg) | [Climb down](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climb_down_,_to.svg) | The climber moves down. |
 | [Climb tree](symbols/Verb/climb_tree_,_to.svg) | [Climb tree](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climb_tree_,_to.svg) | The climber moves up. |
 | [Climb up](symbols/Verb/climb_up_,_to.svg) | [Climb up](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climb_up_,_to.svg) | The climber moves up. |
+| [Communicate](symbols/Verb/communicate_,_to.svg) | [Communicate](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/communicate_,_to.svg) | The speech bubble fades and returns. |
 | [Go](symbols/Verb/go_,_to.svg) | [Go](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_,_to.svg) | The arrow moves forward. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 

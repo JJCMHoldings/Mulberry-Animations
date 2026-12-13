@@ -1712,3 +1712,46 @@ Reviewed 50 symbols from `mobile_phone.svg` through `nail_care.svg`. Animated 20
 - `n_-_lower_case.svg`
 - `nail.svg`
 - `nail_care.svg`
+
+## Batch 44
+
+Reviewed 50 symbols from `nail_clippers.svg` through `nurse_2b.svg`. Animated 14 and left 36 still.
+
+### Left still
+
+- `nail_clippers.svg`
+- `nail_file.svg`
+- `nail_polish.svg`
+- `nail_polish_remover.svg`
+- `nappy.svg`
+- `near.svg`
+- `necklace_2.svg`
+- `need_toilet.svg`
+- `nest.svg`
+- `nest_of_tables.svg`
+- `networked_computers.svg`
+- `new_document.svg`
+- `newspaper.svg`
+- `newspaper_person_1a.svg`
+- `newspaper_person_1b.svg`
+- `newspaper_person_2a.svg`
+- `newspaper_person_2b.svg`
+- `night.svg`
+- `nightgown.svg`
+- `nine.svg`
+- `nine_dots.svg`
+- `nineteen.svg`
+- `ninety.svg`
+- `no_class.svg`
+- `no_smoking_sign.svg`
+- `noisy.svg`
+- `non-permeable.svg`
+- `non_speaking.svg`
+- `noodles.svg`
+- `nosey_cup.svg`
+- `notebook.svg`
+- `notepad.svg`
+- `nurse_1a.svg`
+- `nurse_1b.svg`
+- `nurse_2a.svg`
+- `nurse_2b.svg`

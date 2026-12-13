@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-739 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+753 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -223,6 +223,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Earrings](symbols/Clothes%20Jewellery/earrings.svg) | [Earrings](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/earrings.svg) | The earrings sway. |
+| [Necklace](symbols/Clothes%20Jewellery/necklace.svg) | [Necklace](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/necklace.svg) | The necklace swings. |
 
 ### [Clothes Sport](symbols/Clothes%20Sport/)
 
@@ -559,6 +560,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Forward](symbols/Descriptive%20Direction/forward.svg) | [Forward](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/forward.svg) | The arrow moves forward. |
 | [Forwards](symbols/Descriptive%20Direction/forwards.svg) | [Forwards](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/forwards.svg) | The arrow moves forward. |
 | [Left](symbols/Descriptive%20Direction/left.svg) | [Left](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/left.svg) | The arrow moves left. |
+| [North](symbols/Descriptive%20Direction/north.svg) | [North](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/north.svg) | The arrow moves north. |
+| [North east](symbols/Descriptive%20Direction/north_east.svg) | [North east](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/north_east.svg) | The diagonal arrow fades and returns. |
+| [North west](symbols/Descriptive%20Direction/north_west.svg) | [North west](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/north_west.svg) | The diagonal arrow fades and returns. |
 
 ### [Descriptive Position](symbols/Descriptive%20Position/)
 
@@ -584,6 +588,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Last 2](symbols/Descriptive%20Position/last_2.svg) | [Last 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/last_2.svg) | The arrow points to the last runner. |
 | [Lowest](symbols/Descriptive%20Position/lowest.svg) | [Lowest](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lowest.svg) | The dotted square drops below the other boxes. |
 | [Middle](symbols/Descriptive%20Position/middle.svg) | [Middle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/middle.svg) | The arrow moves back toward the middle square. |
+| [Next](symbols/Descriptive%20Position/next.svg) | [Next](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/next.svg) | The arrow turns toward the next square. |
 
 ### [Descriptive Quantity](symbols/Descriptive%20Quantity/)
 
@@ -609,6 +614,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Light](symbols/Descriptive%20Quantity/light.svg) | [Light](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/light.svg) | The dotted square rises. |
 | [Little](symbols/Descriptive%20Quantity/little.svg) | [Little](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/little.svg) | The arrow dips toward the smallest square. |
 | [Most](symbols/Descriptive%20Quantity/most.svg) | [Most](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/most.svg) | The slice moves out from the circle. |
+| [Neither](symbols/Descriptive%20Quantity/neither.svg) | [Neither](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/neither.svg) | The crosses and arrows dip together. |
 
 ### [Descriptive Shape](symbols/Descriptive%20Shape/)
 
@@ -649,6 +655,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Last month](symbols/Descriptive%20Time/last_month.svg) | [Last month](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/last_month.svg) | The arrow turns toward the previous calendar. |
 | [Minute](symbols/Descriptive%20Time/minute.svg) | [Minute](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/minute.svg) | The arrow turns clockwise above the clock. |
 | [Morning](symbols/Descriptive%20Time/morning.svg) | [Morning](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/morning.svg) | The sun brightens over the horizon. |
+| [Next month](symbols/Descriptive%20Time/next_month.svg) | [Next month](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/next_month.svg) | The arrow highlights the next period. |
+| [Next week](symbols/Descriptive%20Time/next_week.svg) | [Next week](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/next_week.svg) | The arrow turns toward the next week. |
+| [Now](symbols/Descriptive%20Time/now.svg) | [Now](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/now.svg) | The arrow dips back toward the clock. |
 
 ### [Drink Containers and measures](symbols/Drink%20Containers%20and%20measures/)
 
@@ -791,6 +800,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Lip bottom](symbols/Healthcare%20Body%20parts/lip_bottom.svg) | [Lip bottom](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lip_bottom.svg) | The arrow draws attention to the lip. |
 | [Lip top](symbols/Healthcare%20Body%20parts/lip_top.svg) | [Lip top](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lip_top.svg) | The arrow draws attention to the lip. |
 | [Mole](symbols/Healthcare%20Body%20parts/mole.svg) | [Mole](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mole.svg) | The arrow highlights the mole. |
+| [Neck](symbols/Healthcare%20Body%20parts/neck.svg) | [Neck](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/neck.svg) | The arrow moves back toward the neck. |
+| [Nostril](symbols/Healthcare%20Body%20parts/nostril.svg) | [Nostril](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/nostril.svg) | The arrow points back toward the nostril. |
 
 ### [Healthcare Grooming activities](symbols/Healthcare%20Grooming%20activities/)
 
@@ -926,6 +937,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Advent](symbols/Religion%20Festival/Advent.svg) | [Advent](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Advent.svg) | The flames dim and brighten above the candles. |
+| [Nativity](symbols/Religion%20Festival/Nativity.svg) | [Nativity](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Nativity.svg) | The star brightens. |
 
 ### [Religion General](symbols/Religion%20General/)
 
@@ -958,6 +970,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Mars](symbols/Science%20Astronomy/Mars.svg) | [Mars](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Mars.svg) | The planet turns once. |
 | [Mercury](symbols/Science%20Astronomy/Mercury.svg) | [Mercury](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Mercury.svg) | The planet turns once. |
 | [Milky Way](symbols/Science%20Astronomy/Milky_Way.svg) | [Milky Way](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Milky_Way.svg) | The galaxy turns with its stars. |
+| [Neptune](symbols/Science%20Astronomy/Neptune.svg) | [Neptune](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Neptune.svg) | The planet turns once. |
 
 ### [Sport](symbols/Sport/)
 
@@ -1100,6 +1113,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Look](symbols/Verb/look_,_to.svg) | [Look](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/look_,_to.svg) | The arrows point downward. |
 | [Miss bus](symbols/Verb/miss_bus_,_to.svg) | [Miss bus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/miss_bus_,_to.svg) | The bus moves away from the runner. |
 | [Move](symbols/Verb/move_,_to.svg) | [Move](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/move_,_to.svg) | The arrows highlight the arm movement. |
+| [Nod](symbols/Verb/nod_,_to.svg) | [Nod](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/nod_,_to.svg) | The head nods along the arrow. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)

@@ -1114,3 +1114,25 @@ Reviewed 50 symbols from `farmer_1b.svg` through `fire.svg`. Animated 14 and lef
 - `finger_puppet.svg`
 - `fingernails.svg`
 - `fir_tree.svg`
+
+## Batch 25
+
+Reviewed 50 symbols from `fire_engine.svg` through `flag_Belgium.svg`. Animated 35 and left 15 still.
+
+### Left still
+
+- `fire_helmet.svg`
+- `fire_hose.svg`
+- `fireplace.svg`
+- `first_aid_box.svg`
+- `first_base.svg`
+- `fish_,_to.svg`
+- `fish_and_chips.svg`
+- `fish_battered.svg`
+- `fish_burger.svg`
+- `fish_deep_fried.svg`
+- `fish_tank.svg`
+- `fist.svg`
+- `five.svg`
+- `five_dots.svg`
+- `flag_Ajman_Dubia_-_UAE.svg`

@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-260 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+295 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -15,6 +15,12 @@ For native apps, [layers.json](layers.json) contains the base and moving SVGs wi
 ## Categories
 
 Browse [all animation folders](symbols/) by [Mulberry English categories](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/scripts/data/symbol-info.csv). Each folder appears when its first animation is added.
+
+### [Animal Activity Feeding](symbols/Animal%20Activity%20Feeding/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Fish food](symbols/Animal%20Activity%20Feeding/fish_food.svg) | [Fish food](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fish_food.svg) | The food pellets fall. |
 
 ### [Animal Activity Grooming](symbols/Animal%20Activity%20Grooming/)
 
@@ -54,6 +60,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Dolphin](symbols/Animal%20Fish%20and%20Marine%20mammals/dolphin.svg) | [Dolphin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dolphin.svg) | The dolphin leaps upward. |
+| [Fish](symbols/Animal%20Fish%20and%20Marine%20mammals/fish.svg) | [Fish](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fish.svg) | The fish swims left. |
+| [Fish koi carp](symbols/Animal%20Fish%20and%20Marine%20mammals/fish_koi_carp.svg) | [Fish koi carp](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fish_koi_carp.svg) | The fish swims left. |
+| [Fish tropical](symbols/Animal%20Fish%20and%20Marine%20mammals/fish_tropical.svg) | [Fish tropical](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fish_tropical.svg) | The fish swims left. |
 
 ### [Animal Habitat](symbols/Animal%20Habitat/)
 
@@ -166,6 +175,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Christmas bell](symbols/Celebration%20Item/Christmas_bell.svg) | [Christmas bell](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Christmas_bell.svg) | The bell swings beneath the bow. |
 | [Christmas lights](symbols/Celebration%20Item/Christmas_lights.svg) | [Christmas lights](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Christmas_lights.svg) | The string of lights sways. |
 | [Fairy](symbols/Celebration%20Item/fairy.svg) | [Fairy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fairy.svg) | The fairy floats up. |
+| [Fireworks](symbols/Celebration%20Item/fireworks.svg) | [Fireworks](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fireworks.svg) | The sparks brighten. |
+| [Fireworks 2](symbols/Celebration%20Item/fireworks_2.svg) | [Fireworks 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fireworks_2.svg) | The sparkler swings. |
 
 ### [Clothes Jewellery](symbols/Clothes%20Jewellery/)
 
@@ -186,6 +197,37 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Computer folder open](symbols/Computer%20Icon/computer_folder_open_,_to.svg) | [Computer folder open](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/computer_folder_open_,_to.svg) | The arrow turns toward the folder. |
 | [Computer mouse 1](symbols/Computer%20Icon/computer_mouse_1.svg) | [Computer mouse 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/computer_mouse_1.svg) | The mouse slides from side to side. |
 | [Download](symbols/Computer%20Icon/download.svg) | [Download](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/download.svg) | The arrow drops toward the computer. |
+
+### [Country Flags](symbols/Country%20Flags/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Flag Aboriginal Peoples](symbols/Country%20Flags/flag_Aboriginal_Peoples.svg) | [Flag Aboriginal Peoples](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Aboriginal_Peoples.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Abu Dhabi - UAE](symbols/Country%20Flags/flag_Abu_Dhabi_-_UAE.svg) | [Flag Abu Dhabi - UAE](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Abu_Dhabi_-_UAE.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Afghanistan](symbols/Country%20Flags/flag_Afghanistan.svg) | [Flag Afghanistan](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Afghanistan.svg) | The flag swings gently from the foot of its pole. |
+| [Flag African Union](symbols/Country%20Flags/flag_African_Union.svg) | [Flag African Union](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_African_Union.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Aland Islands - Finland](symbols/Country%20Flags/flag_Aland_Islands_-_Finland.svg) | [Flag Aland Islands - Finland](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Aland_Islands_-_Finland.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Alaska](symbols/Country%20Flags/flag_Alaska.svg) | [Flag Alaska](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Alaska.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Albania](symbols/Country%20Flags/flag_Albania.svg) | [Flag Albania](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Albania.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Alderney](symbols/Country%20Flags/flag_Alderney.svg) | [Flag Alderney](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Alderney.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Algeria](symbols/Country%20Flags/flag_Algeria.svg) | [Flag Algeria](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Algeria.svg) | The flag swings gently from the foot of its pole. |
+| [Flag American Samoa](symbols/Country%20Flags/flag_American_Samoa.svg) | [Flag American Samoa](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_American_Samoa.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Andorra](symbols/Country%20Flags/flag_Andorra.svg) | [Flag Andorra](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Andorra.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Angola](symbols/Country%20Flags/flag_Angola.svg) | [Flag Angola](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Angola.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Anguilla](symbols/Country%20Flags/flag_Anguilla.svg) | [Flag Anguilla](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Anguilla.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Antartica](symbols/Country%20Flags/flag_Antartica.svg) | [Flag Antartica](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Antartica.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Antigua Barbuda](symbols/Country%20Flags/flag_Antigua_Barbuda.svg) | [Flag Antigua Barbuda](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Antigua_Barbuda.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Argentina](symbols/Country%20Flags/flag_Argentina.svg) | [Flag Argentina](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Argentina.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Armenia](symbols/Country%20Flags/flag_Armenia.svg) | [Flag Armenia](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Armenia.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Aruba](symbols/Country%20Flags/flag_Aruba.svg) | [Flag Aruba](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Aruba.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Asean](symbols/Country%20Flags/flag_Asean.svg) | [Flag Asean](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Asean.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Austria](symbols/Country%20Flags/flag_Austria.svg) | [Flag Austria](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Austria.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Azerbaijan](symbols/Country%20Flags/flag_Azerbaijan.svg) | [Flag Azerbaijan](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Azerbaijan.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Bahrain](symbols/Country%20Flags/flag_Bahrain.svg) | [Flag Bahrain](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Bahrain.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Bangladesh](symbols/Country%20Flags/flag_Bangladesh.svg) | [Flag Bangladesh](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Bangladesh.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Barbados](symbols/Country%20Flags/flag_Barbados.svg) | [Flag Barbados](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Barbados.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Belarus](symbols/Country%20Flags/flag_Belarus.svg) | [Flag Belarus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Belarus.svg) | The flag swings gently from the foot of its pole. |
+| [Flag Belgium](symbols/Country%20Flags/flag_Belgium.svg) | [Flag Belgium](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flag_Belgium.svg) | The flag swings gently from the foot of its pole. |
 
 ### [Descriptive Direction](symbols/Descriptive%20Direction/)
 
@@ -218,6 +260,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Bottom 2](symbols/Descriptive%20Position/bottom_2.svg) | [Bottom 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bottom_2.svg) | The arrow moves left toward the bottom box. |
 | [Close to](symbols/Descriptive%20Position/close_to.svg) | [Close to](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/close_to.svg) | The dotted square moves away and then returns close to the box. |
 | [Closed](symbols/Descriptive%20Position/closed.svg) | [Closed](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/closed.svg) | The arrow dips toward the dotted line. |
+| [First](symbols/Descriptive%20Position/first.svg) | [First](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/first.svg) | The arrow dips back to the first square. |
+| [First 2](symbols/Descriptive%20Position/first_2.svg) | [First 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/first_2.svg) | The arrow dips toward the first runner. |
 
 ### [Descriptive Quantity](symbols/Descriptive%20Quantity/)
 
@@ -525,6 +569,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Cart](symbols/Transport%20Road/cart.svg) | [Cart](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cart.svg) | The cart rolls left. |
 | [Coach](symbols/Transport%20Road/coach.svg) | [Coach](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/coach.svg) | The coach drives forward. |
 | [Dumper truck](symbols/Transport%20Road/dumper_truck.svg) | [Dumper truck](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dumper_truck.svg) | The truck drives left. |
+| [Fire engine](symbols/Transport%20Road/fire_engine.svg) | [Fire engine](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fire_engine.svg) | The fire engine drives left. |
 
 ### [Transport Water](symbols/Transport%20Water/)
 

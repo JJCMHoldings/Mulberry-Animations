@@ -1271,3 +1271,53 @@ Reviewed 50 symbols from `garlic_crusher.svg` through `grape_juice.svg`. Animate
 - `grandmother.svg`
 - `grandparents.svg`
 - `grape_juice.svg`
+
+## Batch 34
+
+Reviewed 50 symbols from `grapefruit.svg` through `hairdryer.svg`. Animated 7 and left 43 still.
+
+### Left still
+
+- `grapefruit.svg`
+- `grapefruit_juice.svg`
+- `grapes.svg`
+- `graph_column.svg`
+- `grass.svg`
+- `grate_,_to.svg`
+- `grater.svg`
+- `gravity.svg`
+- `gravy_boat.svg`
+- `green.svg`
+- `green_beans.svg`
+- `green_dark.svg`
+- `green_light.svg`
+- `greengrocer_1a.svg`
+- `greengrocer_1b.svg`
+- `greengrocer_2a.svg`
+- `greengrocer_2b.svg`
+- `grey_dark.svg`
+- `grey_light.svg`
+- `grill_,_to.svg`
+- `grill_pan.svg`
+- `group_work.svg`
+- `grow_,_to.svg`
+- `grow_hair_,_to.svg`
+- `grow_hair_2_,_to.svg`
+- `gum.svg`
+- `guy.svg`
+- `Guy_Fawkes.svg`
+- `gym_1.svg`
+- `H.svg`
+- `h_-_lower_case.svg`
+- `hair_bunches.svg`
+- `hair_conditioner.svg`
+- `hair_curler.svg`
+- `hair_curlers_electric.svg`
+- `hair_curling_tongs.svg`
+- `hair_dye.svg`
+- `hair_dye_1.svg`
+- `hair_plaits.svg`
+- `hair_ponytail.svg`
+- `hairbrush.svg`
+- `haircut.svg`
+- `hairdryer.svg`

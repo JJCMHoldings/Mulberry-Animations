@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-610 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+617 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -101,6 +101,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Fox](symbols/Animal%20Mammal/fox.svg) | [Fox](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fox.svg) | The fox moves right. |
 | [Giraffe](symbols/Animal%20Mammal/giraffe.svg) | [Giraffe](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/giraffe.svg) | The giraffe moves forward. |
 | [Gorilla](symbols/Animal%20Mammal/gorilla.svg) | [Gorilla](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/gorilla.svg) | The gorilla moves forward. |
+| [Guinea pig](symbols/Animal%20Mammal/guinea_pig.svg) | [Guinea pig](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/guinea_pig.svg) | The guinea pig moves forward. |
 
 ### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
 
@@ -592,6 +593,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Correct](symbols/Descriptive%20State/correct.svg) | [Correct](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/correct.svg) | The check mark comes into view. |
 | [Fire](symbols/Descriptive%20State/fire.svg) | [Fire](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fire.svg) | The flames sway. |
 | [Flame](symbols/Descriptive%20State/flame.svg) | [Flame](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flame.svg) | The flame sways. |
+| [Great](symbols/Descriptive%20State/great.svg) | [Great](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/great.svg) | The hands move together. |
 
 ### [Descriptive Time](symbols/Descriptive%20Time/)
 
@@ -760,6 +762,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Cymbals hand](symbols/Music%20Instrument/cymbals_hand.svg) | [Cymbals hand](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cymbals_hand.svg) | The cymbals shake. |
 | [Drum](symbols/Music%20Instrument/drum.svg) | [Drum](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drum.svg) | The sticks swing toward the drum. |
+| [Guitar](symbols/Music%20Instrument/guitar.svg) | [Guitar](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/guitar.svg) | The guitar rocks. |
 
 ### [Number Activity](symbols/Number%20Activity/)
 
@@ -808,6 +811,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Daffodil](symbols/Plants%20and%20Trees/daffodil.svg) | [Daffodil](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/daffodil.svg) | The flower sways. |
 | [Daisy](symbols/Plants%20and%20Trees/daisy.svg) | [Daisy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/daisy.svg) | The flower sways. |
 | [Flower](symbols/Plants%20and%20Trees/flower.svg) | [Flower](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flower.svg) | The flower sways. |
+| [Ground](symbols/Plants%20and%20Trees/ground.svg) | [Ground](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ground.svg) | The arrow dips toward the ground. |
 
 ### [Religion Festival](symbols/Religion%20Festival/)
 
@@ -947,6 +951,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Go in](symbols/Verb/go_in_,_to.svg) | [Go in](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_in_,_to.svg) | The arrow points into the room. |
 | [Go out 2](symbols/Verb/go_out_2_,_to.svg) | [Go out 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_out_2_,_to.svg) | The arrow points out of the room. |
 | [Go outside](symbols/Verb/go_outside_,_to.svg) | [Go outside](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_outside_,_to.svg) | The arrow moves back toward the person. |
+| [Gravy pour](symbols/Verb/gravy_pour_,_to.svg) | [Gravy pour](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/gravy_pour_,_to.svg) | The jug tilts to pour. |
+| [Grow 2](symbols/Verb/grow_2_,_to.svg) | [Grow 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/grow_2_,_to.svg) | Sunlight brightens above the shoot. |
+| [Guess](symbols/Verb/guess_,_to.svg) | [Guess](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/guess_,_to.svg) | The question bubble fades and returns. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)

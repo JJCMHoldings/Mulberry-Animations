@@ -2745,3 +2745,38 @@ Reviewed 50 symbols from `wallet.svg` through `wheelchair.svg`. Animated 16 and 
 - `weigh_food_,_to.svg`
 - `weigh_person_,_to.svg`
 - `wellington_boots.svg`
+
+## Batch 68
+
+Reviewed 50 symbols from `wheelchair_and_switch_mount.svg` through `wrapping_paper.svg`. Animated 22 and left 28 still.
+
+### Left still
+
+- `whisk_,_to.svg`
+- `whisper_,_to.svg`
+- `white.svg`
+- `whiteboard.svg`
+- `wife.svg`
+- `wig_1.svg`
+- `wig_2.svg`
+- `Wii.svg`
+- `Wii_Fit.svg`
+- `window.svg`
+- `wine.svg`
+- `winner.svg`
+- `winter.svg`
+- `wipe_table_,_to.svg`
+- `wire_break.svg`
+- `wishbone.svg`
+- `witches_hat.svg`
+- `wood.svg`
+- `wood_lathe.svg`
+- `wooden_spoon.svg`
+- `woodstain.svg`
+- `wool.svg`
+- `work_,_to.svg`
+- `work_2_,_to.svg`
+- `work_book.svg`
+- `worksheet.svg`
+- `wrap_,_to.svg`
+- `wrapping_paper.svg`

@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-1074 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+1096 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -76,6 +76,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Scales fish](symbols/Animal%20Features/scales_fish.svg) | [Scales fish](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/scales_fish.svg) | The fish swims left. |
 | [Wag tail](symbols/Animal%20Features/wag_tail_,_to.svg) | [Wag tail](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wag_tail_,_to.svg) | The tail wags. |
 | [Wag tail 2](symbols/Animal%20Features/wag_tail_2_,_to.svg) | [Wag tail 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wag_tail_2_,_to.svg) | The tail wags from side to side. |
+| [Whiskers](symbols/Animal%20Features/whiskers.svg) | [Whiskers](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/whiskers.svg) | The arrow points back toward the whiskers. |
+| [Wing](symbols/Animal%20Features/wing.svg) | [Wing](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wing.svg) | The wing flaps. |
 
 ### [Animal Fish and Marine mammals](symbols/Animal%20Fish%20and%20Marine%20mammals/)
 
@@ -149,6 +151,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Stag](symbols/Animal%20Mammal/stag.svg) | [Stag](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/stag.svg) | The stag moves left. |
 | [Stoat](symbols/Animal%20Mammal/stoat.svg) | [Stoat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/stoat.svg) | The stoat moves right. |
 | [Tiger](symbols/Animal%20Mammal/tiger.svg) | [Tiger](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/tiger.svg) | The tiger moves forward. |
+| [Wolf](symbols/Animal%20Mammal/wolf.svg) | [Wolf](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wolf.svg) | The wolf moves left. |
 
 ### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
 
@@ -208,6 +211,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Mop](symbols/Building%20Contents/mop.svg) | [Mop](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mop.svg) | The mop sweeps from side to side. |
 | [Scrubbing brush](symbols/Building%20Contents/scrubbing_brush.svg) | [Scrubbing brush](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/scrubbing_brush.svg) | The brush scrubs back and forth. |
 | [Vacuum cleaner 2](symbols/Building%20Contents/vacuum_cleaner_2.svg) | [Vacuum cleaner 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/vacuum_cleaner_2.svg) | The vacuum sweeps side to side. |
+| [Wheelie bin](symbols/Building%20Contents/wheelie_bin.svg) | [Wheelie bin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wheelie_bin.svg) | The bin tips onto its wheels. |
+| [Wheelie bin 2](symbols/Building%20Contents/wheelie_bin_2.svg) | [Wheelie bin 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wheelie_bin_2.svg) | The bin tips onto its wheels. |
+| [Wheelie bin 3](symbols/Building%20Contents/wheelie_bin_3.svg) | [Wheelie bin 3](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wheelie_bin_3.svg) | The bin tips onto its wheels. |
 
 ### [Building Equipment and devices](symbols/Building%20Equipment%20and%20devices/)
 
@@ -273,6 +279,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Monster](symbols/Celebration%20Item/monster.svg) | [Monster](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/monster.svg) | The monster lurches. |
 | [Rocket 2](symbols/Celebration%20Item/rocket_2.svg) | [Rocket 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rocket_2.svg) | The firework rises. |
 | [Tinsel](symbols/Celebration%20Item/tinsel.svg) | [Tinsel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/tinsel.svg) | The tinsel sways. |
+| [Witch](symbols/Celebration%20Item/witch.svg) | [Witch](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/witch.svg) | The witch flies forward. |
 
 ### [Clothes Accessories](symbols/Clothes%20Accessories/)
 
@@ -350,6 +357,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Sensory tube](symbols/Communication%20Aid/sensory_tube.svg) | [Sensory tube](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sensory_tube.svg) | The tube shakes side to side. |
 | [Step by step](symbols/Communication%20Aid/step_by_step.svg) | [Step by step](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/step_by_step.svg) | The shoe drops toward the button. |
 | [Switch mount](symbols/Communication%20Aid/switch_mount.svg) | [Switch mount](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/switch_mount.svg) | The switch arm tilts. |
+| [Wheelchair and switch mount](symbols/Communication%20Aid/wheelchair_and_switch_mount.svg) | [Wheelchair and switch mount](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wheelchair_and_switch_mount.svg) | The wheelchair rolls forward. |
+| [Wheelchair communication aid](symbols/Communication%20Aid/wheelchair_communication_aid.svg) | [Wheelchair communication aid](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wheelchair_communication_aid.svg) | The wheelchair rolls forward. |
 
 ### [Communication Conversation](symbols/Communication%20Conversation/)
 
@@ -719,6 +728,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Shallow](symbols/Descriptive%20Quantity/shallow.svg) | [Shallow](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/shallow.svg) | The arrow dips toward the shallow water. |
 | [Short 2](symbols/Descriptive%20Quantity/short_2.svg) | [Short 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/short_2.svg) | The arrow highlights the shorter bar. |
 | [Some](symbols/Descriptive%20Quantity/some.svg) | [Some](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/some.svg) | The arrow points to the selected squares. |
+| [Whole](symbols/Descriptive%20Quantity/whole.svg) | [Whole](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/whole.svg) | The arrow goes all the way around the circle. |
 
 ### [Descriptive Shape](symbols/Descriptive%20Shape/)
 
@@ -896,6 +906,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Rolling pin](symbols/Food%20Kitchen%20items/rolling_pin.svg) | [Rolling pin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rolling_pin.svg) | The rolling pin moves forward and back. |
 | [Sieve](symbols/Food%20Kitchen%20items/sieve.svg) | [Sieve](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sieve.svg) | The sieve shakes. |
 | [Teapot](symbols/Food%20Kitchen%20items/teapot.svg) | [Teapot](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/teapot.svg) | The teapot tips. |
+| [Whisk](symbols/Food%20Kitchen%20items/whisk.svg) | [Whisk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/whisk.svg) | The whisk swings from side to side. |
 
 ### [Food Meals and snacks](symbols/Food%20Meals%20and%20snacks/)
 
@@ -981,6 +992,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Trachea](symbols/Healthcare%20Body%20parts/trachea.svg) | [Trachea](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/trachea.svg) | The arrow points back toward the windpipe. |
 | [Underarm](symbols/Healthcare%20Body%20parts/underarm.svg) | [Underarm](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/underarm.svg) | The arrow points back to the crease. |
 | [Upper arm](symbols/Healthcare%20Body%20parts/upper_arm.svg) | [Upper arm](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/upper_arm.svg) | The arrow points back toward the upper arm. |
+| [Windpipe](symbols/Healthcare%20Body%20parts/windpipe.svg) | [Windpipe](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/windpipe.svg) | The arrow points back toward the windpipe. |
 
 ### [Healthcare Grooming activities](symbols/Healthcare%20Grooming%20activities/)
 
@@ -1116,6 +1128,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Sad man](symbols/People%20Feelings/sad_man.svg) | [Sad man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sad_man.svg) | The face lowers and lifts. |
 | [Surprised lady](symbols/People%20Feelings/surprised_lady.svg) | [Surprised lady](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/surprised_lady.svg) | The face lifts in surprise. |
 | [Surprised man](symbols/People%20Feelings/surprised_man.svg) | [Surprised man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/surprised_man.svg) | The face lifts in surprise. |
+| [Worried lady](symbols/People%20Feelings/worried_lady.svg) | [Worried lady](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/worried_lady.svg) | The head tilts in concern. |
+| [Worried man](symbols/People%20Feelings/worried_man.svg) | [Worried man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/worried_man.svg) | The head tilts in concern. |
 
 ### [People Profession](symbols/People%20Profession/)
 
@@ -1187,6 +1201,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [What](symbols/Question/what.svg) | [What](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/what.svg) | The question mark becomes clear. |
+| [When](symbols/Question/when.svg) | [When](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/when.svg) | The question mark appears beside the clock. |
+| [Where](symbols/Question/where.svg) | [Where](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/where.svg) | The arrows highlight the different directions. |
+| [Where 1](symbols/Question/where_1.svg) | [Where 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/where_1.svg) | The question mark appears in the house. |
+| [Which](symbols/Question/which.svg) | [Which](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/which.svg) | The two choices appear together. |
+| [Who](symbols/Question/who.svg) | [Who](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/who.svg) | The question mark appears beside the person. |
+| [Why](symbols/Question/why.svg) | [Why](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/why.svg) | The question marks fade and return. |
 
 ### [Religion Festival](symbols/Religion%20Festival/)
 
@@ -1237,6 +1257,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Star](symbols/Science%20Astronomy/star.svg) | [Star](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/star.svg) | The star brightens. |
 | [Uranus](symbols/Science%20Astronomy/Uranus.svg) | [Uranus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Uranus.svg) | The planet and its rings tilt. |
 | [Venus](symbols/Science%20Astronomy/Venus.svg) | [Venus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Venus.svg) | The planet turns. |
+| [World](symbols/Science%20Astronomy/world.svg) | [World](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/world.svg) | The globe turns. |
 
 ### [Science Eco](symbols/Science%20Eco/)
 
@@ -1500,6 +1521,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Walk](symbols/Verb/walk_,_to.svg) | [Walk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/walk_,_to.svg) | The walker moves forward. |
 | [Walk up to](symbols/Verb/walk_up_to_,_to.svg) | [Walk up to](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/walk_up_to_,_to.svg) | The arrow points toward the other person. |
 | [Want](symbols/Verb/want_,_to.svg) | [Want](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/want_,_to.svg) | The dotted square moves toward the hands. |
+| [Wiggle](symbols/Verb/wiggle_,_to.svg) | [Wiggle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wiggle_,_to.svg) | The finger wiggles side to side. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)
 

@@ -1158,3 +1158,7 @@ Reviewed 50 symbols from `flag_Madagascar.svg` through `flag_Red_Cross.svg`. Ani
 
 - `flag_Northern_Cyprus.svg`
 - `flag_Pakistan.svg`
+
+## Batch 29
+
+Reviewed 50 symbols from `flag_Romania.svg` through `flag_Tonga.svg`. Animated 50 and left 0 still.

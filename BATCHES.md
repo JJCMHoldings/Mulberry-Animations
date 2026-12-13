@@ -2395,3 +2395,48 @@ Reviewed 50 symbols from `spotty_2.svg` through `stir_fry.svg`. Animated 10 and 
 - `sting_bee.svg`
 - `stir_,_to.svg`
 - `stir_fry.svg`
+
+## Batch 60
+
+Reviewed 50 symbols from `stir_fry_,_to.svg` through `sweetcorn.svg`. Animated 12 and left 38 still.
+
+### Left still
+
+- `stir_fry_,_to.svg`
+- `stir_mix_,_to.svg`
+- `stock.svg`
+- `stock_cubes.svg`
+- `stomach.svg`
+- `stone.svg`
+- `stool.svg`
+- `straight.svg`
+- `strain_,_to.svg`
+- `straw.svg`
+- `strawberry.svg`
+- `strawberry_jam.svg`
+- `stretch_,_to.svg`
+- `string.svg`
+- `striped.svg`
+- `stroke_,_to.svg`
+- `strong.svg`
+- `stubble.svg`
+- `study_,_to.svg`
+- `stuffing.svg`
+- `subsoil.svg`
+- `subtract.svg`
+- `sugar_bowl.svg`
+- `sugar_brown.svg`
+- `sugar_white.svg`
+- `suit_-_ladys.svg`
+- `suit_-_mans.svg`
+- `sum.svg`
+- `sun_lounger.svg`
+- `sunglasses.svg`
+- `sunscreen.svg`
+- `surgery_health_centre.svg`
+- `sweatshirt.svg`
+- `swede.svg`
+- `sweet.svg`
+- `sweet_2.svg`
+- `sweet_potato.svg`
+- `sweetcorn.svg`

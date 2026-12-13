@@ -2070,3 +2070,49 @@ Reviewed 50 symbols from `pureed_food_2.svg` through `rattle_snake.svg`. Animate
 - `rake_2_,_to.svg`
 - `ram.svg`
 - `ramp.svg`
+
+## Batch 52
+
+Reviewed 50 symbols from `ravioli.svg` through `right.svg`. Animated 11 and left 39 still.
+
+### Left still
+
+- `ravioli.svg`
+- `razor.svg`
+- `razor_electric.svg`
+- `read_,_to.svg`
+- `read_2_,_to.svg`
+- `read_3_,_to.svg`
+- `read_book_,_to.svg`
+- `ready.svg`
+- `ready_2.svg`
+- `ready_meal.svg`
+- `ready_meal_lamb.svg`
+- `receive_,_to.svg`
+- `recipe.svg`
+- `rectangle.svg`
+- `recycle_bin.svg`
+- `recycling_bins.svg`
+- `red.svg`
+- `refridgerate_,_to.svg`
+- `refuse_collector_1a.svg`
+- `refuse_collector_1b.svg`
+- `refuse_collector_2a.svg`
+- `refuse_collector_2b.svg`
+- `relax_,_to.svg`
+- `relax_2_,_to.svg`
+- `relax_3_,_to.svg`
+- `remote_control.svg`
+- `remove_,_to.svg`
+- `rest_,_to.svg`
+- `retire_,_to.svg`
+- `retired.svg`
+- `rhombus.svg`
+- `rhubarb.svg`
+- `ribbon.svg`
+- `rice.svg`
+- `rice_cake.svg`
+- `rice_packet.svg`
+- `ride_car_,_to.svg`
+- `riding_hat.svg`
+- `rifle.svg`

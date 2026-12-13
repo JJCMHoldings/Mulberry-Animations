@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-837 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+848 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -125,6 +125,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Polar bear](symbols/Animal%20Mammal/polar_bear.svg) | [Polar bear](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/polar_bear.svg) | The polar bear moves forward. |
 | [Rabbit](symbols/Animal%20Mammal/rabbit.svg) | [Rabbit](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rabbit.svg) | The rabbit hops. |
 | [Rat](symbols/Animal%20Mammal/rat.svg) | [Rat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rat.svg) | The rat scurries left. |
+| [Reindeer](symbols/Animal%20Mammal/reindeer.svg) | [Reindeer](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/reindeer.svg) | The reindeer moves left. |
+| [Rhinoceros](symbols/Animal%20Mammal/rhinoceros.svg) | [Rhinoceros](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rhinoceros.svg) | The rhino moves forward. |
 
 ### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
 
@@ -303,6 +305,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Download](symbols/Computer%20Icon/download.svg) | [Download](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/download.svg) | The arrow drops toward the computer. |
 | [Inbox](symbols/Computer%20Icon/inbox.svg) | [Inbox](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/inbox.svg) | The arrow reappears above the inbox. |
 | [Install software](symbols/Computer%20Icon/install_software.svg) | [Install software](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/install_software.svg) | The arrow points toward the computer. |
+| [Receive email](symbols/Computer%20Icon/receive_email_,_to.svg) | [Receive email](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/receive_email_,_to.svg) | The arrow moves toward the computer. |
 
 ### [Country Flags](symbols/Country%20Flags/)
 
@@ -579,6 +582,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [North west](symbols/Descriptive%20Direction/north_west.svg) | [North west](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/north_west.svg) | The diagonal arrow fades and returns. |
 | [Out](symbols/Descriptive%20Direction/out.svg) | [Out](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/out.svg) | The arrow moves outward. |
 | [Point](symbols/Descriptive%20Direction/point_,_to.svg) | [Point](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/point_,_to.svg) | The hand points forward. |
+| [Right](symbols/Descriptive%20Direction/right.svg) | [Right](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/right.svg) | The arrow moves right. |
 
 ### [Descriptive Position](symbols/Descriptive%20Position/)
 
@@ -1049,6 +1053,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Permeable](symbols/Science%20Eco/permeable.svg) | [Permeable](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/permeable.svg) | The drops pass through the surface. |
+| [Recycle logo](symbols/Science%20Eco/recycle_logo.svg) | [Recycle logo](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/recycle_logo.svg) | The recycling arrows turn together. |
 
 ### [Sport](symbols/Sport/)
 
@@ -1065,6 +1070,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Kick ball 1](symbols/Sport/kick_ball_1_,_to.svg) | [Kick ball 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kick_ball_1_,_to.svg) | The ball moves forward. |
 | [Kick ball 2](symbols/Sport/kick_ball_2_,_to.svg) | [Kick ball 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kick_ball_2_,_to.svg) | The ball moves forward. |
 | [Race athletics](symbols/Sport/race_athletics.svg) | [Race athletics](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/race_athletics.svg) | The runners race left. |
+| [Ride horse](symbols/Sport/ride_horse_,_to.svg) | [Ride horse](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ride_horse_,_to.svg) | The horse and rider move forward. |
 
 ### [Sport Accessories](symbols/Sport%20Accessories/)
 
@@ -1133,6 +1139,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Petrol tanker](symbols/Transport%20Road/petrol_tanker.svg) | [Petrol tanker](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/petrol_tanker.svg) | The tanker drives left. |
 | [Police car](symbols/Transport%20Road/police_car.svg) | [Police car](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/police_car.svg) | The police car drives right. |
 | [Post van](symbols/Transport%20Road/post_van.svg) | [Post van](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/post_van.svg) | The van drives right. |
+| [Refuse lorry](symbols/Transport%20Road/refuse_lorry.svg) | [Refuse lorry](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/refuse_lorry.svg) | The truck drives left. |
 
 ### [Transport Water](symbols/Transport%20Water/)
 
@@ -1217,6 +1224,10 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Put in](symbols/Verb/put_in_,_to.svg) | [Put in](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/put_in_,_to.svg) | The arrow shows where to put the block. |
 | [Put on lid](symbols/Verb/put_on_lid_,_to.svg) | [Put on lid](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/put_on_lid_,_to.svg) | The arrow points toward the lid. |
 | [Raise feet](symbols/Verb/raise_feet_,_to.svg) | [Raise feet](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/raise_feet_,_to.svg) | The arrow sweeps up toward the feet. |
+| [Reach for](symbols/Verb/reach_for_,_to.svg) | [Reach for](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/reach_for_,_to.svg) | The ball drops away from the fingers. |
+| [Return](symbols/Verb/return_,_to.svg) | [Return](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/return_,_to.svg) | The arrow moves back. |
+| [Return book](symbols/Verb/return_book_,_to.svg) | [Return book](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/return_book_,_to.svg) | The arrow points back. |
+| [Rewind](symbols/Verb/rewind.svg) | [Rewind](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rewind.svg) | The triangles fade and return. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)

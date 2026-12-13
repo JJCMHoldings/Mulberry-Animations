@@ -1632,3 +1632,46 @@ Reviewed 50 symbols from `lowest.svg` through `measuring_jug.svg`. Animated 7 an
 - `mayonnaise.svg`
 - `measuring_cups.svg`
 - `measuring_jug.svg`
+
+## Batch 42
+
+Reviewed 50 symbols from `measuring_spoons.svg` through `mixer.svg`. Animated 14 and left 36 still.
+
+### Left still
+
+- `measuring_spoons.svg`
+- `meat.svg`
+- `meatballs_and_spaghetti.svg`
+- `medal.svg`
+- `medicine.svg`
+- `medicine_cabinet.svg`
+- `meet_,_to.svg`
+- `melon.svg`
+- `memory_card.svg`
+- `mens_toilet.svg`
+- `menu.svg`
+- `meringues.svg`
+- `messy_clothes.svg`
+- `messy_room.svg`
+- `microphone.svg`
+- `microscope.svg`
+- `microwave.svg`
+- `milk.svg`
+- `milk_2_litre.svg`
+- `milk_bottle.svg`
+- `milk_carton.svg`
+- `milk_person_1a.svg`
+- `milk_person_1b.svg`
+- `milk_person_2a.svg`
+- `milk_person_2b.svg`
+- `milkshake.svg`
+- `milkshake_banana.svg`
+- `milkshake_chocolate.svg`
+- `milkshake_strawberry.svg`
+- `mince_pie.svg`
+- `minced_meat.svg`
+- `mints.svg`
+- `mirror.svg`
+- `mirror_1.svg`
+- `mirror_2.svg`
+- `mittens.svg`

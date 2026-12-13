@@ -753,3 +753,60 @@ Reviewed 50 symbols from `country_Jordan.svg` through `country_Rwanda.svg`. Anim
 - `country_Romania.svg`
 - `country_Russian_Federation.svg`
 - `country_Rwanda.svg`
+
+## Batch 17
+
+Reviewed 50 symbols from `country_Samoa.svg` through `cover_food_,_to.svg`. Animated 0 and left 50 still.
+
+### Left still
+
+- `country_Samoa.svg`
+- `country_Sao_Tome_Principe.svg`
+- `country_Saudi_Arabia.svg`
+- `country_Scotland.svg`
+- `country_Senegal.svg`
+- `country_Seychelles.svg`
+- `country_Sierra_Leone.svg`
+- `country_Singapore.svg`
+- `country_Slovenia.svg`
+- `country_Solomon_Islands.svg`
+- `country_Somalia.svg`
+- `country_Somaliland.svg`
+- `country_South_Africa.svg`
+- `country_South_Korea.svg`
+- `country_Sri_Lanka.svg`
+- `country_St._Kitts_and_Nevis.svg`
+- `country_St_Vincent_Grenadines.svg`
+- `country_Suriname.svg`
+- `country_Sweden.svg`
+- `country_Switzerland.svg`
+- `country_Syria.svg`
+- `country_Taiwan.svg`
+- `country_Tanzania.svg`
+- `country_Thailand.svg`
+- `country_The_Azores.svg`
+- `country_The_Bahamas.svg`
+- `country_The_Czech_Republic.svg`
+- `country_The_Faroe_Islands.svg`
+- `country_The_Gambia.svg`
+- `country_The_Netherlands.svg`
+- `country_The_Sudan.svg`
+- `country_Togo.svg`
+- `country_Trinidad_and_Tobago.svg`
+- `country_Tunisia.svg`
+- `country_Turkey.svg`
+- `country_Ukraine.svg`
+- `country_United_Arab_Emirates.svg`
+- `country_United_Kingdom.svg`
+- `country_United_States.svg`
+- `country_Uzbekistan.svg`
+- `country_Vanuatu.svg`
+- `country_Venezuela.svg`
+- `country_Viet_Nam.svg`
+- `country_Wakes_Island.svg`
+- `country_Wales.svg`
+- `country_Western_Sahara.svg`
+- `country_Yemen.svg`
+- `country_Zambia.svg`
+- `courgette.svg`
+- `cover_food_,_to.svg`

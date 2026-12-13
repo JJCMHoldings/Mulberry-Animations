@@ -308,3 +308,51 @@ Reviewed 50 symbols from `brush_hair_,_to.svg` through `cake_tin.svg`. Animated 
 - `cake_slice_2.svg`
 - `cake_sponge.svg`
 - `cake_tin.svg`
+
+## Batch 08
+
+Reviewed 50 symbols from `calculator.svg` through `carpenter_1a.svg`. Animated 9 and left 41 still.
+
+### Left still
+
+- `calculator.svg`
+- `calendar.svg`
+- `calendar_month.svg`
+- `camera.svg`
+- `camera_compact.svg`
+- `camera_SLR.svg`
+- `camp_,_to.svg`
+- `can_opener.svg`
+- `can_opener_electric.svg`
+- `candy_cane.svg`
+- `candy_floss.svg`
+- `candy_hearts.svg`
+- `canoe.svg`
+- `cap.svg`
+- `car_boot.svg`
+- `car_bumper.svg`
+- `car_mechanic_1a.svg`
+- `car_mechanic_1b.svg`
+- `car_mechanic_2a.svg`
+- `car_mechanic_2b.svg`
+- `carbohydrates.svg`
+- `card.svg`
+- `cardboard.svg`
+- `care_assistant_1a.svg`
+- `care_assistant_1b.svg`
+- `care_assistant_2a.svg`
+- `care_assistant_2b.svg`
+- `care_assistant_3a.svg`
+- `care_assistant_3b.svg`
+- `care_assistant_4a.svg`
+- `care_assistant_4b.svg`
+- `care_assistant_5a.svg`
+- `care_assistant_5b.svg`
+- `care_assistant_6a.svg`
+- `care_assistant_6b.svg`
+- `caretaker_1a.svg`
+- `caretaker_1b.svg`
+- `caretaker_2a.svg`
+- `caretaker_2b.svg`
+- `carol_singer.svg`
+- `carpenter_1a.svg`

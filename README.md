@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-97 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+106 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -47,6 +47,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Badger 2](symbols/Animal%20Mammal/badger_2.svg) | [Badger 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/badger_2.svg) | The badger moves left. |
 | [Bat](symbols/Animal%20Mammal/bat.svg) | [Bat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bat.svg) | The bat flies upward. |
 | [Bear](symbols/Animal%20Mammal/bear.svg) | [Bear](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bear.svg) | The bear moves forward. |
+| [Camel](symbols/Animal%20Mammal/camel.svg) | [Camel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/camel.svg) | The camel moves forward. |
 
 ### [Animal Spiders and Insects](symbols/Animal%20Spiders%20and%20Insects/)
 
@@ -86,6 +87,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Balloon](symbols/Celebration%20Item/balloon.svg) | [Balloon](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/balloon.svg) | The balloon rises. |
 | [Birthday cake](symbols/Celebration%20Item/birthday_cake.svg) | [Birthday cake](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/birthday_cake.svg) | The candle flames dim and brighten. |
 | [Broomstick](symbols/Celebration%20Item/broomstick.svg) | [Broomstick](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/broomstick.svg) | The broom sweeps from side to side. |
+| [Candle 2](symbols/Celebration%20Item/candle_2.svg) | [Candle 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/candle_2.svg) | The candle flame sways above the wick. |
 
 ### [Communication Conversation](symbols/Communication%20Conversation/)
 
@@ -150,6 +152,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Ankle](symbols/Healthcare%20Body%20parts/ankle.svg) | [Ankle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ankle.svg) | The arrow points in toward the ankle. |
 | [Back 1](symbols/Healthcare%20Body%20parts/back_1.svg) | [Back 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/back_1.svg) | The arrow points toward the back. |
 | [Bottom 3](symbols/Healthcare%20Body%20parts/bottom_3.svg) | [Bottom 3](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bottom_3.svg) | The arrow points inward. |
+| [Calf](symbols/Healthcare%20Body%20parts/calf.svg) | [Calf](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/calf.svg) | The arrow points toward the calf. |
 
 ### [Healthcare Medical conditions](symbols/Healthcare%20Medical%20conditions/)
 
@@ -174,6 +177,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Bubbles](symbols/Leisure%20Toys/bubbles.svg) | [Bubbles](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bubbles.svg) | The bubbles float upward. |
 | [Bubbles blow](symbols/Leisure%20Toys/bubbles_blow.svg) | [Bubbles blow](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bubbles_blow.svg) | The bubbles float upward. |
 | [Bus](symbols/Leisure%20Toys/bus.svg) | [Bus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bus.svg) | The bus drives right. |
+| [Car toy](symbols/Leisure%20Toys/car_toy.svg) | [Car toy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/car_toy.svg) | The car drives right. |
 
 ### [Number Activity](symbols/Number%20Activity/)
 
@@ -253,6 +257,10 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Ambulance](symbols/Transport%20Road/ambulance.svg) | [Ambulance](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ambulance.svg) | The ambulance travels left. |
 | [Bus double decker](symbols/Transport%20Road/bus_double_decker.svg) | [Bus double decker](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bus_double_decker.svg) | The bus drives left. |
 | [Bus single decker](symbols/Transport%20Road/bus_single_decker.svg) | [Bus single decker](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bus_single_decker.svg) | The bus drives left. |
+| [Car](symbols/Transport%20Road/car.svg) | [Car](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/car.svg) | The car drives right. |
+| [Car 2](symbols/Transport%20Road/car_2.svg) | [Car 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/car_2.svg) | The car drives right. |
+| [Car transporter](symbols/Transport%20Road/car_transporter.svg) | [Car transporter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/car_transporter.svg) | The truck moves forward. |
+| [Caravan](symbols/Transport%20Road/caravan.svg) | [Caravan](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/caravan.svg) | The caravan rolls to the right. |
 
 ### [Transport Water](symbols/Transport%20Water/)
 
@@ -269,6 +277,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Blink](symbols/Verb/blink_,_to.svg) | [Blink](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/blink_,_to.svg) | The arrow dips back toward the eyelid. |
 | [Bounce](symbols/Verb/bounce_,_to.svg) | [Bounce](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bounce_,_to.svg) | The person bounces above the curved marks. |
 | [Bounce ball](symbols/Verb/bounce_ball_,_to.svg) | [Bounce ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bounce_ball_,_to.svg) | The ball drops and rebounds. |
+| [Call out](symbols/Verb/call_out_,_to.svg) | [Call out](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/call_out_,_to.svg) | The sound marks fade and return. |
 | [Go](symbols/Verb/go_,_to.svg) | [Go](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_,_to.svg) | The arrow moves forward. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 

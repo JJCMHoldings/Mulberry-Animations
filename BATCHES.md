@@ -3108,3 +3108,33 @@ Added 50 previously skipped symbols. None in this batch were left out.
 - [spine.svg](symbols/Healthcare%20Body%20parts/spine.svg)
 - [skin.svg](symbols/Healthcare%20Body%20parts/skin.svg)
 - [body_outline.svg](symbols/Healthcare%20Body%20parts/body_outline.svg)
+
+## Batch 74
+
+Added 25 previously skipped symbols. None in this batch were left out.
+
+- [arm.svg](symbols/Healthcare%20Body%20parts/arm.svg)
+- [leg.svg](symbols/Healthcare%20Body%20parts/leg.svg)
+- [foot.svg](symbols/Healthcare%20Body%20parts/foot.svg)
+- [forearm.svg](symbols/Healthcare%20Body%20parts/forearm.svg)
+- [sole.svg](symbols/Healthcare%20Body%20parts/sole.svg)
+- [gum.svg](symbols/Healthcare%20Body%20parts/gum.svg)
+- [lips_1.svg](symbols/Healthcare%20Body%20parts/lips_1.svg)
+- [penis.svg](symbols/Healthcare%20Body%20parts/penis.svg)
+- [vagina.svg](symbols/Healthcare%20Body%20parts/vagina.svg)
+- [hairdryer.svg](symbols/Healthcare%20Grooming%20items/hairdryer.svg)
+- [roll_on_deodorant.svg](symbols/Healthcare%20Grooming%20items/roll_on_deodorant.svg)
+- [nail_file.svg](symbols/Healthcare%20Grooming%20items/nail_file.svg)
+- [nail_polish_remover.svg](symbols/Healthcare%20Grooming%20items/nail_polish_remover.svg)
+- [potty_chair.svg](symbols/Healthcare%20Grooming%20items/potty_chair.svg)
+- [razor_electric.svg](symbols/Healthcare%20Grooming%20items/razor_electric.svg)
+- [deodorant_spray.svg](symbols/Healthcare%20Grooming%20items/deodorant_spray.svg)
+- [aftershave.svg](symbols/Healthcare%20Grooming%20items/aftershave.svg)
+- [baby_oil.svg](symbols/Healthcare%20Grooming%20items/baby_oil.svg)
+- [baby_powder.svg](symbols/Healthcare%20Grooming%20items/baby_powder.svg)
+- [bubble_bath.svg](symbols/Healthcare%20Grooming%20items/bubble_bath.svg)
+- [shower_cap.svg](symbols/Healthcare%20Grooming%20items/shower_cap.svg)
+- [perfume.svg](symbols/Healthcare%20Grooming%20items/perfume.svg)
+- [nail_polish.svg](symbols/Healthcare%20Grooming%20items/nail_polish.svg)
+- [hairspray.svg](symbols/Healthcare%20Grooming%20items/hairspray.svg)
+- [cotton_bud.svg](symbols/Healthcare%20Grooming%20items/cotton_bud.svg)

@@ -2,7 +2,7 @@
 
 [Animation guide and attribution](../README.md) · [Batch log](../BATCHES.md) · [Native layers](../layers.json)
 
-The 3,436 English originals include 1,310 symbols with animations and 2,126 left still. Choose a folder to browse SVGs or open its table to compare each animation with the original. Folder names follow the [Mulberry English catalogue](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/scripts/data/symbol-info.csv).
+The 3,436 English originals include 1,335 symbols with animations and 2,101 left still. Choose a folder to browse SVGs or open its table to compare each animation with the original. Folder names follow the [Mulberry English catalogue](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/scripts/data/symbol-info.csv).
 
 | Category | Animated | Left still | Original and change |
 | --- | ---: | ---: | --- |
@@ -79,9 +79,9 @@ The 3,436 English originals include 1,310 symbols with animations and 2,126 left
 | [Food Sweets and desserts](Food%20Sweets%20and%20desserts/) | 2 | 34 | [View table](../README.md#food-sweets-and-desserts) |
 | Food Vegetables and salad | 0 | 3 | — |
 | [Food Vegetables and salads](Food%20Vegetables%20and%20salads/) | 3 | 52 | [View table](../README.md#food-vegetables-and-salads) |
-| [Healthcare Body parts](Healthcare%20Body%20parts/) | 74 | 19 | [View table](../README.md#healthcare-body-parts) |
+| [Healthcare Body parts](Healthcare%20Body%20parts/) | 83 | 10 | [View table](../README.md#healthcare-body-parts) |
 | [Healthcare Grooming activities](Healthcare%20Grooming%20activities/) | 33 | 1 | [View table](../README.md#healthcare-grooming-activities) |
-| [Healthcare Grooming items](Healthcare%20Grooming%20items/) | 55 | 21 | [View table](../README.md#healthcare-grooming-items) |
+| [Healthcare Grooming items](Healthcare%20Grooming%20items/) | 71 | 5 | [View table](../README.md#healthcare-grooming-items) |
 | [Healthcare Medical conditions](Healthcare%20Medical%20conditions/) | 8 | 11 | [View table](../README.md#healthcare-medical-conditions) |
 | [Healthcare Medical items](Healthcare%20Medical%20items/) | 8 | 16 | [View table](../README.md#healthcare-medical-items) |
 | [Holiday and travel](Holiday%20and%20travel/) | 7 | 9 | [View table](../README.md#holiday-and-travel) |

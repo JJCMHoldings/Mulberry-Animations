@@ -1193,3 +1193,43 @@ Reviewed 50 symbols from `food_blender.svg` through `football_kit_West_Ham_Unite
 - `food_bowl_horse.svg`
 - `foot.svg`
 - `football_kit_Chelsea.svg`
+
+## Batch 32
+
+Reviewed 50 symbols from `football_kit_Wigan_Athletic.svg` through `garlic_bread.svg`. Animated 17 and left 33 still.
+
+### Left still
+
+- `forearm.svg`
+- `fork.svg`
+- `fork_adapted.svg`
+- `forty.svg`
+- `four.svg`
+- `four_dots.svg`
+- `fourteen.svg`
+- `frankincense.svg`
+- `freckles.svg`
+- `french_stick.svg`
+- `friction.svg`
+- `fridge.svg`
+- `fried_breakfast.svg`
+- `fromage_frais.svg`
+- `front_door.svg`
+- `fruit.svg`
+- `fruit_tree.svg`
+- `fry_,_to.svg`
+- `frying_pan.svg`
+- `funnel.svg`
+- `funny_laugh.svg`
+- `furniture.svg`
+- `fuzzy.svg`
+- `G.svg`
+- `g_-_lower_case.svg`
+- `garden_chair_folding.svg`
+- `garden_clippers.svg`
+- `gardener_1a.svg`
+- `gardener_1b.svg`
+- `gardener_2a.svg`
+- `gardener_2b.svg`
+- `garlic.svg`
+- `garlic_bread.svg`

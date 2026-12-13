@@ -943,3 +943,42 @@ Reviewed 50 symbols from `dessert_menu.svg` through `dolphin.svg`. Animated 10 a
 - `dog_kennel.svg`
 - `doidy_cup.svg`
 - `doll.svg`
+
+## Batch 21
+
+Reviewed 50 symbols from `donkey.svg` through `dry_hands_,_to.svg`. Animated 18 and left 32 still.
+
+### Left still
+
+- `door.svg`
+- `door_2.svg`
+- `double_bed.svg`
+- `doughnut.svg`
+- `download_,_to.svg`
+- `draining_board.svg`
+- `drama.svg`
+- `drama_class.svg`
+- `draw_,_to.svg`
+- `drawer.svg`
+- `drawing_pin.svg`
+- `dress.svg`
+- `dresser.svg`
+- `dressing_gown.svg`
+- `dressing_table.svg`
+- `drill_bit.svg`
+- `drill_electric.svg`
+- `drink.svg`
+- `drink_,_to.svg`
+- `drink_2_,_to.svg`
+- `drink_3_,_to.svg`
+- `drink_consistency_firm_spoon.svg`
+- `drink_consistency_juice_straw.svg`
+- `drinks.svg`
+- `drive_,_to.svg`
+- `dropper_pipette.svg`
+- `drown_,_to.svg`
+- `dry.svg`
+- `dry_face_,_to.svg`
+- `dry_hair_,_to.svg`
+- `dry_hair_2_,_to.svg`
+- `dry_hands_,_to.svg`

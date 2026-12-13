@@ -1181,3 +1181,15 @@ Reviewed 50 symbols from `flag_Trinidad_and_Tobago.svg` through `food.svg`. Anim
 - `flute.svg`
 - `fold_clothes_,_to.svg`
 - `food.svg`
+
+## Batch 31
+
+Reviewed 50 symbols from `food_blender.svg` through `football_kit_West_Ham_United.svg`. Animated 45 and left 5 still.
+
+### Left still
+
+- `food_blender.svg`
+- `food_bowl_dog.svg`
+- `food_bowl_horse.svg`
+- `foot.svg`
+- `football_kit_Chelsea.svg`

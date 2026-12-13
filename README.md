@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-529 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+574 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -186,6 +186,53 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Earrings](symbols/Clothes%20Jewellery/earrings.svg) | [Earrings](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/earrings.svg) | The earrings sway. |
+
+### [Clothes Sport](symbols/Clothes%20Sport/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Football kit Arsenal](symbols/Clothes%20Sport/football_kit_Arsenal.svg) | [Football kit Arsenal](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Arsenal.svg) | The small player jumps beside the kit. |
+| [Football kit Aston Villa](symbols/Clothes%20Sport/football_kit_Aston_Villa.svg) | [Football kit Aston Villa](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Aston_Villa.svg) | The small player jumps beside the kit. |
+| [Football kit Barnsley](symbols/Clothes%20Sport/football_kit_Barnsley.svg) | [Football kit Barnsley](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Barnsley.svg) | The small player jumps beside the kit. |
+| [Football kit Birmingham](symbols/Clothes%20Sport/football_kit_Birmingham.svg) | [Football kit Birmingham](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Birmingham.svg) | The small player jumps beside the kit. |
+| [Football kit Blackburn Rovers](symbols/Clothes%20Sport/football_kit_Blackburn_Rovers.svg) | [Football kit Blackburn Rovers](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Blackburn_Rovers.svg) | The small player jumps beside the kit. |
+| [Football kit Blackpool](symbols/Clothes%20Sport/football_kit_Blackpool.svg) | [Football kit Blackpool](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Blackpool.svg) | The small player jumps beside the kit. |
+| [Football kit blank](symbols/Clothes%20Sport/football_kit_blank.svg) | [Football kit blank](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_blank.svg) | The small player jumps beside the kit. |
+| [Football kit Bolton Wanderers](symbols/Clothes%20Sport/football_kit_Bolton_Wanderers.svg) | [Football kit Bolton Wanderers](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Bolton_Wanderers.svg) | The small player drops and springs back beside the kit. |
+| [Football kit Bristol City](symbols/Clothes%20Sport/football_kit_Bristol_City.svg) | [Football kit Bristol City](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Bristol_City.svg) | The small player jumps beside the kit. |
+| [Football kit Burnley](symbols/Clothes%20Sport/football_kit_Burnley.svg) | [Football kit Burnley](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Burnley.svg) | The small player jumps beside the kit. |
+| [Football kit Cardiff](symbols/Clothes%20Sport/football_kit_Cardiff.svg) | [Football kit Cardiff](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Cardiff.svg) | The small player jumps beside the kit. |
+| [Football kit Coventry](symbols/Clothes%20Sport/football_kit_Coventry.svg) | [Football kit Coventry](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Coventry.svg) | The small player jumps beside the kit. |
+| [Football kit Crystal Palace](symbols/Clothes%20Sport/football_kit_Crystal_Palace.svg) | [Football kit Crystal Palace](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Crystal_Palace.svg) | The small player jumps beside the kit. |
+| [Football kit Derby](symbols/Clothes%20Sport/football_kit_Derby.svg) | [Football kit Derby](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Derby.svg) | The small player jumps beside the kit. |
+| [Football kit Doncaster](symbols/Clothes%20Sport/football_kit_Doncaster.svg) | [Football kit Doncaster](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Doncaster.svg) | The small player jumps beside the kit. |
+| [Football kit Everton](symbols/Clothes%20Sport/football_kit_Everton.svg) | [Football kit Everton](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Everton.svg) | The small player jumps beside the kit. |
+| [Football kit Fulham](symbols/Clothes%20Sport/football_kit_Fulham.svg) | [Football kit Fulham](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Fulham.svg) | The small player jumps beside the kit. |
+| [Football kit Hull City](symbols/Clothes%20Sport/football_kit_Hull_City.svg) | [Football kit Hull City](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Hull_City.svg) | The small player jumps beside the kit. |
+| [Football kit Ipswich](symbols/Clothes%20Sport/football_kit_Ipswich.svg) | [Football kit Ipswich](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Ipswich.svg) | The small player jumps beside the kit. |
+| [Football kit Leicester](symbols/Clothes%20Sport/football_kit_Leicester.svg) | [Football kit Leicester](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Leicester.svg) | The small player jumps beside the kit. |
+| [Football kit Liverpool](symbols/Clothes%20Sport/football_kit_Liverpool.svg) | [Football kit Liverpool](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Liverpool.svg) | The small player jumps beside the kit. |
+| [Football kit Manchester City](symbols/Clothes%20Sport/football_kit_Manchester_City.svg) | [Football kit Manchester City](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Manchester_City.svg) | The small player jumps beside the kit. |
+| [Football kit Manchester United](symbols/Clothes%20Sport/football_kit_Manchester_United.svg) | [Football kit Manchester United](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Manchester_United.svg) | The small player jumps beside the kit. |
+| [Football kit Middlesbrough](symbols/Clothes%20Sport/football_kit_Middlesbrough.svg) | [Football kit Middlesbrough](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Middlesbrough.svg) | The small player jumps beside the kit. |
+| [Football kit Newcastle United](symbols/Clothes%20Sport/football_kit_Newcastle_United.svg) | [Football kit Newcastle United](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Newcastle_United.svg) | The small player jumps beside the kit. |
+| [Football kit Nottingham Forest](symbols/Clothes%20Sport/football_kit_Nottingham_Forest.svg) | [Football kit Nottingham Forest](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Nottingham_Forest.svg) | The small player jumps beside the kit. |
+| [Football kit Peterborough](symbols/Clothes%20Sport/football_kit_Peterborough.svg) | [Football kit Peterborough](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Peterborough.svg) | The small player jumps beside the kit. |
+| [Football kit Plymouth Argyle](symbols/Clothes%20Sport/football_kit_Plymouth_Argyle.svg) | [Football kit Plymouth Argyle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Plymouth_Argyle.svg) | The small player drops and springs back beside the kit. |
+| [Football kit Portsmouth](symbols/Clothes%20Sport/football_kit_Portsmouth.svg) | [Football kit Portsmouth](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Portsmouth.svg) | The small player jumps beside the kit. |
+| [Football kit Preston](symbols/Clothes%20Sport/football_kit_Preston.svg) | [Football kit Preston](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Preston.svg) | The small player drops and springs back beside the kit. |
+| [Football kit QPR](symbols/Clothes%20Sport/football_kit_QPR.svg) | [Football kit QPR](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_QPR.svg) | The small player jumps beside the kit. |
+| [Football kit Reading](symbols/Clothes%20Sport/football_kit_Reading.svg) | [Football kit Reading](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Reading.svg) | The small player jumps beside the kit. |
+| [Football kit Scunthorpe](symbols/Clothes%20Sport/football_kit_Scunthorpe.svg) | [Football kit Scunthorpe](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Scunthorpe.svg) | The small player jumps beside the kit. |
+| [Football kit Sheffield United](symbols/Clothes%20Sport/football_kit_Sheffield_United.svg) | [Football kit Sheffield United](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Sheffield_United.svg) | The small player jumps beside the kit. |
+| [Football kit Sheffield Weds](symbols/Clothes%20Sport/football_kit_Sheffield_Weds.svg) | [Football kit Sheffield Weds](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Sheffield_Weds.svg) | The small player jumps beside the kit. |
+| [Football kit Spurs](symbols/Clothes%20Sport/football_kit_Spurs.svg) | [Football kit Spurs](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Spurs.svg) | The small player jumps beside the kit. |
+| [Football kit Stoke City](symbols/Clothes%20Sport/football_kit_Stoke_City.svg) | [Football kit Stoke City](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Stoke_City.svg) | The small player jumps beside the kit. |
+| [Football kit Sunderland](symbols/Clothes%20Sport/football_kit_Sunderland.svg) | [Football kit Sunderland](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Sunderland.svg) | The small player jumps beside the kit. |
+| [Football kit Swansea](symbols/Clothes%20Sport/football_kit_Swansea.svg) | [Football kit Swansea](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Swansea.svg) | The small player jumps beside the kit. |
+| [Football kit Watford](symbols/Clothes%20Sport/football_kit_Watford.svg) | [Football kit Watford](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_Watford.svg) | The small player jumps beside the kit. |
+| [Football kit West Bromwich](symbols/Clothes%20Sport/football_kit_West_Bromwich.svg) | [Football kit West Bromwich](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_West_Bromwich.svg) | The small player jumps beside the kit. |
+| [Football kit West Ham United](symbols/Clothes%20Sport/football_kit_West_Ham_United.svg) | [Football kit West Ham United](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football_kit_West_Ham_United.svg) | The small player jumps beside the kit. |
 
 ### [Communication Conversation](symbols/Communication%20Conversation/)
 
@@ -593,6 +640,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Delicious food](symbols/Food%20Feeding%20and%20eating/delicious_food.svg) | [Delicious food](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/delicious_food.svg) | The heart lifts beside the face. |
 | [Dinner hot](symbols/Food%20Feeding%20and%20eating/dinner_hot.svg) | [Dinner hot](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dinner_hot.svg) | Steam rises. |
 | [Drink consistency honey cup](symbols/Food%20Feeding%20and%20eating/drink_consistency_honey_cup.svg) | [Drink consistency honey cup](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drink_consistency_honey_cup.svg) | The drops fall from the spoon. |
+| [Food hot](symbols/Food%20Feeding%20and%20eating/food_hot.svg) | [Food hot](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/food_hot.svg) | Steam rises above the food. |
 
 ### [Food Kitchen actions](symbols/Food%20Kitchen%20actions/)
 
@@ -605,6 +653,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Dinner cold](symbols/Food%20Meals%20and%20snacks/dinner_cold.svg) | [Dinner cold](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dinner_cold.svg) | The snowflake fades and returns. |
+| [Food cold](symbols/Food%20Meals%20and%20snacks/food_cold.svg) | [Food cold](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/food_cold.svg) | The snowflake fades and returns. |
 
 ### [Food Sweets and desserts](symbols/Food%20Sweets%20and%20desserts/)
 
@@ -779,6 +828,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Bowling strike](symbols/Sport%20Accessories/bowling_strike.svg) | [Bowling strike](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bowling_strike.svg) | The pins tumble around the ball. |
 | [Climbing rock](symbols/Sport%20Accessories/climbing_rock.svg) | [Climbing rock](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climbing_rock.svg) | The climber moves up. |
 | [Cricket ball](symbols/Sport%20Accessories/cricket_ball.svg) | [Cricket ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cricket_ball.svg) | The cricket ball spins. |
+| [Football](symbols/Sport%20Accessories/football.svg) | [Football](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/football.svg) | The football turns once. |
 
 ### [Tools Workshop](symbols/Tools%20Workshop/)
 

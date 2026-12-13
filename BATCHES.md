@@ -1755,3 +1755,49 @@ Reviewed 50 symbols from `nail_clippers.svg` through `nurse_2b.svg`. Animated 14
 - `nurse_1b.svg`
 - `nurse_2a.svg`
 - `nurse_2b.svg`
+
+## Batch 45
+
+Reviewed 50 symbols from `nuts.svg` through `ostrich.svg`. Animated 11 and left 39 still.
+
+### Left still
+
+- `nuts.svg`
+- `O.svg`
+- `o_-_lower_case.svg`
+- `occupational_therapist_1a.svg`
+- `occupational_therapist_1b.svg`
+- `occupational_therapist_2a.svg`
+- `occupational_therapist_2b.svg`
+- `octagon.svg`
+- `office_block.svg`
+- `old_object.svg`
+- `old_person_1.svg`
+- `old_person_2.svg`
+- `old_person_3.svg`
+- `olive_oil.svg`
+- `olives.svg`
+- `olympic_games.svg`
+- `olympic_rings.svg`
+- `olympic_torch.svg`
+- `olympic_torch_2.svg`
+- `omelette.svg`
+- `one.svg`
+- `one_dot.svg`
+- `one_third.svg`
+- `onion.svg`
+- `onion_rings.svg`
+- `opaque.svg`
+- `open.svg`
+- `open_door_,_to.svg`
+- `open_door_1_,_to.svg`
+- `open_shop.svg`
+- `open_tin_,_to.svg`
+- `operating_theatre.svg`
+- `operation.svg`
+- `orange.svg`
+- `orange_2.svg`
+- `orange_fizzy_drink.svg`
+- `orange_juice.svg`
+- `orange_squash.svg`
+- `order_1_,_to.svg`

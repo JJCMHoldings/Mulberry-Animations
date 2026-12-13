@@ -2704,3 +2704,44 @@ Reviewed 50 symbols from `usb_stick.svg` through `wall.svg`. Animated 14 and lef
 - `walking_frame.svg`
 - `walking_stick.svg`
 - `walkman.svg`
+
+## Batch 67
+
+Reviewed 50 symbols from `wallet.svg` through `wheelchair.svg`. Animated 16 and left 34 still.
+
+### Left still
+
+- `wallet.svg`
+- `walnut.svg`
+- `wardrobe.svg`
+- `warm_fire.svg`
+- `warning_light.svg`
+- `wash_clothes_,_to.svg`
+- `wash_face_,_to.svg`
+- `wash_hands_,_to.svg`
+- `wash_up_,_to.svg`
+- `washing_powder.svg`
+- `washing_up_bowl.svg`
+- `washing_up_liquid.svg`
+- `waste_paper_bin.svg`
+- `watch.svg`
+- `watch_,_to.svg`
+- `water.svg`
+- `water_bottle_hamster.svg`
+- `water_bowl.svg`
+- `water_pistol.svg`
+- `water_plants_,_to.svg`
+- `water_table.svg`
+- `watermelon.svg`
+- `waterproof.svg`
+- `weak_link.svg`
+- `wear_helmet_,_to.svg`
+- `web_address.svg`
+- `webbed_foot.svg`
+- `weeds.svg`
+- `week.svg`
+- `week_1.svg`
+- `weigh_,_to.svg`
+- `weigh_food_,_to.svg`
+- `weigh_person_,_to.svg`
+- `wellington_boots.svg`

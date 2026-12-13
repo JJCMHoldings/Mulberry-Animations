@@ -2661,3 +2661,46 @@ Reviewed 50 symbols from `triangle_scalene.svg` through `Uranus.svg`. Animated 1
 - `undress_,_to.svg`
 - `unlock_,_to.svg`
 - `untie_,_to.svg`
+
+## Batch 66
+
+Reviewed 50 symbols from `usb_stick.svg` through `wall.svg`. Animated 14 and left 36 still.
+
+### Left still
+
+- `usb_stick.svg`
+- `use_computer_,_to.svg`
+- `V.svg`
+- `v_-_lower_case.svg`
+- `vacuum_cleaner_1.svg`
+- `vacuum_cleaner_hand_held.svg`
+- `vagina.svg`
+- `varnish.svg`
+- `vase.svg`
+- `vegetables.svg`
+- `verbs_collective.svg`
+- `vertical_blinds.svg`
+- `vest.svg`
+- `vice.svg`
+- `video_camera.svg`
+- `video_player.svg`
+- `video_tape.svg`
+- `vinegar.svg`
+- `visit_,_to.svg`
+- `visitor_1a.svg`
+- `visitor_1b.svg`
+- `visor_2.svg`
+- `vomit_,_to.svg`
+- `vote_,_to.svg`
+- `W.svg`
+- `w_-_lower_case.svg`
+- `wafer.svg`
+- `waistcoat.svg`
+- `wait_,_to.svg`
+- `wait_table_,_to.svg`
+- `wake_up_,_to.svg`
+- `walk_downstairs_,_to.svg`
+- `walk_upstairs_,_to.svg`
+- `walking_frame.svg`
+- `walking_stick.svg`
+- `walkman.svg`

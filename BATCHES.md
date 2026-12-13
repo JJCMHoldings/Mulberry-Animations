@@ -1233,3 +1233,41 @@ Reviewed 50 symbols from `football_kit_Wigan_Athletic.svg` through `garlic_bread
 - `gardener_2b.svg`
 - `garlic.svg`
 - `garlic_bread.svg`
+
+## Batch 33
+
+Reviewed 50 symbols from `garlic_crusher.svg` through `grape_juice.svg`. Animated 19 and left 31 still.
+
+### Left still
+
+- `garlic_crusher.svg`
+- `geography.svg`
+- `geography_class.svg`
+- `get_dressed_,_to.svg`
+- `get_out_of_chair_,_to.svg`
+- `give_,_to.svg`
+- `give_up_cake_,_to.svg`
+- `give_up_foods_,_to.svg`
+- `glass.svg`
+- `glass_,_drinking.svg`
+- `glasses.svg`
+- `globe.svg`
+- `gloves.svg`
+- `glue.svg`
+- `glue_stick.svg`
+- `go_through_door_,_to.svg`
+- `goal.svg`
+- `gold_bar.svg`
+- `golf.svg`
+- `golf_club.svg`
+- `good.svg`
+- `good_person.svg`
+- `goose_roast.svg`
+- `gooseberry.svg`
+- `grab_,_to.svg`
+- `grab_1_,_to.svg`
+- `grains.svg`
+- `grandfather.svg`
+- `grandmother.svg`
+- `grandparents.svg`
+- `grape_juice.svg`

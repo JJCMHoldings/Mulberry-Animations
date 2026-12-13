@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-591 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+610 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -41,6 +41,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Dove](symbols/Animal%20Birds/dove.svg) | [Dove](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dove.svg) | The dove rises. |
 | [Duck](symbols/Animal%20Birds/duck.svg) | [Duck](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/duck.svg) | The duck moves forward. |
 | [Flamingo](symbols/Animal%20Birds/flamingo.svg) | [Flamingo](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flamingo.svg) | The flamingo shifts its weight. |
+| [Goose](symbols/Animal%20Birds/goose.svg) | [Goose](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/goose.svg) | The goose moves right. |
 
 ### [Animal Crustacean and Molluscs](symbols/Animal%20Crustacean%20and%20Molluscs/)
 
@@ -64,6 +65,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Fish](symbols/Animal%20Fish%20and%20Marine%20mammals/fish.svg) | [Fish](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fish.svg) | The fish swims left. |
 | [Fish koi carp](symbols/Animal%20Fish%20and%20Marine%20mammals/fish_koi_carp.svg) | [Fish koi carp](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fish_koi_carp.svg) | The fish swims left. |
 | [Fish tropical](symbols/Animal%20Fish%20and%20Marine%20mammals/fish_tropical.svg) | [Fish tropical](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fish_tropical.svg) | The fish swims left. |
+| [Goldfish](symbols/Animal%20Fish%20and%20Marine%20mammals/goldfish.svg) | [Goldfish](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/goldfish.svg) | The goldfish swims left. |
 
 ### [Animal Habitat](symbols/Animal%20Habitat/)
 
@@ -72,6 +74,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Aquarium](symbols/Animal%20Habitat/aquarium.svg) | [Aquarium](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/aquarium.svg) | The lower fish swims to the left. |
 | [Beehive](symbols/Animal%20Habitat/beehive.svg) | [Beehive](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beehive.svg) | The bee flies higher. |
 | [Bees nest](symbols/Animal%20Habitat/bees_nest.svg) | [Bees nest](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bees_nest.svg) | The bee flies away from the nest. |
+| [Goldfish bowl](symbols/Animal%20Habitat/goldfish_bowl.svg) | [Goldfish bowl](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/goldfish_bowl.svg) | The fish swims across the bowl. |
 
 ### [Animal Mammal](symbols/Animal%20Mammal/)
 
@@ -96,6 +99,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Elephant](symbols/Animal%20Mammal/elephant.svg) | [Elephant](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/elephant.svg) | The elephant moves forward. |
 | [Ferret](symbols/Animal%20Mammal/ferret.svg) | [Ferret](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ferret.svg) | The ferret moves forward. |
 | [Fox](symbols/Animal%20Mammal/fox.svg) | [Fox](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fox.svg) | The fox moves right. |
+| [Giraffe](symbols/Animal%20Mammal/giraffe.svg) | [Giraffe](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/giraffe.svg) | The giraffe moves forward. |
+| [Gorilla](symbols/Animal%20Mammal/gorilla.svg) | [Gorilla](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/gorilla.svg) | The gorilla moves forward. |
 
 ### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
 
@@ -128,6 +133,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Dragonfly](symbols/Animal%20Spiders%20and%20Insects/dragonfly.svg) | [Dragonfly](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dragonfly.svg) | The dragonfly flies upward. |
 | [Earwig](symbols/Animal%20Spiders%20and%20Insects/earwig.svg) | [Earwig](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/earwig.svg) | The insect crawls upward. |
 | [Fly](symbols/Animal%20Spiders%20and%20Insects/fly.svg) | [Fly](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fly.svg) | The fly rises. |
+| [Gnat](symbols/Animal%20Spiders%20and%20Insects/gnat.svg) | [Gnat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/gnat.svg) | The gnat flies up. |
 
 ### [Building Contents](symbols/Building%20Contents/)
 
@@ -188,6 +194,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Fairy](symbols/Celebration%20Item/fairy.svg) | [Fairy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fairy.svg) | The fairy floats up. |
 | [Fireworks](symbols/Celebration%20Item/fireworks.svg) | [Fireworks](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fireworks.svg) | The sparks brighten. |
 | [Fireworks 2](symbols/Celebration%20Item/fireworks_2.svg) | [Fireworks 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fireworks_2.svg) | The sparkler swings. |
+| [Ghost](symbols/Celebration%20Item/ghost.svg) | [Ghost](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ghost.svg) | The ghost sways in the air. |
 
 ### [Clothes Jewellery](symbols/Clothes%20Jewellery/)
 
@@ -655,6 +662,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Dinner hot](symbols/Food%20Feeding%20and%20eating/dinner_hot.svg) | [Dinner hot](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dinner_hot.svg) | Steam rises. |
 | [Drink consistency honey cup](symbols/Food%20Feeding%20and%20eating/drink_consistency_honey_cup.svg) | [Drink consistency honey cup](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drink_consistency_honey_cup.svg) | The drops fall from the spoon. |
 | [Food hot](symbols/Food%20Feeding%20and%20eating/food_hot.svg) | [Food hot](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/food_hot.svg) | Steam rises above the food. |
+| [Good to drink](symbols/Food%20Feeding%20and%20eating/good_to_drink.svg) | [Good to drink](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/good_to_drink.svg) | The thumbs-up gesture rocks gently. |
+| [Good to eat](symbols/Food%20Feeding%20and%20eating/good_to_eat.svg) | [Good to eat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/good_to_eat.svg) | The thumbs-up gesture rocks gently. |
+| [Good to eat 2](symbols/Food%20Feeding%20and%20eating/good_to_eat_2.svg) | [Good to eat 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/good_to_eat_2.svg) | The thumbs-up gesture rocks gently. |
 
 ### [Food Kitchen actions](symbols/Food%20Kitchen%20actions/)
 
@@ -928,8 +938,22 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Fall over](symbols/Verb/fall_over_,_to.svg) | [Fall over](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fall_over_,_to.svg) | The person tips forward. |
 | [Flip coin](symbols/Verb/flip_coin_,_to.svg) | [Flip coin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flip_coin_,_to.svg) | The coin drops toward the hand. |
 | [Forward wind](symbols/Verb/forward_wind.svg) | [Forward wind](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/forward_wind.svg) | The forward triangles brighten. |
+| [Get](symbols/Verb/get_,_to.svg) | [Get](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/get_,_to.svg) | The ball moves back into reach. |
+| [Get off bus](symbols/Verb/get_off_bus_,_to.svg) | [Get off bus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/get_off_bus_,_to.svg) | The curved arrow fades and returns. |
+| [Get on bus](symbols/Verb/get_on_bus_,_to.svg) | [Get on bus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/get_on_bus_,_to.svg) | The curved arrow fades and returns. |
+| [Get up](symbols/Verb/get_up_,_to.svg) | [Get up](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/get_up_,_to.svg) | The curved arrow highlights the movement. |
+| [Get up 2](symbols/Verb/get_up_2_,_to.svg) | [Get up 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/get_up_2_,_to.svg) | The arrow points up. |
 | [Go](symbols/Verb/go_,_to.svg) | [Go](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_,_to.svg) | The arrow moves forward. |
+| [Go in](symbols/Verb/go_in_,_to.svg) | [Go in](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_in_,_to.svg) | The arrow points into the room. |
+| [Go out 2](symbols/Verb/go_out_2_,_to.svg) | [Go out 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_out_2_,_to.svg) | The arrow points out of the room. |
+| [Go outside](symbols/Verb/go_outside_,_to.svg) | [Go outside](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_outside_,_to.svg) | The arrow moves back toward the person. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
+
+### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Glitter](symbols/Work%20and%20School%20Stationery/glitter.svg) | [Glitter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/glitter.svg) | The glitter falls back down. |
 
 ### [Work and School Timetable](symbols/Work%20and%20School%20Timetable/)
 

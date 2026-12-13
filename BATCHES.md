@@ -356,3 +356,44 @@ Reviewed 50 symbols from `calculator.svg` through `carpenter_1a.svg`. Animated 9
 - `caretaker_2b.svg`
 - `carol_singer.svg`
 - `carpenter_1a.svg`
+
+## Batch 09
+
+Reviewed 50 symbols from `carpenter_1b.svg` through `chair_computer.svg`. Animated 16 and left 34 still.
+
+### Left still
+
+- `carpenter_1b.svg`
+- `carpenter_2a.svg`
+- `carpenter_2b.svg`
+- `carrot.svg`
+- `carton_1.svg`
+- `carton_2.svg`
+- `carve_meat_,_to.svg`
+- `cash_point.svg`
+- `cashew.svg`
+- `casserole.svg`
+- `casserole_1.svg`
+- `casserole_2.svg`
+- `cassette_tape.svg`
+- `castle.svg`
+- `castor_sugar.svg`
+- `cat_bed.svg`
+- `cat_biscuits.svg`
+- `cat_food.svg`
+- `cauliflower.svg`
+- `CD_player_personal.svg`
+- `ceiling_light.svg`
+- `celebrate_birthday.svg`
+- `celeriac.svg`
+- `celery.svg`
+- `cement_mixer.svg`
+- `cereal.svg`
+- `cereal_bowl.svg`
+- `cereal_box_bran.svg`
+- `cereal_box_museli.svg`
+- `cereal_bran.svg`
+- `cereal_museli.svg`
+- `certificate.svg`
+- `chair.svg`
+- `chair_computer.svg`

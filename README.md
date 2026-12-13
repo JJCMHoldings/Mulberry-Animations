@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-106 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+122 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -48,6 +48,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Bat](symbols/Animal%20Mammal/bat.svg) | [Bat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bat.svg) | The bat flies upward. |
 | [Bear](symbols/Animal%20Mammal/bear.svg) | [Bear](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bear.svg) | The bear moves forward. |
 | [Camel](symbols/Animal%20Mammal/camel.svg) | [Camel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/camel.svg) | The camel moves forward. |
+| [Cat](symbols/Animal%20Mammal/cat.svg) | [Cat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cat.svg) | The cat shifts its weight. |
 
 ### [Animal Spiders and Insects](symbols/Animal%20Spiders%20and%20Insects/)
 
@@ -58,6 +59,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Bee honey](symbols/Animal%20Spiders%20and%20Insects/bee_honey.svg) | [Bee honey](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bee_honey.svg) | The bee lifts into the air. |
 | [Beetle](symbols/Animal%20Spiders%20and%20Insects/beetle.svg) | [Beetle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beetle.svg) | The beetle crawls forward. |
 | [Butterfly](symbols/Animal%20Spiders%20and%20Insects/butterfly.svg) | [Butterfly](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/butterfly.svg) | The butterfly flutters upward. |
+| [Caterpillar](symbols/Animal%20Spiders%20and%20Insects/caterpillar.svg) | [Caterpillar](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/caterpillar.svg) | The caterpillar crawls forward. |
+| [Centipede](symbols/Animal%20Spiders%20and%20Insects/centipede.svg) | [Centipede](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/centipede.svg) | The centipede crawls forward. |
 
 ### [Building Contents](symbols/Building%20Contents/)
 
@@ -74,11 +77,20 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Bonfire](symbols/Building%20Garden%20and%20farm/bonfire.svg) | [Bonfire](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bonfire.svg) | The tips of the flames flicker above the fire. |
 
+### [Building Structure](symbols/Building%20Structure/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Ceiling](symbols/Building%20Structure/ceiling.svg) | [Ceiling](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ceiling.svg) | The arrow points up toward the ceiling. |
+
 ### [Celebration Event](symbols/Celebration%20Event/)
 
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Bonfire Night](symbols/Celebration%20Event/Bonfire_Night.svg) | [Bonfire Night](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Bonfire_Night.svg) | The tips of the flames flicker above the fire. |
+| [Celebrate 2](symbols/Celebration%20Event/celebrate_2_,_to.svg) | [Celebrate 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/celebrate_2_,_to.svg) | The pair jumps in celebration. |
+| [Celebrate 3](symbols/Celebration%20Event/celebrate_3_,_to.svg) | [Celebrate 3](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/celebrate_3_,_to.svg) | The balloon floats upward. |
+| [Celebration](symbols/Celebration%20Event/celebration.svg) | [Celebration](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/celebration.svg) | The pair jumps in celebration. |
 
 ### [Celebration Item](symbols/Celebration%20Item/)
 
@@ -88,6 +100,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Birthday cake](symbols/Celebration%20Item/birthday_cake.svg) | [Birthday cake](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/birthday_cake.svg) | The candle flames dim and brighten. |
 | [Broomstick](symbols/Celebration%20Item/broomstick.svg) | [Broomstick](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/broomstick.svg) | The broom sweeps from side to side. |
 | [Candle 2](symbols/Celebration%20Item/candle_2.svg) | [Candle 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/candle_2.svg) | The candle flame sways above the wick. |
+| [Catherine wheel](symbols/Celebration%20Item/catherine_wheel.svg) | [Catherine wheel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/catherine_wheel.svg) | The wheel spins once. |
 
 ### [Communication Conversation](symbols/Communication%20Conversation/)
 
@@ -143,6 +156,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Bright](symbols/Electrical%20General/bright.svg) | [Bright](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bright.svg) | The rays appear above the bulb. |
 | [More time](symbols/Electrical%20General/clock.svg) | [Clock](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clock.svg) | The minute hand turns once. |
+
+### [Electrical Media](symbols/Electrical%20Media/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Cctv](symbols/Electrical%20Media/cctv.svg) | [Cctv](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cctv.svg) | The camera tilts on its mount. |
 
 ### [Healthcare Body parts](symbols/Healthcare%20Body%20parts/)
 
@@ -261,6 +280,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Car 2](symbols/Transport%20Road/car_2.svg) | [Car 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/car_2.svg) | The car drives right. |
 | [Car transporter](symbols/Transport%20Road/car_transporter.svg) | [Car transporter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/car_transporter.svg) | The truck moves forward. |
 | [Caravan](symbols/Transport%20Road/caravan.svg) | [Caravan](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/caravan.svg) | The caravan rolls to the right. |
+| [Cart](symbols/Transport%20Road/cart.svg) | [Cart](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cart.svg) | The cart rolls left. |
 
 ### [Transport Water](symbols/Transport%20Water/)
 
@@ -278,6 +298,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Bounce](symbols/Verb/bounce_,_to.svg) | [Bounce](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bounce_,_to.svg) | The person bounces above the curved marks. |
 | [Bounce ball](symbols/Verb/bounce_ball_,_to.svg) | [Bounce ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bounce_ball_,_to.svg) | The ball drops and rebounds. |
 | [Call out](symbols/Verb/call_out_,_to.svg) | [Call out](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/call_out_,_to.svg) | The sound marks fade and return. |
+| [Carry](symbols/Verb/carry_,_to.svg) | [Carry](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/carry_,_to.svg) | The hand lifts the bag. |
+| [Carry books](symbols/Verb/carry_books_,_to.svg) | [Carry books](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/carry_books_,_to.svg) | The person lifts the stack of books slightly. |
+| [Carve wood](symbols/Verb/carve_wood_,_to.svg) | [Carve wood](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/carve_wood_,_to.svg) | The tool rocks in the hand. |
+| [Catch](symbols/Verb/catch_,_to.svg) | [Catch](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/catch_,_to.svg) | The motion marks descend toward the ball. |
+| [Catch 2](symbols/Verb/catch_2_,_to.svg) | [Catch 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/catch_2_,_to.svg) | The ball drops toward the hands. |
+| [Celebrate 1](symbols/Verb/celebrate_1_,_to.svg) | [Celebrate 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/celebrate_1_,_to.svg) | The balloon rises beside the cake. |
 | [Go](symbols/Verb/go_,_to.svg) | [Go](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_,_to.svg) | The arrow moves forward. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 

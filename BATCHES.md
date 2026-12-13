@@ -1801,3 +1801,45 @@ Reviewed 50 symbols from `nuts.svg` through `ostrich.svg`. Animated 11 and left 
 - `orange_juice.svg`
 - `orange_squash.svg`
 - `order_1_,_to.svg`
+
+## Batch 46
+
+Reviewed 50 symbols from `out.svg` through `partner.svg`. Animated 15 and left 35 still.
+
+### Left still
+
+- `outbox.svg`
+- `outside.svg`
+- `oval.svg`
+- `oxygen_mask.svg`
+- `oyster.svg`
+- `oyster_2.svg`
+- `P.svg`
+- `p_-_lower_case.svg`
+- `pack_suitcase_,_to.svg`
+- `packed_lunch.svg`
+- `packed_lunch_2.svg`
+- `paint.svg`
+- `paint_1_,_to.svg`
+- `paint_2_,_to.svg`
+- `paint_box.svg`
+- `paint_childs.svg`
+- `Palm_Sunday.svg`
+- `pancake_2.svg`
+- `pancakes.svg`
+- `panda.svg`
+- `pants.svg`
+- `paper.svg`
+- `paper_towel.svg`
+- `paper_towels.svg`
+- `paperclip.svg`
+- `para_olympic_games.svg`
+- `parade_2.svg`
+- `parallelogram.svg`
+- `paramedic_1a.svg`
+- `paramedic_1b.svg`
+- `paramedic_2a.svg`
+- `paramedic_2b.svg`
+- `parents.svg`
+- `park_,_to.svg`
+- `parsnip.svg`

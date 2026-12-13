@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-1210 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+1260 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 [Browse by category](symbols/README.md) · [Review the batches](BATCHES.md) · [Native layers](layers.json)
 
@@ -237,6 +237,20 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Bonfire](symbols/Building%20Garden%20and%20farm/bonfire.svg) | [Bonfire](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bonfire.svg) | The tips of the flames flicker above the fire. |
 | [Pond](symbols/Building%20Garden%20and%20farm/pond.svg) | [Pond](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pond.svg) | The ripples fade and return. |
+
+### [Building Household tasks](symbols/Building%20Household%20tasks/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Fold clothes](symbols/Building%20Household%20tasks/fold_clothes_,_to.svg) | [Fold clothes](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fold_clothes_,_to.svg) | The symbol softens and returns to full contrast once. |
+| [Make the bed](symbols/Building%20Household%20tasks/make_the_bed_,_to.svg) | [Make the bed](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/make_the_bed_,_to.svg) | The symbol softens and returns to full contrast once. |
+| [Put in bin](symbols/Building%20Household%20tasks/put_in_bin_,_to.svg) | [Put in bin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/put_in_bin_,_to.svg) | The symbol softens and returns to full contrast once. |
+| [Put out rubbish](symbols/Building%20Household%20tasks/put_out_rubbish_,_to.svg) | [Put out rubbish](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/put_out_rubbish_,_to.svg) | The person lifts the bag. |
+| [Set the table](symbols/Building%20Household%20tasks/set_the_table_,_to.svg) | [Set the table](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/set_the_table_,_to.svg) | The symbol softens and returns to full contrast once. |
+| [Tidy up](symbols/Building%20Household%20tasks/tidy_up_,_to.svg) | [Tidy up](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/tidy_up_,_to.svg) | The symbol softens and returns to full contrast once. |
+| [Wash clothes](symbols/Building%20Household%20tasks/wash_clothes_,_to.svg) | [Wash clothes](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wash_clothes_,_to.svg) | The washing activity is gently emphasized. |
+| [Wash up](symbols/Building%20Household%20tasks/wash_up_,_to.svg) | [Wash up](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wash_up_,_to.svg) | The washing activity is gently emphasized. |
+| [Wipe table](symbols/Building%20Household%20tasks/wipe_table_,_to.svg) | [Wipe table](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wipe_table_,_to.svg) | The wiping gesture shifts from side to side. |
 
 ### [Building Residential](symbols/Building%20Residential/)
 
@@ -799,6 +813,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Weekend](symbols/Descriptive%20Time/weekend.svg) | [Weekend](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/weekend.svg) | The suns brighten over the weekend. |
 | [Yesterday](symbols/Descriptive%20Time/yesterday.svg) | [Yesterday](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/yesterday.svg) | The arrow turns toward the previous day. |
 
+### [Drink Actions](symbols/Drink%20Actions/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Drink](symbols/Drink%20Actions/drink_,_to.svg) | [Drink](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drink_,_to.svg) | The cup tips toward the lips. |
+
 ### [Drink Containers and measures](symbols/Drink%20Containers%20and%20measures/)
 
 | Symbol | Original | Change |
@@ -989,6 +1009,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Fingernails](symbols/Healthcare%20Body%20parts/fingernails.svg) | [Fingernails](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fingernails.svg) | The arrow highlights the fingernails. |
 | [Fingers](symbols/Healthcare%20Body%20parts/fingers.svg) | [Fingers](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fingers.svg) | The arrow points to the fingers. |
 | [Front](symbols/Healthcare%20Body%20parts/front.svg) | [Front](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/front.svg) | The arrow moves back toward the person. |
+| [Hear](symbols/Healthcare%20Body%20parts/hear_,_to.svg) | [Hear](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hear_,_to.svg) | The listening gesture tilts toward the sound. |
 | [Heart](symbols/Healthcare%20Body%20parts/heart.svg) | [Heart](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/heart.svg) | The heart pulses upward twice. |
 | [Heel](symbols/Healthcare%20Body%20parts/heel.svg) | [Heel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/heel.svg) | The arrow points toward the heel. |
 | [Hips](symbols/Healthcare%20Body%20parts/hips.svg) | [Hips](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hips.svg) | The arrows draw attention to both hips. |
@@ -1056,8 +1077,10 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Shower 2](symbols/Healthcare%20Grooming%20activities/shower_2_,_to.svg) | [Shower 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/shower_2_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Take off cap](symbols/Healthcare%20Grooming%20activities/take_off_cap_,_to.svg) | [Take off cap](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/take_off_cap_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Tie 2](symbols/Healthcare%20Grooming%20activities/tie_2_,_to.svg) | [Tie 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/tie_2_,_to.svg) | The symbol softens and returns to full contrast once. |
+| [Unbuckle](symbols/Healthcare%20Grooming%20activities/unbuckle_,_to.svg) | [Unbuckle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/unbuckle_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Unbutton](symbols/Healthcare%20Grooming%20activities/unbutton_,_to.svg) | [Unbutton](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/unbutton_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Undress](symbols/Healthcare%20Grooming%20activities/undress_,_to.svg) | [Undress](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/undress_,_to.svg) | The arrows lift away from the shirt. |
+| [Untie](symbols/Healthcare%20Grooming%20activities/untie_,_to.svg) | [Untie](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/untie_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Wash face](symbols/Healthcare%20Grooming%20activities/wash_face_,_to.svg) | [Wash face](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wash_face_,_to.svg) | The face and washcloth shift gently. |
 | [Wash hands](symbols/Healthcare%20Grooming%20activities/wash_hands_,_to.svg) | [Wash hands](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wash_hands_,_to.svg) | The water runs over the hands. |
 
@@ -1104,6 +1127,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Rash](symbols/Healthcare%20Medical%20conditions/rash.svg) | [Rash](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rash.svg) | The arm rocks as the rash is scratched. |
 | [Sneeze cold](symbols/Healthcare%20Medical%20conditions/sneeze_cold.svg) | [Sneeze cold](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sneeze_cold.svg) | The head jolts briefly. |
 | [Stomach ache](symbols/Healthcare%20Medical%20conditions/stomach_ache.svg) | [Stomach ache](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/stomach_ache.svg) | The person trembles. |
+
+### [Healthcare Medical items](symbols/Healthcare%20Medical%20items/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Medicine](symbols/Healthcare%20Medical%20items/medicine.svg) | [Medicine](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/medicine.svg) | The medical cross draws attention to the medicine. |
 
 ### [Holiday and travel](symbols/Holiday%20and%20travel/)
 
@@ -1513,9 +1542,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Change mind](symbols/Verb/change_mind_,_to.svg) | [Change mind](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/change_mind_,_to.svg) | The thought bubble fades and returns. |
 | [Change weather](symbols/Verb/change_weather_,_to.svg) | [Change weather](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/change_weather_,_to.svg) | The raindrops fall below the clouds. |
 | [Chase](symbols/Verb/chase_,_to.svg) | [Chase](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chase_,_to.svg) | The runners move left together. |
+| [Chew](symbols/Verb/chew_,_to.svg) | [Chew](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chew_,_to.svg) | The symbol softens and returns to full contrast once. |
+| [Clap hands](symbols/Verb/clap_hands_,_to.svg) | [Clap hands](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clap_hands_,_to.svg) | The joined hands rock at the wrists. |
 | [Climb down](symbols/Verb/climb_down_,_to.svg) | [Climb down](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climb_down_,_to.svg) | The climber moves down. |
 | [Climb tree](symbols/Verb/climb_tree_,_to.svg) | [Climb tree](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climb_tree_,_to.svg) | The climber moves up. |
 | [Climb up](symbols/Verb/climb_up_,_to.svg) | [Climb up](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climb_up_,_to.svg) | The climber moves up. |
+| [Close door](symbols/Verb/close_door_,_to.svg) | [Close door](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/close_door_,_to.svg) | The arrow turns toward the closed position. |
 | [Come](symbols/Verb/come_,_to.svg) | [Come](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/come_,_to.svg) | The hand beckons inward. |
 | [Communicate](symbols/Verb/communicate_,_to.svg) | [Communicate](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/communicate_,_to.svg) | The speech bubble fades and returns. |
 | [Crawl](symbols/Verb/crawl_,_to.svg) | [Crawl](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/crawl_,_to.svg) | The person crawls forward. |
@@ -1530,17 +1562,23 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Drink 3](symbols/Verb/drink_3_,_to.svg) | [Drink 3](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drink_3_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Drip](symbols/Verb/drip_,_to.svg) | [Drip](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drip_,_to.svg) | The drops rise and fall. |
 | [Eat](symbols/Verb/eat_,_to.svg) | [Eat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/eat_,_to.svg) | The symbol softens and returns to full contrast once. |
+| [Eat 1](symbols/Verb/eat_1_,_to.svg) | [Eat 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/eat_1_,_to.svg) | The spoon moves toward the mouth. |
 | [Eat 2](symbols/Verb/eat_2_,_to.svg) | [Eat 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/eat_2_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Fall off](symbols/Verb/fall_off_,_to.svg) | [Fall off](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fall_off_,_to.svg) | The person falls from the edge. |
 | [Fall over](symbols/Verb/fall_over_,_to.svg) | [Fall over](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fall_over_,_to.svg) | The person tips forward. |
+| [Fasten](symbols/Verb/fasten_,_to.svg) | [Fasten](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fasten_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Feed someone](symbols/Verb/feed_someone_,_to.svg) | [Feed someone](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/feed_someone_,_to.svg) | The symbol softens and returns to full contrast once. |
+| [Feed someone 2](symbols/Verb/feed_someone_2_,_to.svg) | [Feed someone 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/feed_someone_2_,_to.svg) | The symbol softens and returns to full contrast once. |
+| [Fill 2](symbols/Verb/fill_2_,_to.svg) | [Fill 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fill_2_,_to.svg) | The container tilts slightly during pouring. |
 | [Flip coin](symbols/Verb/flip_coin_,_to.svg) | [Flip coin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flip_coin_,_to.svg) | The coin drops toward the hand. |
 | [Forward wind](symbols/Verb/forward_wind.svg) | [Forward wind](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/forward_wind.svg) | The forward triangles brighten. |
 | [Get](symbols/Verb/get_,_to.svg) | [Get](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/get_,_to.svg) | The ball moves back into reach. |
 | [Get off bus](symbols/Verb/get_off_bus_,_to.svg) | [Get off bus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/get_off_bus_,_to.svg) | The curved arrow fades and returns. |
 | [Get on bus](symbols/Verb/get_on_bus_,_to.svg) | [Get on bus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/get_on_bus_,_to.svg) | The curved arrow fades and returns. |
+| [Get out of chair](symbols/Verb/get_out_of_chair_,_to.svg) | [Get out of chair](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/get_out_of_chair_,_to.svg) | The arrow highlights the move out of the chair. |
 | [Get up](symbols/Verb/get_up_,_to.svg) | [Get up](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/get_up_,_to.svg) | The curved arrow highlights the movement. |
 | [Get up 2](symbols/Verb/get_up_2_,_to.svg) | [Get up 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/get_up_2_,_to.svg) | The arrow points up. |
+| [Give](symbols/Verb/give_,_to.svg) | [Give](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/give_,_to.svg) | The arrow curves toward the receiving hand. |
 | [Go](symbols/Verb/go_,_to.svg) | [Go](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_,_to.svg) | The arrow moves forward. |
 | [Go in](symbols/Verb/go_in_,_to.svg) | [Go in](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_in_,_to.svg) | The arrow points into the room. |
 | [Go out 2](symbols/Verb/go_out_2_,_to.svg) | [Go out 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_out_2_,_to.svg) | The arrow points out of the room. |
@@ -1548,41 +1586,53 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Gravy pour](symbols/Verb/gravy_pour_,_to.svg) | [Gravy pour](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/gravy_pour_,_to.svg) | The jug tilts to pour. |
 | [Grow 2](symbols/Verb/grow_2_,_to.svg) | [Grow 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/grow_2_,_to.svg) | Sunlight brightens above the shoot. |
 | [Guess](symbols/Verb/guess_,_to.svg) | [Guess](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/guess_,_to.svg) | The question bubble fades and returns. |
+| [Hang coat](symbols/Verb/hang_coat_,_to.svg) | [Hang coat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hang_coat_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Help](symbols/Verb/help_,_to.svg) | [Help](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/help_,_to.svg) | One hand reaches toward the other. |
 | [Hike](symbols/Verb/hike_,_to.svg) | [Hike](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hike_,_to.svg) | The hiker moves forward. |
 | [Hit something](symbols/Verb/hit_something_,_to.svg) | [Hit something](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hit_something_,_to.svg) | The movement marks fade and return. |
+| [Hold hands](symbols/Verb/hold_hands_,_to.svg) | [Hold hands](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hold_hands_,_to.svg) | The clasped hands lift together. |
 | [Hop](symbols/Verb/hop_,_to.svg) | [Hop](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hop_,_to.svg) | The person hops. |
 | [Hop 2](symbols/Verb/hop_2_,_to.svg) | [Hop 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hop_2_,_to.svg) | The person hops. |
+| [Hug](symbols/Verb/hug_,_to.svg) | [Hug](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hug_,_to.svg) | The pair sways gently in the embrace. |
 | [Jog](symbols/Verb/jog_,_to.svg) | [Jog](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jog_,_to.svg) | The jogger moves forward. |
 | [Jump](symbols/Verb/jump_,_to.svg) | [Jump](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jump_,_to.svg) | The person jumps and lands. |
 | [Jump 2](symbols/Verb/jump_2_,_to.svg) | [Jump 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jump_2_,_to.svg) | The person jumps and lands. |
 | [Kick ball](symbols/Verb/kick_ball_,_to.svg) | [Kick ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kick_ball_,_to.svg) | The ball moves away from the foot. |
 | [Knock](symbols/Verb/knock_,_to.svg) | [Knock](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/knock_,_to.svg) | The fist moves toward the door. |
+| [Lie on back](symbols/Verb/lie_on_back_,_to.svg) | [Lie on back](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lie_on_back_,_to.svg) | A subtle rise and fall suggests resting. |
 | [Look](symbols/Verb/look_,_to.svg) | [Look](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/look_,_to.svg) | The arrows point downward. |
 | [Miss bus](symbols/Verb/miss_bus_,_to.svg) | [Miss bus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/miss_bus_,_to.svg) | The bus moves away from the runner. |
 | [Move](symbols/Verb/move_,_to.svg) | [Move](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/move_,_to.svg) | The arrows highlight the arm movement. |
 | [Nod](symbols/Verb/nod_,_to.svg) | [Nod](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/nod_,_to.svg) | The head nods along the arrow. |
 | [Open](symbols/Verb/open_,_to.svg) | [Open](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/open_,_to.svg) | The arrow turns beside the lid. |
 | [Open 2](symbols/Verb/open_2_,_to.svg) | [Open 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/open_2_,_to.svg) | The curved arrow shows the opening motion. |
+| [Open door](symbols/Verb/open_door_,_to.svg) | [Open door](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/open_door_,_to.svg) | The hand and handle tilt together. |
 | [Open door 2](symbols/Verb/open_door_2_,_to.svg) | [Open door 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/open_door_2_,_to.svg) | The arrow highlights the open door. |
 | [Order 2](symbols/Verb/order_2_,_to.svg) | [Order 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/order_2_,_to.svg) | The speech marks appear beside the mouth. |
 | [Paint](symbols/Verb/paint_,_to.svg) | [Paint](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/paint_,_to.svg) | The hand makes a brushstroke. |
 | [Pick up](symbols/Verb/pick_up_,_to.svg) | [Pick up](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pick_up_,_to.svg) | The arrow points upward. |
 | [Plough](symbols/Verb/plough_,_to.svg) | [Plough](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/plough_,_to.svg) | The tractor moves right. |
+| [Pour](symbols/Verb/pour_,_to.svg) | [Pour](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pour_,_to.svg) | The container tilts slightly during pouring. |
+| [Press button](symbols/Verb/press_button_,_to.svg) | [Press button](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/press_button_,_to.svg) | The hand and button dip together. |
 | [Pull](symbols/Verb/pull_,_to.svg) | [Pull](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pull_,_to.svg) | The hand pulls the cord. |
 | [Push](symbols/Verb/push_,_to.svg) | [Push](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/push_,_to.svg) | The arrow moves away from the hand. |
 | [Push down](symbols/Verb/push_down_,_to.svg) | [Push down](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/push_down_,_to.svg) | The arrow points back down. |
 | [Put](symbols/Verb/put_,_to.svg) | [Put](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/put_,_to.svg) | The arrow moves down. |
+| [Put away](symbols/Verb/put_away_,_to.svg) | [Put away](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/put_away_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Put in](symbols/Verb/put_in_,_to.svg) | [Put in](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/put_in_,_to.svg) | The arrow shows where to put the block. |
 | [Put on helmet](symbols/Verb/put_on_helmet_,_to.svg) | [Put on helmet](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/put_on_helmet_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Put on lid](symbols/Verb/put_on_lid_,_to.svg) | [Put on lid](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/put_on_lid_,_to.svg) | The arrow points toward the lid. |
 | [Raise feet](symbols/Verb/raise_feet_,_to.svg) | [Raise feet](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/raise_feet_,_to.svg) | The arrow sweeps up toward the feet. |
 | [Reach for](symbols/Verb/reach_for_,_to.svg) | [Reach for](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/reach_for_,_to.svg) | The ball drops away from the fingers. |
+| [Read](symbols/Verb/read_,_to.svg) | [Read](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/read_,_to.svg) | The reader tips the book slightly. |
+| [Receive](symbols/Verb/receive_,_to.svg) | [Receive](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/receive_,_to.svg) | The arrow curves toward the receiving hand. |
+| [Relax](symbols/Verb/relax_,_to.svg) | [Relax](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/relax_,_to.svg) | A subtle rise and fall suggests resting. |
 | [Relax 2](symbols/Verb/relax_2_,_to.svg) | [Relax 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/relax_2_,_to.svg) | The reclined chair rocks gently. |
 | [Rest](symbols/Verb/rest_,_to.svg) | [Rest](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rest_,_to.svg) | A gentle rise and fall suggests breathing at rest. |
 | [Return](symbols/Verb/return_,_to.svg) | [Return](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/return_,_to.svg) | The arrow moves back. |
 | [Return book](symbols/Verb/return_book_,_to.svg) | [Return book](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/return_book_,_to.svg) | The arrow points back. |
 | [Rewind](symbols/Verb/rewind.svg) | [Rewind](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rewind.svg) | The triangles fade and return. |
+| [Ring doorbell](symbols/Verb/ring_doorbell_,_to.svg) | [Ring doorbell](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ring_doorbell_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Rock chair](symbols/Verb/rock_chair_,_to.svg) | [Rock chair](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rock_chair_,_to.svg) | The chair rocks on its runners. |
 | [Roll dice](symbols/Verb/roll_dice_,_to.svg) | [Roll dice](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/roll_dice_,_to.svg) | The arrow curves over the die. |
 | [Roll over](symbols/Verb/roll_over_,_to.svg) | [Roll over](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/roll_over_,_to.svg) | The arrow shows the direction of the roll. |
@@ -1590,6 +1640,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Rub](symbols/Verb/rub_,_to.svg) | [Rub](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rub_,_to.svg) | The arrow turns above the fingers. |
 | [Scrub](symbols/Verb/scrub_,_to.svg) | [Scrub](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/scrub_,_to.svg) | The brush scrubs back and forth. |
 | [Separate](symbols/Verb/separate_,_to.svg) | [Separate](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/separate_,_to.svg) | The arrows indicate separation. |
+| [Serve 2](symbols/Verb/serve_2_,_to.svg) | [Serve 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/serve_2_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Shake](symbols/Verb/shake_,_to.svg) | [Shake](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/shake_,_to.svg) | The shaking motion repeats. |
 | [Shake hands](symbols/Verb/shake_hands_,_to.svg) | [Shake hands](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/shake_hands_,_to.svg) | The shaking motion repeats. |
 | [Shake something](symbols/Verb/shake_something_,_to.svg) | [Shake something](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/shake_something_,_to.svg) | The shaking motion repeats. |
@@ -1599,12 +1650,14 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Sign](symbols/Verb/sign_,_to.svg) | [Sign](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sign_,_to.svg) | The arrow turns above the hand. |
 | [Sing](symbols/Verb/sing_,_to.svg) | [Sing](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sing_,_to.svg) | The musical notes appear. |
 | [Sink 2](symbols/Verb/sink_2_,_to.svg) | [Sink 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sink_2_,_to.svg) | The boat tips in the waves. |
+| [Sit](symbols/Verb/sit_,_to.svg) | [Sit](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sit_,_to.svg) | The sitting position is gently emphasized. |
 | [Sit 2](symbols/Verb/sit_2_,_to.svg) | [Sit 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sit_2_,_to.svg) | The sitting position is gently emphasized. |
 | [Skate](symbols/Verb/skate_,_to.svg) | [Skate](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/skate_,_to.svg) | The skater glides left. |
 | [Skid](symbols/Verb/skid_,_to.svg) | [Skid](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/skid_,_to.svg) | The car skids sideways. |
 | [Skip](symbols/Verb/skip_,_to.svg) | [Skip](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/skip_,_to.svg) | The person skips. |
 | [Sleep female](symbols/Verb/sleep_female_,_to.svg) | [Sleep female](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sleep_female_,_to.svg) | A gentle rise and fall suggests breathing at rest. |
 | [Sleep male](symbols/Verb/sleep_male_,_to.svg) | [Sleep male](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sleep_male_,_to.svg) | A gentle rise and fall suggests breathing at rest. |
+| [Sleep on side](symbols/Verb/sleep_on_side_,_to.svg) | [Sleep on side](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sleep_on_side_,_to.svg) | A gentle rise and fall suggests breathing at rest. |
 | [Slide](symbols/Verb/slide_,_to.svg) | [Slide](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/slide_,_to.svg) | The motion marks show the slide. |
 | [Slide backwards](symbols/Verb/slide_backwards_,_to.svg) | [Slide backwards](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/slide_backwards_,_to.svg) | The arrow moves left. |
 | [Slide forwards](symbols/Verb/slide_forwards_,_to.svg) | [Slide forwards](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/slide_forwards_,_to.svg) | The arrow moves right. |
@@ -1614,15 +1667,21 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Spray](symbols/Verb/spray_,_to.svg) | [Spray](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/spray_,_to.svg) | The spray appears at the nozzle. |
 | [Squeeze](symbols/Verb/squeeze_,_to.svg) | [Squeeze](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/squeeze_,_to.svg) | The arrows point inward. |
 | [Stamp](symbols/Verb/stamp_,_to.svg) | [Stamp](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/stamp_,_to.svg) | The arrow drops beneath the foot. |
+| [Stand](symbols/Verb/stand_,_to.svg) | [Stand](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/stand_,_to.svg) | The symbol softens and returns to full contrast once. |
+| [Stir](symbols/Verb/stir_,_to.svg) | [Stir](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/stir_,_to.svg) | The stirring scene tilts gently and returns. |
 | [Stroke 2](symbols/Verb/stroke_2_,_to.svg) | [Stroke 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/stroke_2_,_to.svg) | The hand follows the curved strokes. |
 | [Study](symbols/Verb/study_,_to.svg) | [Study](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/study_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Swim 2](symbols/Verb/swim_2_,_to.svg) | [Swim 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/swim_2_,_to.svg) | The swimmer moves left. |
 | [Take](symbols/Verb/take_,_to.svg) | [Take](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/take_,_to.svg) | The arrow indicates the grasp. |
 | [Take off lid](symbols/Verb/take_off_lid_,_to.svg) | [Take off lid](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/take_off_lid_,_to.svg) | The arrow shows the lid lifting. |
+| [Take out](symbols/Verb/take_out_,_to.svg) | [Take out](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/take_out_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
+| [Talk 3](symbols/Verb/talk_3_,_to.svg) | [Talk 3](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_3_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Telephone mobile](symbols/Verb/telephone_mobile_,_to.svg) | [Telephone mobile](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/telephone_mobile_,_to.svg) | The caller tilts toward the phone. |
 | [Think](symbols/Verb/think_,_to.svg) | [Think](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/think_,_to.svg) | The thought bubble fades and returns. |
 | [Tickle](symbols/Verb/tickle_,_to.svg) | [Tickle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/tickle_,_to.svg) | The person wriggles. |
+| [Tie](symbols/Verb/tie_,_to.svg) | [Tie](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/tie_,_to.svg) | The symbol softens and returns to full contrast once. |
+| [Touch](symbols/Verb/touch_,_to.svg) | [Touch](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/touch_,_to.svg) | The fingertip and tile dip together. |
 | [Transport car](symbols/Verb/transport_car_,_to.svg) | [Transport car](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/transport_car_,_to.svg) | The transporter drives left. |
 | [Trim](symbols/Verb/trim_,_to.svg) | [Trim](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/trim_,_to.svg) | The shears tilt as they trim. |
 | [Trim hedge](symbols/Verb/trim_hedge_,_to.svg) | [Trim hedge](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/trim_hedge_,_to.svg) | The shears tilt as they trim. |
@@ -1631,15 +1690,21 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Turn off](symbols/Verb/turn_off_,_to.svg) | [Turn off](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/turn_off_,_to.svg) | The arrow turns over the control. |
 | [Turn on](symbols/Verb/turn_on_,_to.svg) | [Turn on](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/turn_on_,_to.svg) | The arrow shows which way to turn. |
 | [Turn up light](symbols/Verb/turn_up_light_,_to.svg) | [Turn up light](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/turn_up_light_,_to.svg) | The arrow turns above the control. |
+| [Unlock](symbols/Verb/unlock_,_to.svg) | [Unlock](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/unlock_,_to.svg) | The hand turns with the key. |
 | [Vomit 2](symbols/Verb/vomit_2_,_to.svg) | [Vomit 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/vomit_2_,_to.svg) | The drops fall. |
 | [Wait](symbols/Verb/wait_,_to.svg) | [Wait](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wait_,_to.svg) | The waiting person shifts their weight. |
+| [Wake up](symbols/Verb/wake_up_,_to.svg) | [Wake up](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wake_up_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Walk](symbols/Verb/walk_,_to.svg) | [Walk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/walk_,_to.svg) | The walker moves forward. |
+| [Walk downstairs](symbols/Verb/walk_downstairs_,_to.svg) | [Walk downstairs](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/walk_downstairs_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Walk up to](symbols/Verb/walk_up_to_,_to.svg) | [Walk up to](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/walk_up_to_,_to.svg) | The arrow points toward the other person. |
+| [Walk upstairs](symbols/Verb/walk_upstairs_,_to.svg) | [Walk upstairs](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/walk_upstairs_,_to.svg) | The symbol softens and returns to full contrast once. |
 | [Want](symbols/Verb/want_,_to.svg) | [Want](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/want_,_to.svg) | The dotted square moves toward the hands. |
+| [Whisper](symbols/Verb/whisper_,_to.svg) | [Whisper](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/whisper_,_to.svg) | The speakers lean slightly as they whisper. |
 | [Wiggle](symbols/Verb/wiggle_,_to.svg) | [Wiggle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wiggle_,_to.svg) | The finger wiggles side to side. |
 | [Wrestle](symbols/Verb/wrestle_,_to.svg) | [Wrestle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/wrestle_,_to.svg) | The two people shift their weight together. |
 | [Write](symbols/Verb/write_,_to.svg) | [Write](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/write_,_to.svg) | The pen moves with the hand. |
 | [Write cheque](symbols/Verb/write_cheque_,_to.svg) | [Write cheque](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/write_cheque_,_to.svg) | The writing gesture moves across and back. |
+| [Write letter](symbols/Verb/write_letter_,_to.svg) | [Write letter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/write_letter_,_to.svg) | The writing hand shifts across the page. |
 | [Yawn](symbols/Verb/yawn_,_to.svg) | [Yawn](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/yawn_,_to.svg) | The head tilts gently during the yawn. |
 | [Zoom](symbols/Verb/zoom_,_to.svg) | [Zoom](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/zoom_,_to.svg) | The magnifier moves side to side. |
 

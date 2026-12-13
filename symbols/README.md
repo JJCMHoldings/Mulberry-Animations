@@ -2,7 +2,7 @@
 
 [Animation guide and attribution](../README.md) · [Batch log](../BATCHES.md) · [Native layers](../layers.json)
 
-The 3,436 English originals include 1,210 symbols with animations and 2,226 left still. Choose a folder to browse SVGs or open its table to compare each animation with the original. Folder names follow the [Mulberry English catalogue](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/scripts/data/symbol-info.csv).
+The 3,436 English originals include 1,260 symbols with animations and 2,176 left still. Choose a folder to browse SVGs or open its table to compare each animation with the original. Folder names follow the [Mulberry English catalogue](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/scripts/data/symbol-info.csv).
 
 | Category | Animated | Left still | Original and change |
 | --- | ---: | ---: | --- |
@@ -25,7 +25,7 @@ The 3,436 English originals include 1,210 symbols with animations and 2,226 left
 | [Building Equipment and devices](Building%20Equipment%20and%20devices/) | 1 | 4 | [View table](../README.md#building-equipment-and-devices) |
 | [Building Furniture](Building%20Furniture/) | 2 | 43 | [View table](../README.md#building-furniture) |
 | [Building Garden and farm](Building%20Garden%20and%20farm/) | 2 | 4 | [View table](../README.md#building-garden-and-farm) |
-| Building Household tasks | 0 | 15 | — |
+| [Building Household tasks](Building%20Household%20tasks/) | 9 | 6 | [View table](../README.md#building-household-tasks) |
 | Building Office and factory | 0 | 1 | — |
 | Building Public | 0 | 10 | — |
 | [Building Residential](Building%20Residential/) | 1 | 1 | [View table](../README.md#building-residential) |
@@ -50,7 +50,7 @@ The 3,436 English originals include 1,210 symbols with animations and 2,226 left
 | [Descriptive Shape](Descriptive%20Shape/) | 6 | 35 | [View table](../README.md#descriptive-shape) |
 | [Descriptive State](Descriptive%20State/) | 19 | 22 | [View table](../README.md#descriptive-state) |
 | [Descriptive Time](Descriptive%20Time/) | 22 | 12 | [View table](../README.md#descriptive-time) |
-| Drink Actions | 0 | 2 | — |
+| [Drink Actions](Drink%20Actions/) | 1 | 1 | [View table](../README.md#drink-actions) |
 | [Drink Containers and measures](Drink%20Containers%20and%20measures/) | 5 | 3 | [View table](../README.md#drink-containers-and-measures) |
 | [Drink Description](Drink%20Description/) | 4 | 1 | [View table](../README.md#drink-description) |
 | [Drink Type](Drink%20Type/) | 3 | 25 | [View table](../README.md#drink-type) |
@@ -79,11 +79,11 @@ The 3,436 English originals include 1,210 symbols with animations and 2,226 left
 | [Food Sweets and desserts](Food%20Sweets%20and%20desserts/) | 2 | 34 | [View table](../README.md#food-sweets-and-desserts) |
 | Food Vegetables and salad | 0 | 3 | — |
 | [Food Vegetables and salads](Food%20Vegetables%20and%20salads/) | 3 | 52 | [View table](../README.md#food-vegetables-and-salads) |
-| [Healthcare Body parts](Healthcare%20Body%20parts/) | 59 | 34 | [View table](../README.md#healthcare-body-parts) |
-| [Healthcare Grooming activities](Healthcare%20Grooming%20activities/) | 31 | 3 | [View table](../README.md#healthcare-grooming-activities) |
+| [Healthcare Body parts](Healthcare%20Body%20parts/) | 60 | 33 | [View table](../README.md#healthcare-body-parts) |
+| [Healthcare Grooming activities](Healthcare%20Grooming%20activities/) | 33 | 1 | [View table](../README.md#healthcare-grooming-activities) |
 | [Healthcare Grooming items](Healthcare%20Grooming%20items/) | 27 | 49 | [View table](../README.md#healthcare-grooming-items) |
 | [Healthcare Medical conditions](Healthcare%20Medical%20conditions/) | 7 | 12 | [View table](../README.md#healthcare-medical-conditions) |
-| Healthcare Medical items | 0 | 24 | — |
+| [Healthcare Medical items](Healthcare%20Medical%20items/) | 1 | 23 | [View table](../README.md#healthcare-medical-items) |
 | [Holiday and travel](Holiday%20and%20travel/) | 7 | 9 | [View table](../README.md#holiday-and-travel) |
 | [Leisure Games](Leisure%20Games/) | 7 | 7 | [View table](../README.md#leisure-games) |
 | [Leisure General](Leisure%20General/) | 1 | 0 | [View table](../README.md#leisure-general) |
@@ -118,7 +118,7 @@ The 3,436 English originals include 1,210 symbols with animations and 2,226 left
 | [Transport Road](Transport%20Road/) | 32 | 10 | [View table](../README.md#transport-road) |
 | [Transport Space](Transport%20Space/) | 2 | 0 | [View table](../README.md#transport-space) |
 | [Transport Water](Transport%20Water/) | 4 | 2 | [View table](../README.md#transport-water) |
-| [Verb](Verb/) | 146 | 172 | [View table](../README.md#verb) |
+| [Verb](Verb/) | 182 | 136 | [View table](../README.md#verb) |
 | Work and School Education | 0 | 6 | — |
 | [Work and School Stationery](Work%20and%20School%20Stationery/) | 2 | 36 | [View table](../README.md#work-and-school-stationery) |
 | [Work and School Subjects](Work%20and%20School%20Subjects/) | 1 | 8 | [View table](../README.md#work-and-school-subjects) |

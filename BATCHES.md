@@ -1582,3 +1582,53 @@ Reviewed 50 symbols from `leg_warmers.svg` through `low_fat_2.svg`. Animated 12 
 - `lotion.svg`
 - `lots_more.svg`
 - `low_fat_2.svg`
+
+## Batch 41
+
+Reviewed 50 symbols from `lowest.svg` through `measuring_jug.svg`. Animated 7 and left 43 still.
+
+### Left still
+
+- `lucky.svg`
+- `lump.svg`
+- `lunch_1.svg`
+- `lunch_2.svg`
+- `lunch_box.svg`
+- `lunch_box_1.svg`
+- `lunch_time.svg`
+- `lungs.svg`
+- `M.svg`
+- `m_-_lower_case.svg`
+- `macadamias.svg`
+- `macaroni.svg`
+- `macaroni_cheese.svg`
+- `mains_socket.svg`
+- `make_,_to.svg`
+- `make_the_bed_,_to.svg`
+- `make_up.svg`
+- `male_body.svg`
+- `man_-_face.svg`
+- `mange_tout.svg`
+- `manger.svg`
+- `mango.svg`
+- `margarine.svg`
+- `marmite.svg`
+- `married.svg`
+- `marrow.svg`
+- `marshmallows.svg`
+- `Mary.svg`
+- `mascara.svg`
+- `mash_potato_,_to.svg`
+- `mash_potato_1.svg`
+- `mash_potato_2.svg`
+- `masher.svg`
+- `mask_dustmask.svg`
+- `masking_tape.svg`
+- `maths.svg`
+- `maths_class.svg`
+- `mauve.svg`
+- `mauve_dark.svg`
+- `mauve_light.svg`
+- `mayonnaise.svg`
+- `measuring_cups.svg`
+- `measuring_jug.svg`

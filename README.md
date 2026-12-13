@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-698 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+705 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -578,6 +578,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [In](symbols/Descriptive%20Position/in.svg) | [In](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/in.svg) | The arrow dips into the box. |
 | [Last](symbols/Descriptive%20Position/last.svg) | [Last](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/last.svg) | The arrow dips toward the last square. |
 | [Last 2](symbols/Descriptive%20Position/last_2.svg) | [Last 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/last_2.svg) | The arrow points to the last runner. |
+| [Lowest](symbols/Descriptive%20Position/lowest.svg) | [Lowest](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lowest.svg) | The dotted square drops below the other boxes. |
 
 ### [Descriptive Quantity](symbols/Descriptive%20Quantity/)
 
@@ -709,6 +710,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Flip](symbols/Food%20Kitchen%20actions/flip_,_to.svg) | [Flip](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flip_,_to.svg) | The pancake rises above the pan. |
 | [Heat](symbols/Food%20Kitchen%20actions/heat_,_to.svg) | [Heat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/heat_,_to.svg) | Steam rises from the pan. |
+| [Mash](symbols/Food%20Kitchen%20actions/mash_,_to.svg) | [Mash](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mash_,_to.svg) | The masher presses down twice. |
 
 ### [Food Kitchen items](symbols/Food%20Kitchen%20items/)
 
@@ -726,6 +728,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Frozen fish fingers](symbols/Food%20Meals%20and%20snacks/frozen_fish_fingers.svg) | [Frozen fish fingers](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/frozen_fish_fingers.svg) | The snowflake fades and returns. |
 | [Frozen food box](symbols/Food%20Meals%20and%20snacks/frozen_food_box.svg) | [Frozen food box](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/frozen_food_box.svg) | The snowflake fades and returns. |
 | [Frozen pizza](symbols/Food%20Meals%20and%20snacks/frozen_pizza.svg) | [Frozen pizza](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/frozen_pizza.svg) | The snowflake fades and returns. |
+| [Main course](symbols/Food%20Meals%20and%20snacks/main_course.svg) | [Main course](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/main_course.svg) | The arrow points back to the main plate. |
 
 ### [Food Sweets and desserts](symbols/Food%20Sweets%20and%20desserts/)
 
@@ -816,6 +819,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Jack in box](symbols/Leisure%20Toys/jack_in_box.svg) | [Jack in box](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jack_in_box.svg) | The figure appears above the open box. |
 | [Kite](symbols/Leisure%20Toys/kite.svg) | [Kite](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kite.svg) | The kite drifts right. |
 | [Koosh ball](symbols/Leisure%20Toys/koosh_ball.svg) | [Koosh ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/koosh_ball.svg) | The ball swings on its cord. |
+| [Marbles](symbols/Leisure%20Toys/marbles.svg) | [Marbles](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/marbles.svg) | The marbles roll around one another. |
 
 ### [Music Instrument](symbols/Music%20Instrument/)
 
@@ -906,6 +910,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Atom](symbols/Science/atom.svg) | [Atom](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/atom.svg) | The atom turns around its nucleus. |
 | [Filter paper](symbols/Science/filter_paper.svg) | [Filter paper](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/filter_paper.svg) | The arrow points to the filter. |
+| [Magnet](symbols/Science/magnet.svg) | [Magnet](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/magnet.svg) | The magnet trembles. |
+| [Magnetic](symbols/Science/magnetic.svg) | [Magnetic](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/magnetic.svg) | The magnet trembles. |
 
 ### [Science Astronomy](symbols/Science%20Astronomy/)
 
@@ -914,6 +920,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Comet](symbols/Science%20Astronomy/comet.svg) | [Comet](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/comet.svg) | The comet streaks left. |
 | [Earth](symbols/Science%20Astronomy/Earth.svg) | [Earth](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Earth.svg) | The globe turns once. |
 | [Jupiter](symbols/Science%20Astronomy/Jupiter.svg) | [Jupiter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Jupiter.svg) | The planet turns. |
+| [Mars](symbols/Science%20Astronomy/Mars.svg) | [Mars](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Mars.svg) | The planet turns once. |
 
 ### [Sport](symbols/Sport/)
 

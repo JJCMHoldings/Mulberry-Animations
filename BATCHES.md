@@ -1894,3 +1894,47 @@ Reviewed 50 symbols from `party_celebration.svg` through `permeable.svg`. Animat
 - `percent.svg`
 - `perfume.svg`
 - `perm_,_to.svg`
+
+## Batch 48
+
+Reviewed 50 symbols from `personal_passport.svg` through `plane.svg`. Animated 13 and left 37 still.
+
+### Left still
+
+- `personal_passport.svg`
+- `pestle_and_mortar.svg`
+- `pet_blanket.svg`
+- `pet_brush.svg`
+- `pet_carrier.svg`
+- `pet_carrying_basket.svg`
+- `pet_comb.svg`
+- `petticoat.svg`
+- `phone_picture_video.svg`
+- `photocopier.svg`
+- `photographs.svg`
+- `physio_therapist_1a.svg`
+- `physio_therapist_1b.svg`
+- `physio_therapist_2a.svg`
+- `physio_therapist_2b.svg`
+- `piano.svg`
+- `pick_,_to.svg`
+- `pick_and_mix.svg`
+- `picnic.svg`
+- `picture.svg`
+- `picture_frame.svg`
+- `pie.svg`
+- `pie_apple.svg`
+- `pie_chart.svg`
+- `pie_cherry.svg`
+- `pie_meat.svg`
+- `pine_cone.svg`
+- `pine_nut.svg`
+- `pineapple.svg`
+- `pineapple_juice.svg`
+- `pink.svg`
+- `pink_bright.svg`
+- `pink_pale.svg`
+- `pistachios.svg`
+- `pizza_2.svg`
+- `pizza_cutter.svg`
+- `place_setting.svg`

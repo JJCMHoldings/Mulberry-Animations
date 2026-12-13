@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-785 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+798 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -119,6 +119,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Lamb 2](symbols/Animal%20Mammal/lamb_2.svg) | [Lamb 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lamb_2.svg) | The lamb moves forward. |
 | [Leopard](symbols/Animal%20Mammal/leopard.svg) | [Leopard](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/leopard.svg) | The leopard moves left. |
 | [Mouse](symbols/Animal%20Mammal/mouse.svg) | [Mouse](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mouse.svg) | The mouse scurries left. |
+| [Piglet](symbols/Animal%20Mammal/piglet.svg) | [Piglet](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/piglet.svg) | The piglet moves forward. |
 
 ### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
 
@@ -681,6 +682,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Drink large](symbols/Drink%20Containers%20and%20measures/drink_large.svg) | [Drink large](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drink_large.svg) | The arrow dips back toward the tall glass. |
 | [Drink medium](symbols/Drink%20Containers%20and%20measures/drink_medium.svg) | [Drink medium](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drink_medium.svg) | The arrow dips back toward the selected glass. |
 | [Drink small](symbols/Drink%20Containers%20and%20measures/drink_small.svg) | [Drink small](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drink_small.svg) | The arrow dips back toward the selected glass. |
+| [Pint](symbols/Drink%20Containers%20and%20measures/pint.svg) | [Pint](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pint.svg) | The arrow points back to the full glass. |
+| [Pint half](symbols/Drink%20Containers%20and%20measures/pint_half.svg) | [Pint half](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pint_half.svg) | The arrow dips toward the smaller glass. |
 
 ### [Drink Description](symbols/Drink%20Description/)
 
@@ -746,6 +749,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Good to eat](symbols/Food%20Feeding%20and%20eating/good_to_eat.svg) | [Good to eat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/good_to_eat.svg) | The thumbs-up gesture rocks gently. |
 | [Good to eat 2](symbols/Food%20Feeding%20and%20eating/good_to_eat_2.svg) | [Good to eat 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/good_to_eat_2.svg) | The thumbs-up gesture rocks gently. |
 | [Hungry](symbols/Food%20Feeding%20and%20eating/hungry.svg) | [Hungry](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hungry.svg) | The thought of food appears. |
+| [Place mat](symbols/Food%20Feeding%20and%20eating/place_mat.svg) | [Place mat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/place_mat.svg) | The arrow points to the place setting. |
 
 ### [Food Kitchen actions](symbols/Food%20Kitchen%20actions/)
 
@@ -774,6 +778,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Frozen food box](symbols/Food%20Meals%20and%20snacks/frozen_food_box.svg) | [Frozen food box](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/frozen_food_box.svg) | The snowflake fades and returns. |
 | [Frozen pizza](symbols/Food%20Meals%20and%20snacks/frozen_pizza.svg) | [Frozen pizza](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/frozen_pizza.svg) | The snowflake fades and returns. |
 | [Main course](symbols/Food%20Meals%20and%20snacks/main_course.svg) | [Main course](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/main_course.svg) | The arrow points back to the main plate. |
+| [Pizza](symbols/Food%20Meals%20and%20snacks/pizza.svg) | [Pizza](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pizza.svg) | The pizza turns. |
 
 ### [Food Sweets and desserts](symbols/Food%20Sweets%20and%20desserts/)
 
@@ -935,6 +940,10 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Musician 1b](symbols/People%20Profession/musician_1b.svg) | [Musician 1b](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/musician_1b.svg) | The guitar rocks beside the musician. |
 | [Musician 2a](symbols/People%20Profession/musician_2a.svg) | [Musician 2a](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/musician_2a.svg) | The guitar rocks beside the musician. |
 | [Musician 2b](symbols/People%20Profession/musician_2b.svg) | [Musician 2b](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/musician_2b.svg) | The guitar rocks beside the musician. |
+| [Pilot 1a](symbols/People%20Profession/pilot_1a.svg) | [Pilot 1a](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pilot_1a.svg) | The plane flies beside the pilot. |
+| [Pilot 1b](symbols/People%20Profession/pilot_1b.svg) | [Pilot 1b](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pilot_1b.svg) | The plane flies beside the pilot. |
+| [Pilot 2a](symbols/People%20Profession/pilot_2a.svg) | [Pilot 2a](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pilot_2a.svg) | The plane flies beside the pilot. |
+| [Pilot 2b](symbols/People%20Profession/pilot_2b.svg) | [Pilot 2b](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pilot_2b.svg) | The plane flies beside the pilot. |
 
 ### [People Relationship](symbols/People%20Relationship/)
 
@@ -957,6 +966,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Oak leaf](symbols/Plants%20and%20Trees/oak_leaf.svg) | [Oak leaf](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/oak_leaf.svg) | The leaf sways. |
 | [Palm](symbols/Plants%20and%20Trees/palm.svg) | [Palm](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/palm.svg) | The palm sways. |
 | [Passion flower](symbols/Plants%20and%20Trees/passion_flower.svg) | [Passion flower](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/passion_flower.svg) | The petals rotate around the centre. |
+| [Petal](symbols/Plants%20and%20Trees/petal.svg) | [Petal](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/petal.svg) | The arrow points toward a petal. |
 
 ### [Religion Festival](symbols/Religion%20Festival/)
 
@@ -1045,6 +1055,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Delivery trolley](symbols/Tools%20Workshop/delivery_trolley.svg) | [Delivery trolley](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/delivery_trolley.svg) | The trolley tips back. |
 | [File](symbols/Tools%20Workshop/file.svg) | [File](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/file.svg) | The file moves down and back. |
 | [Paint brush 2](symbols/Tools%20Workshop/paint_brush_2.svg) | [Paint brush 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/paint_brush_2.svg) | The brush moves down. |
+| [Plane](symbols/Tools%20Workshop/plane.svg) | [Plane](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/plane.svg) | The plane slides along. |
 
 ### [Transport Air](symbols/Transport%20Air/)
 
@@ -1080,6 +1091,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Moped](symbols/Transport%20Road/moped.svg) | [Moped](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/moped.svg) | The scooter drives right. |
 | [Motor home](symbols/Transport%20Road/motor_home.svg) | [Motor home](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/motor_home.svg) | The vehicle moves right. |
 | [Motorcycle](symbols/Transport%20Road/motorcycle.svg) | [Motorcycle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/motorcycle.svg) | The vehicle moves right. |
+| [Petrol tanker](symbols/Transport%20Road/petrol_tanker.svg) | [Petrol tanker](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/petrol_tanker.svg) | The tanker drives left. |
 
 ### [Transport Water](symbols/Transport%20Water/)
 
@@ -1155,6 +1167,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Open door 2](symbols/Verb/open_door_2_,_to.svg) | [Open door 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/open_door_2_,_to.svg) | The arrow highlights the open door. |
 | [Order 2](symbols/Verb/order_2_,_to.svg) | [Order 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/order_2_,_to.svg) | The speech marks appear beside the mouth. |
 | [Paint](symbols/Verb/paint_,_to.svg) | [Paint](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/paint_,_to.svg) | The hand makes a brushstroke. |
+| [Pick up](symbols/Verb/pick_up_,_to.svg) | [Pick up](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pick_up_,_to.svg) | The arrow points upward. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)

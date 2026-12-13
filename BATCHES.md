@@ -206,3 +206,55 @@ Reviewed 50 symbols from `blanket.svg` through `box_,_to.svg`. Animated 16 and l
 - `bowling_pins.svg`
 - `bowling_spare.svg`
 - `box_,_to.svg`
+
+## Batch 06
+
+Reviewed 50 symbols from `boxer_shorts.svg` through `brush_animal_,_to.svg`. Animated 5 and left 45 still.
+
+### Left still
+
+- `boxer_shorts.svg`
+- `Boxing_Day.svg`
+- `bra.svg`
+- `bracelet_1.svg`
+- `bracelet_2.svg`
+- `brain.svg`
+- `branch.svg`
+- `brazil_nut.svg`
+- `bread.svg`
+- `bread_crumbs.svg`
+- `bread_roll.svg`
+- `bread_roll_2.svg`
+- `bread_roll_3.svg`
+- `bread_roll_filled.svg`
+- `bread_roll_granary.svg`
+- `bread_slice.svg`
+- `bread_sliced.svg`
+- `breafkfast_continental_1.svg`
+- `breafkfast_continental_2.svg`
+- `breafkfast_fried.svg`
+- `break_egg_,_to.svg`
+- `break_time_1.svg`
+- `break_time_2.svg`
+- `breakfast_1.svg`
+- `breakfast_2.svg`
+- `breakfast_3.svg`
+- `breakfast_4.svg`
+- `breakfast_5.svg`
+- `breakfast_6.svg`
+- `breakfast_time.svg`
+- `breakfast_time_1.svg`
+- `bricks.svg`
+- `bridle.svg`
+- `briefcase_1.svg`
+- `briefcase_2.svg`
+- `bright_room.svg`
+- `bring_,_to.svg`
+- `broad_beans.svg`
+- `broccoli.svg`
+- `broken.svg`
+- `broken_bone.svg`
+- `brooch.svg`
+- `brother.svg`
+- `brown.svg`
+- `brush_animal_,_to.svg`

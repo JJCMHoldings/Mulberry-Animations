@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-85 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+90 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -63,6 +63,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Bell](symbols/Building%20Contents/bell.svg) | [Bell](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bell.svg) | The bell swings from its handle. |
 | [Book end](symbols/Building%20Contents/book_end.svg) | [Book end](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/book_end.svg) | The arrow dips toward the bookend. |
 | [Book ends](symbols/Building%20Contents/book_ends.svg) | [Book ends](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/book_ends.svg) | The arrows dip toward the bookends. |
+| [Broom](symbols/Building%20Contents/broom.svg) | [Broom](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/broom.svg) | The broom sweeps from side to side. |
 
 ### [Building Garden and farm](symbols/Building%20Garden%20and%20farm/)
 
@@ -82,6 +83,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Balloon](symbols/Celebration%20Item/balloon.svg) | [Balloon](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/balloon.svg) | The balloon rises. |
 | [Birthday cake](symbols/Celebration%20Item/birthday_cake.svg) | [Birthday cake](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/birthday_cake.svg) | The candle flames dim and brighten. |
+| [Broomstick](symbols/Celebration%20Item/broomstick.svg) | [Broomstick](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/broomstick.svg) | The broom sweeps from side to side. |
 
 ### [Communication Conversation](symbols/Communication%20Conversation/)
 
@@ -121,6 +123,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Absent](symbols/Descriptive%20State/absent.svg) | [Absent](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/absent.svg) | The arrow points down toward the empty seat. |
 | [Bad](symbols/Descriptive%20State/bad.svg) | [Bad](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bad.svg) | The hand rocks at the wrist. |
+| [Break](symbols/Descriptive%20State/break_,_to.svg) | [Break](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/break_,_to.svg) | The cracks fade and reappear. |
+| [Break 2](symbols/Descriptive%20State/break_2.svg) | [Break 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/break_2.svg) | The arrows turn outward above the hands. |
 
 ### [Descriptive Time](symbols/Descriptive%20Time/)
 
@@ -133,6 +137,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 
 | Symbol | Original | Change |
 | --- | --- | --- |
+| [Bright](symbols/Electrical%20General/bright.svg) | [Bright](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bright.svg) | The rays appear above the bulb. |
 | [More time](symbols/Electrical%20General/clock.svg) | [Clock](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clock.svg) | The minute hand turns once. |
 
 ### [Healthcare Body parts](symbols/Healthcare%20Body%20parts/)

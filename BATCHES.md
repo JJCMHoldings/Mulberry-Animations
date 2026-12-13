@@ -2029,3 +2029,44 @@ Reviewed 50 symbols from `porter_hospital_1b.svg` through `pureed_food.svg`. Ani
 - `pupil.svg`
 - `puppet.svg`
 - `pureed_food.svg`
+
+## Batch 51
+
+Reviewed 50 symbols from `pureed_food_2.svg` through `rattle_snake.svg`. Animated 16 and left 34 still.
+
+### Left still
+
+- `pureed_food_2.svg`
+- `Puritans.svg`
+- `purple.svg`
+- `purse.svg`
+- `push_2_,_to.svg`
+- `put_away_,_to.svg`
+- `put_in_bin_,_to.svg`
+- `put_in_cassette_tape_,_to.svg`
+- `put_in_cd_dvd_,_to.svg`
+- `put_in_contact_lens_,_to.svg`
+- `put_on_helmet_,_to.svg`
+- `put_out_rubbish_,_to.svg`
+- `pyjamas.svg`
+- `pyramid_square_base.svg`
+- `pyramid_triangular_base.svg`
+- `Q.svg`
+- `q_-_lower_case.svg`
+- `quadrilateral.svg`
+- `quarter.svg`
+- `queue_,_to.svg`
+- `quiche_flan.svg`
+- `quiet.svg`
+- `R.svg`
+- `r_-_lower_case.svg`
+- `rabbit_hutch.svg`
+- `radish.svg`
+- `rainbow.svg`
+- `raincoat.svg`
+- `raise_head_,_to.svg`
+- `raisin.svg`
+- `raisin_currants.svg`
+- `rake_2_,_to.svg`
+- `ram.svg`
+- `ramp.svg`

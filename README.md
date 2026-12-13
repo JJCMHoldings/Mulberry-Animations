@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-814 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+821 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -48,6 +48,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Parrot](symbols/Animal%20Birds/parrot.svg) | [Parrot](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/parrot.svg) | The parrot rocks. |
 | [Pelican](symbols/Animal%20Birds/pelican.svg) | [Pelican](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pelican.svg) | The pelican shifts its weight. |
 | [Penguin](symbols/Animal%20Birds/penguin.svg) | [Penguin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/penguin.svg) | The penguin waddles. |
+| [Puffin](symbols/Animal%20Birds/puffin.svg) | [Puffin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/puffin.svg) | The puffin rocks. |
 
 ### [Animal Crustacean and Molluscs](symbols/Animal%20Crustacean%20and%20Molluscs/)
 
@@ -711,6 +712,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Bright](symbols/Electrical%20General/bright.svg) | [Bright](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bright.svg) | The rays appear above the bulb. |
 | [More time](symbols/Electrical%20General/clock.svg) | [Clock](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clock.svg) | The minute hand turns once. |
+| [Power switch](symbols/Electrical%20General/power_switch.svg) | [Power switch](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/power_switch.svg) | The power mark becomes clear. |
 
 ### [Electrical Media](symbols/Electrical%20Media/)
 
@@ -840,6 +842,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Clean hands](symbols/Healthcare%20Grooming%20activities/clean_hands.svg) | [Clean hands](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clean_hands.svg) | The sparkles brighten. |
 
+### [Healthcare Grooming items](symbols/Healthcare%20Grooming%20items/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Powder puff](symbols/Healthcare%20Grooming%20items/powder_puff.svg) | [Powder puff](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/powder_puff.svg) | The arrow points back toward the powder. |
+
 ### [Healthcare Medical conditions](symbols/Healthcare%20Medical%20conditions/)
 
 | Symbol | Original | Change |
@@ -899,6 +907,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Koosh ball](symbols/Leisure%20Toys/koosh_ball.svg) | [Koosh ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/koosh_ball.svg) | The ball swings on its cord. |
 | [Marbles](symbols/Leisure%20Toys/marbles.svg) | [Marbles](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/marbles.svg) | The marbles roll around one another. |
 | [Mirror ball](symbols/Leisure%20Toys/mirror_ball.svg) | [Mirror ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mirror_ball.svg) | The mirror ball swings. |
+| [Pull along toy](symbols/Leisure%20Toys/pull_along_toy.svg) | [Pull along toy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pull_along_toy.svg) | The person pulls the toy car. |
 
 ### [Music Instrument](symbols/Music%20Instrument/)
 
@@ -1013,6 +1022,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Magnet](symbols/Science/magnet.svg) | [Magnet](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/magnet.svg) | The magnet trembles. |
 | [Magnetic](symbols/Science/magnetic.svg) | [Magnetic](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/magnetic.svg) | The magnet trembles. |
 | [Ozone layer](symbols/Science/ozone_layer.svg) | [Ozone layer](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ozone_layer.svg) | The arrow highlights the outer layer. |
+| [Pottery](symbols/Science/pottery.svg) | [Pottery](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pottery.svg) | The hands rock the clay. |
 
 ### [Science Astronomy](symbols/Science%20Astronomy/)
 
@@ -1112,6 +1122,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Motorcycle](symbols/Transport%20Road/motorcycle.svg) | [Motorcycle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/motorcycle.svg) | The vehicle moves right. |
 | [Petrol tanker](symbols/Transport%20Road/petrol_tanker.svg) | [Petrol tanker](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/petrol_tanker.svg) | The tanker drives left. |
 | [Police car](symbols/Transport%20Road/police_car.svg) | [Police car](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/police_car.svg) | The police car drives right. |
+| [Post van](symbols/Transport%20Road/post_van.svg) | [Post van](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/post_van.svg) | The van drives right. |
 
 ### [Transport Water](symbols/Transport%20Water/)
 
@@ -1189,6 +1200,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Paint](symbols/Verb/paint_,_to.svg) | [Paint](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/paint_,_to.svg) | The hand makes a brushstroke. |
 | [Pick up](symbols/Verb/pick_up_,_to.svg) | [Pick up](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pick_up_,_to.svg) | The arrow points upward. |
 | [Plough](symbols/Verb/plough_,_to.svg) | [Plough](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/plough_,_to.svg) | The tractor moves right. |
+| [Pull](symbols/Verb/pull_,_to.svg) | [Pull](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pull_,_to.svg) | The hand pulls the cord. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)

@@ -1979,3 +1979,53 @@ Reviewed 50 symbols from `plane_landing.svg` through `porter_hospital_1a.svg`. A
 - `porcupine.svg`
 - `pork_chop.svg`
 - `porter_hospital_1a.svg`
+
+## Batch 50
+
+Reviewed 50 symbols from `porter_hospital_1b.svg` through `pureed_food.svg`. Animated 7 and left 43 still.
+
+### Left still
+
+- `porter_hospital_1b.svg`
+- `porter_hospital_2a.svg`
+- `porter_hospital_2b.svg`
+- `post-it.svg`
+- `post_letter_,_to.svg`
+- `post_person_1a.svg`
+- `post_person_1b.svg`
+- `post_person_2a.svg`
+- `post_person_2b.svg`
+- `pot.svg`
+- `pot_noodle.svg`
+- `potato.svg`
+- `potted_plant.svg`
+- `potty_chair.svg`
+- `poultry.svg`
+- `pour_,_to.svg`
+- `pour_cake_mixture_,_to.svg`
+- `pour_custard_,_to.svg`
+- `prawn.svg`
+- `pray_,_to.svg`
+- `pray_2_,_to.svg`
+- `prayer.svg`
+- `present.svg`
+- `press_button_,_to.svg`
+- `pretty.svg`
+- `pretzel.svg`
+- `prickles.svg`
+- `print.svg`
+- `print_preview.svg`
+- `printer.svg`
+- `prism_hexagonal.svg`
+- `prism_triangular.svg`
+- `prop_up_,_to.svg`
+- `protect_,_to.svg`
+- `protein.svg`
+- `pull_2_,_to.svg`
+- `pumice_stone.svg`
+- `pumpkin.svg`
+- `pumpkin_lantern.svg`
+- `pumpkin_pie.svg`
+- `pupil.svg`
+- `puppet.svg`
+- `pureed_food.svg`

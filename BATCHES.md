@@ -856,3 +856,43 @@ Reviewed 50 symbols from `cow.svg` through `cut.svg`. Animated 11 and left 39 st
 - `curry.svg`
 - `curtains.svg`
 - `cut.svg`
+
+## Batch 19
+
+Reviewed 50 symbols from `cut_,_to.svg` through `dessert.svg`. Animated 17 and left 33 still.
+
+### Left still
+
+- `cut_,_to.svg`
+- `cut_and_paste.svg`
+- `cut_with_scissors_,_to.svg`
+- `cycle_helmet.svg`
+- `D.svg`
+- `d_-_lower_case.svg`
+- `dad_parent.svg`
+- `dairy_products.svg`
+- `danish_pastry.svg`
+- `darts.svg`
+- `dates.svg`
+- `daughter.svg`
+- `dead.svg`
+- `dead_plant.svg`
+- `decorate_,_to.svg`
+- `decorate_cake_,_to.svg`
+- `decorate_tree_,_to.svg`
+- `deep_fat_fryer.svg`
+- `deliver_,_to.svg`
+- `delivery_person_1a.svg`
+- `delivery_person_1b.svg`
+- `delivery_person_2a.svg`
+- `delivery_person_2b.svg`
+- `dental_floss.svg`
+- `dentist_1a.svg`
+- `dentist_1b.svg`
+- `dentist_2a.svg`
+- `dentist_2b.svg`
+- `deodorant.svg`
+- `deodorant_spray.svg`
+- `desiring_lady.svg`
+- `desiring_man.svg`
+- `desk.svg`

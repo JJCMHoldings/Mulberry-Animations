@@ -2528,3 +2528,48 @@ Reviewed 50 symbols from `taxi.svg` through `this_month.svg`. Animated 18 and le
 - `thin_2.svg`
 - `thirteen.svg`
 - `thirty.svg`
+
+## Batch 63
+
+Reviewed 50 symbols from `this_week.svg` through `tomato_juice.svg`. Animated 12 and left 38 still.
+
+### Left still
+
+- `thousand.svg`
+- `three.svg`
+- `three_dots.svg`
+- `three_quarters.svg`
+- `three_wise_kings.svg`
+- `throw_away_,_to.svg`
+- `tidy_2_,_to.svg`
+- `tidy_up_,_to.svg`
+- `tie.svg`
+- `tie_,_to.svg`
+- `tie_2_,_to.svg`
+- `tighten_,_to.svg`
+- `tights.svg`
+- `time_out.svg`
+- `timer_2.svg`
+- `tin.svg`
+- `tin_can.svg`
+- `tin_foil.svg`
+- `tinned_apricots.svg`
+- `tinned_cherries.svg`
+- `tinned_mushroom_soup.svg`
+- `tinned_peaches.svg`
+- `tinned_pears.svg`
+- `tinned_peas.svg`
+- `tinned_pineapple.svg`
+- `tinned_plums.svg`
+- `tinned_sweetcorn.svg`
+- `tinned_tomato.svg`
+- `tippex.svg`
+- `tissues.svg`
+- `toast.svg`
+- `toaster.svg`
+- `toilet.svg`
+- `toilet_,_go_to_the.svg`
+- `toilet_roll.svg`
+- `toilets.svg`
+- `tomato.svg`
+- `tomato_juice.svg`

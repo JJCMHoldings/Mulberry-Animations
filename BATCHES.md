@@ -2116,3 +2116,42 @@ Reviewed 50 symbols from `ravioli.svg` through `right.svg`. Animated 11 and left
 - `ride_car_,_to.svg`
 - `riding_hat.svg`
 - `rifle.svg`
+
+## Batch 53
+
+Reviewed 50 symbols from `right_click.svg` through `salami_sausage.svg`. Animated 18 and left 32 still.
+
+### Left still
+
+- `right_click.svg`
+- `ring.svg`
+- `ring_bell_,_to.svg`
+- `ring_binder.svg`
+- `ring_doorbell_,_to.svg`
+- `rinse_,_to.svg`
+- `risen.svg`
+- `roast_dinner.svg`
+- `roll_on_deodorant.svg`
+- `roll_pastry_,_to.svg`
+- `roller_blind.svg`
+- `roller_coaster.svg`
+- `roman_blind.svg`
+- `room.svg`
+- `roots.svg`
+- `rosette.svg`
+- `rotary_washing_line.svg`
+- `Rudolph.svg`
+- `rug.svg`
+- `S.svg`
+- `s_-_lower_case.svg`
+- `sack.svg`
+- `saddle.svg`
+- `saddle_2.svg`
+- `safety_goggles.svg`
+- `safety_pin.svg`
+- `sailor_1a.svg`
+- `sailor_1b.svg`
+- `salad.svg`
+- `salad_packet.svg`
+- `salad_plate.svg`
+- `salami_sausage.svg`

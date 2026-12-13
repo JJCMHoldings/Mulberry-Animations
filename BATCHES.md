@@ -696,3 +696,60 @@ Reviewed 50 symbols from `country_China.svg` through `country_Jersey.svg`. Anima
 - `country_Jamaica.svg`
 - `country_Japan.svg`
 - `country_Jersey.svg`
+
+## Batch 16
+
+Reviewed 50 symbols from `country_Jordan.svg` through `country_Rwanda.svg`. Animated 0 and left 50 still.
+
+### Left still
+
+- `country_Jordan.svg`
+- `country_Kazakhstan.svg`
+- `country_Kenya.svg`
+- `country_Kosovo.svg`
+- `country_Kuwait.svg`
+- `country_Kyrgyzstan.svg`
+- `country_Laos.svg`
+- `country_Latvia.svg`
+- `country_Lebanon.svg`
+- `country_Lesotho.svg`
+- `country_Liberia.svg`
+- `country_Libya.svg`
+- `country_Liechtenstein.svg`
+- `country_Lithuania.svg`
+- `country_Luxembourg.svg`
+- `country_Macedonia.svg`
+- `country_Madagascar.svg`
+- `country_Malaysia.svg`
+- `country_Maldives.svg`
+- `country_Mali.svg`
+- `country_Marshall_Islands.svg`
+- `country_Mauritania.svg`
+- `country_Mauritius.svg`
+- `country_Moldova.svg`
+- `country_Monaco.svg`
+- `country_Mongolia.svg`
+- `country_Morocco.svg`
+- `country_Namibia.svg`
+- `country_Nauru.svg`
+- `country_Nepal.svg`
+- `country_New_Caledonia.svg`
+- `country_New_Zealand.svg`
+- `country_Niger.svg`
+- `country_Nigeria.svg`
+- `country_Niue.svg`
+- `country_North_Korea.svg`
+- `country_Northern_Cyprus.svg`
+- `country_Norway.svg`
+- `country_Oman.svg`
+- `country_Pakistan.svg`
+- `country_Palau.svg`
+- `country_Palestine.svg`
+- `country_Panama.svg`
+- `country_Papua_New_Guinea.svg`
+- `country_Paraguay.svg`
+- `country_Pitcairn_Islands.svg`
+- `country_Qatar.svg`
+- `country_Romania.svg`
+- `country_Russian_Federation.svg`
+- `country_Rwanda.svg`

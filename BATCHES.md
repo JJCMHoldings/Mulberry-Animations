@@ -810,3 +810,49 @@ Reviewed 50 symbols from `country_Samoa.svg` through `cover_food_,_to.svg`. Anim
 - `country_Zambia.svg`
 - `courgette.svg`
 - `cover_food_,_to.svg`
+
+## Batch 18
+
+Reviewed 50 symbols from `cow.svg` through `cut.svg`. Animated 11 and left 39 still.
+
+### Left still
+
+- `cow_shed.svg`
+- `cracker.svg`
+- `craft_table.svg`
+- `cranberries.svg`
+- `cranberry_juice.svg`
+- `crane.svg`
+- `crayon.svg`
+- `cream.svg`
+- `cream_2.svg`
+- `cream_ointment.svg`
+- `creme_fraiche.svg`
+- `cricket_bowler.svg`
+- `crisp_bread.svg`
+- `crisps.svg`
+- `crisps_cheese_puffs.svg`
+- `croissant.svg`
+- `crooked.svg`
+- `cross.svg`
+- `cross_fingers_,_to.svg`
+- `cross_palm.svg`
+- `crouch_,_to.svg`
+- `crown.svg`
+- `crown_of_thorns.svg`
+- `Crucifixion.svg`
+- `cruiser.svg`
+- `crumple_paper_,_to.svg`
+- `crunchy.svg`
+- `crush_,_to.svg`
+- `crush_garlic_,_to.svg`
+- `crutches.svg`
+- `crutches_1.svg`
+- `cucumber.svg`
+- `cup_non_spill.svg`
+- `cupboard.svg`
+- `curly_hair.svg`
+- `currants.svg`
+- `curry.svg`
+- `curtains.svg`
+- `cut.svg`

@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-165 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+176 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -26,6 +26,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Chicken live](symbols/Animal%20Birds/chicken_live.svg) | [Chicken live](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chicken_live.svg) | The bird hops. |
 | [Cockatiel](symbols/Animal%20Birds/cockatiel.svg) | [Cockatiel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cockatiel.svg) | The bird hops. |
 | [Cockerel](symbols/Animal%20Birds/cockerel.svg) | [Cockerel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cockerel.svg) | The bird hops. |
+
+### [Animal Crustacean and Molluscs](symbols/Animal%20Crustacean%20and%20Molluscs/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Crab](symbols/Animal%20Crustacean%20and%20Molluscs/crab.svg) | [Crab](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/crab.svg) | The crab scuttles sideways. |
 
 ### [Animal Features](symbols/Animal%20Features/)
 
@@ -57,12 +63,15 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Chipmunk](symbols/Animal%20Mammal/chipmunk.svg) | [Chipmunk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chipmunk.svg) | The chipmunk hops. |
 | [Chipmunk 2](symbols/Animal%20Mammal/chipmunk_2.svg) | [Chipmunk 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chipmunk_2.svg) | The chipmunk hops. |
 | [Chipmunk 3](symbols/Animal%20Mammal/chipmunk_3.svg) | [Chipmunk 3](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chipmunk_3.svg) | The chipmunk hops. |
+| [Cow](symbols/Animal%20Mammal/cow.svg) | [Cow](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cow.svg) | The cow moves left. |
 
 ### [Animal Reptiles and Amphibians](symbols/Animal%20Reptiles%20and%20Amphibians/)
 
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Chameleon](symbols/Animal%20Reptiles%20and%20Amphibians/chameleon.svg) | [Chameleon](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chameleon.svg) | The chameleon moves forward. |
+| [Crocodile](symbols/Animal%20Reptiles%20and%20Amphibians/crocodile.svg) | [Crocodile](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/crocodile.svg) | The crocodile moves forward. |
+| [Crocodile 2](symbols/Animal%20Reptiles%20and%20Amphibians/crocodile_2.svg) | [Crocodile 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/crocodile_2.svg) | The crocodile moves forward. |
 
 ### [Animal Spiders and Insects](symbols/Animal%20Spiders%20and%20Insects/)
 
@@ -75,6 +84,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Butterfly](symbols/Animal%20Spiders%20and%20Insects/butterfly.svg) | [Butterfly](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/butterfly.svg) | The butterfly flutters upward. |
 | [Caterpillar](symbols/Animal%20Spiders%20and%20Insects/caterpillar.svg) | [Caterpillar](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/caterpillar.svg) | The caterpillar crawls forward. |
 | [Centipede](symbols/Animal%20Spiders%20and%20Insects/centipede.svg) | [Centipede](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/centipede.svg) | The centipede crawls forward. |
+| [Crane fly](symbols/Animal%20Spiders%20and%20Insects/crane_fly.svg) | [Crane fly](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/crane_fly.svg) | The insect rises. |
+| [Cricket 2](symbols/Animal%20Spiders%20and%20Insects/cricket_2.svg) | [Cricket 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cricket_2.svg) | The cricket hops. |
 
 ### [Building Contents](symbols/Building%20Contents/)
 
@@ -85,6 +96,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Book ends](symbols/Building%20Contents/book_ends.svg) | [Book ends](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/book_ends.svg) | The arrows dip toward the bookends. |
 | [Broom](symbols/Building%20Contents/broom.svg) | [Broom](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/broom.svg) | The broom sweeps from side to side. |
 | [Chandelier](symbols/Building%20Contents/chandelier.svg) | [Chandelier](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chandelier.svg) | The chandelier swings from its hanging point. |
+
+### [Building Furniture](symbols/Building%20Furniture/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Cushion 2](symbols/Building%20Furniture/cushion_2.svg) | [Cushion 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cushion_2.svg) | The arrow dips back toward the cushion. |
 
 ### [Building Garden and farm](symbols/Building%20Garden%20and%20farm/)
 
@@ -168,6 +185,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Clothes large](symbols/Descriptive%20Quantity/clothes_large.svg) | [Clothes large](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clothes_large.svg) | The arrow rises and dips toward the large shirt. |
 | [Clothes medium](symbols/Descriptive%20Quantity/clothes_medium.svg) | [Clothes medium](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clothes_medium.svg) | The arrow rises and dips toward the medium shirt. |
 | [Clothes small](symbols/Descriptive%20Quantity/clothes_small.svg) | [Clothes small](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clothes_small.svg) | The arrow rises and dips toward the small shirt. |
+
+### [Descriptive Shape](symbols/Descriptive%20Shape/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Curly](symbols/Descriptive%20Shape/curly.svg) | [Curly](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/curly.svg) | The spring bounces. |
 
 ### [Descriptive State](symbols/Descriptive%20State/)
 
@@ -332,6 +355,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Aerobics dance](symbols/Sport/aerobics_dance.svg) | [Aerobics dance](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/aerobics_dance.svg) | The dancer shifts from side to side. |
 | [Badminton](symbols/Sport/badminton.svg) | [Badminton](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/badminton.svg) | The shuttlecock drops toward the racket. |
 | [Boccia](symbols/Sport/boccia.svg) | [Boccia](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/boccia.svg) | The ball travels away from the player. |
+| [Cricket](symbols/Sport/cricket.svg) | [Cricket](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cricket.svg) | The ball moves away from the bat. |
 
 ### [Sport Accessories](symbols/Sport%20Accessories/)
 
@@ -342,6 +366,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Bowling gutter](symbols/Sport%20Accessories/bowling_gutter.svg) | [Bowling gutter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bowling_gutter.svg) | The arrow moves back and then toward the pins. |
 | [Bowling strike](symbols/Sport%20Accessories/bowling_strike.svg) | [Bowling strike](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bowling_strike.svg) | The pins tumble around the ball. |
 | [Climbing rock](symbols/Sport%20Accessories/climbing_rock.svg) | [Climbing rock](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climbing_rock.svg) | The climber moves up. |
+| [Cricket ball](symbols/Sport%20Accessories/cricket_ball.svg) | [Cricket ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cricket_ball.svg) | The cricket ball spins. |
 
 ### [Transport Air](symbols/Transport%20Air/)
 
@@ -392,6 +417,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Climb tree](symbols/Verb/climb_tree_,_to.svg) | [Climb tree](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climb_tree_,_to.svg) | The climber moves up. |
 | [Climb up](symbols/Verb/climb_up_,_to.svg) | [Climb up](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/climb_up_,_to.svg) | The climber moves up. |
 | [Communicate](symbols/Verb/communicate_,_to.svg) | [Communicate](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/communicate_,_to.svg) | The speech bubble fades and returns. |
+| [Crawl](symbols/Verb/crawl_,_to.svg) | [Crawl](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/crawl_,_to.svg) | The person crawls forward. |
 | [Go](symbols/Verb/go_,_to.svg) | [Go](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_,_to.svg) | The arrow moves forward. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 

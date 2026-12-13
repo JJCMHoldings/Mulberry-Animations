@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-642 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+651 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -152,6 +152,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Book ends](symbols/Building%20Contents/book_ends.svg) | [Book ends](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/book_ends.svg) | The arrows dip toward the bookends. |
 | [Broom](symbols/Building%20Contents/broom.svg) | [Broom](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/broom.svg) | The broom sweeps from side to side. |
 | [Chandelier](symbols/Building%20Contents/chandelier.svg) | [Chandelier](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chandelier.svg) | The chandelier swings from its hanging point. |
+| [Iron](symbols/Building%20Contents/iron.svg) | [Iron](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/iron.svg) | The iron slides left. |
 
 ### [Building Furniture](symbols/Building%20Furniture/)
 
@@ -273,6 +274,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Computer folder open](symbols/Computer%20Icon/computer_folder_open_,_to.svg) | [Computer folder open](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/computer_folder_open_,_to.svg) | The arrow turns toward the folder. |
 | [Computer mouse 1](symbols/Computer%20Icon/computer_mouse_1.svg) | [Computer mouse 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/computer_mouse_1.svg) | The mouse slides from side to side. |
 | [Download](symbols/Computer%20Icon/download.svg) | [Download](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/download.svg) | The arrow drops toward the computer. |
+| [Inbox](symbols/Computer%20Icon/inbox.svg) | [Inbox](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/inbox.svg) | The arrow reappears above the inbox. |
+| [Install software](symbols/Computer%20Icon/install_software.svg) | [Install software](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/install_software.svg) | The arrow points toward the computer. |
 
 ### [Country Flags](symbols/Country%20Flags/)
 
@@ -563,6 +566,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [First](symbols/Descriptive%20Position/first.svg) | [First](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/first.svg) | The arrow dips back to the first square. |
 | [First 2](symbols/Descriptive%20Position/first_2.svg) | [First 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/first_2.svg) | The arrow dips toward the first runner. |
 | [Highest](symbols/Descriptive%20Position/highest.svg) | [Highest](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/highest.svg) | The dotted square rises above the others. |
+| [In](symbols/Descriptive%20Position/in.svg) | [In](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/in.svg) | The arrow dips into the box. |
 
 ### [Descriptive Quantity](symbols/Descriptive%20Quantity/)
 
@@ -582,6 +586,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Favourite](symbols/Descriptive%20Quantity/favourite.svg) | [Favourite](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/favourite.svg) | The heart lifts above the choice. |
 | [Full](symbols/Descriptive%20Quantity/full.svg) | [Full](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/full.svg) | The arrow points toward the top of the glass. |
 | [Heavy](symbols/Descriptive%20Quantity/heavy.svg) | [Heavy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/heavy.svg) | The dotted weight moves down. |
+| [Hot](symbols/Descriptive%20Quantity/hot.svg) | [Hot](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hot.svg) | The heat waves rise. |
+| [How many](symbols/Descriptive%20Quantity/how_many.svg) | [How many](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/how_many.svg) | The question mark fades and returns. |
 
 ### [Descriptive Shape](symbols/Descriptive%20Shape/)
 
@@ -679,6 +685,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Good to drink](symbols/Food%20Feeding%20and%20eating/good_to_drink.svg) | [Good to drink](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/good_to_drink.svg) | The thumbs-up gesture rocks gently. |
 | [Good to eat](symbols/Food%20Feeding%20and%20eating/good_to_eat.svg) | [Good to eat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/good_to_eat.svg) | The thumbs-up gesture rocks gently. |
 | [Good to eat 2](symbols/Food%20Feeding%20and%20eating/good_to_eat_2.svg) | [Good to eat 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/good_to_eat_2.svg) | The thumbs-up gesture rocks gently. |
+| [Hungry](symbols/Food%20Feeding%20and%20eating/hungry.svg) | [Hungry](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hungry.svg) | The thought of food appears. |
 
 ### [Food Kitchen actions](symbols/Food%20Kitchen%20actions/)
 
@@ -746,6 +753,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Acne spots](symbols/Healthcare%20Medical%20conditions/acne_spots.svg) | [Acne spots](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/acne_spots.svg) | The spots fade and return. |
 | [Back ache](symbols/Healthcare%20Medical%20conditions/back_ache.svg) | [Back ache](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/back_ache.svg) | The pain marks fade and return. |
 | [Headache](symbols/Healthcare%20Medical%20conditions/headache.svg) | [Headache](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/headache.svg) | The pain mark fades and returns. |
+| [Itch](symbols/Healthcare%20Medical%20conditions/itch.svg) | [Itch](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/itch.svg) | The scratching gesture repeats. |
 
 ### [Holiday and travel](symbols/Holiday%20and%20travel/)
 
@@ -902,6 +910,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Aeroplane](symbols/Transport%20Air/aeroplane.svg) | [Aeroplane](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/aeroplane.svg) | The plane flies to the left. |
 | [Hangar](symbols/Transport%20Air/hangar.svg) | [Hangar](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hangar.svg) | The plane flies above the hangar. |
 | [Helicopter](symbols/Transport%20Air/helicopter.svg) | [Helicopter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/helicopter.svg) | The helicopter lifts off. |
+| [Hot air balloon](symbols/Transport%20Air/hot_air_balloon.svg) | [Hot air balloon](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hot_air_balloon.svg) | The balloon rises. |
 
 ### [Transport Road](symbols/Transport%20Road/)
 

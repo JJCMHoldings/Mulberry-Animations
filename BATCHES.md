@@ -1410,3 +1410,51 @@ Reviewed 50 symbols from `hearing_aid_1.svg` through `horse.svg`. Animated 17 an
 - `hooded_top.svg`
 - `hoof.svg`
 - `hoover_,_to.svg`
+
+## Batch 37
+
+Reviewed 50 symbols from `hose.svg` through `ivy_2.svg`. Animated 9 and left 41 still.
+
+### Left still
+
+- `hose.svg`
+- `hot_brush.svg`
+- `hot_chocolate.svg`
+- `hot_dog.svg`
+- `hot_person.svg`
+- `house.svg`
+- `Houses_of_Parliament.svg`
+- `how.svg`
+- `hug_,_to.svg`
+- `hundred.svg`
+- `hunt_,_to.svg`
+- `husband.svg`
+- `I.svg`
+- `i_-_lower_case.svg`
+- `ice_cream.svg`
+- `ice_cream_2.svg`
+- `ice_cream_tub.svg`
+- `ice_lolly.svg`
+- `in_front.svg`
+- `index_cards.svg`
+- `ingredients.svg`
+- `inhaler.svg`
+- `insert_,_to.svg`
+- `inside_out.svg`
+- `inside_room.svg`
+- `intellikeys.svg`
+- `internet.svg`
+- `intestine.svg`
+- `iPhone.svg`
+- `iPod.svg`
+- `iron_,_to.svg`
+- `ironing_board.svg`
+- `is_this_enough.svg`
+- `IT_assistant_1a.svg`
+- `IT_assistant_1b.svg`
+- `IT_assistant_2a.svg`
+- `IT_assistant_2b.svg`
+- `IT_class.svg`
+- `IT_room.svg`
+- `ivy.svg`
+- `ivy_2.svg`

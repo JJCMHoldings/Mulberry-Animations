@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-866 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+877 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -66,6 +66,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Feather](symbols/Animal%20Features/feather.svg) | [Feather](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/feather.svg) | The feather turns as it drifts. |
 | [Fin](symbols/Animal%20Features/fin.svg) | [Fin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fin.svg) | The arrow points to the fin. |
 | [Horns](symbols/Animal%20Features/horns.svg) | [Horns](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/horns.svg) | The arrow dips toward the horns. |
+| [Scales fish](symbols/Animal%20Features/scales_fish.svg) | [Scales fish](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/scales_fish.svg) | The fish swims left. |
 
 ### [Animal Fish and Marine mammals](symbols/Animal%20Fish%20and%20Marine%20mammals/)
 
@@ -309,6 +310,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Inbox](symbols/Computer%20Icon/inbox.svg) | [Inbox](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/inbox.svg) | The arrow reappears above the inbox. |
 | [Install software](symbols/Computer%20Icon/install_software.svg) | [Install software](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/install_software.svg) | The arrow points toward the computer. |
 | [Receive email](symbols/Computer%20Icon/receive_email_,_to.svg) | [Receive email](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/receive_email_,_to.svg) | The arrow moves toward the computer. |
+| [Scanning](symbols/Computer%20Icon/scanning.svg) | [Scanning](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/scanning.svg) | The arrow dips toward a symbol. |
 
 ### [Country Flags](symbols/Country%20Flags/)
 
@@ -644,6 +646,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Most](symbols/Descriptive%20Quantity/most.svg) | [Most](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/most.svg) | The slice moves out from the circle. |
 | [Neither](symbols/Descriptive%20Quantity/neither.svg) | [Neither](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/neither.svg) | The crosses and arrows dip together. |
 | [Part](symbols/Descriptive%20Quantity/part.svg) | [Part](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/part.svg) | The loose piece moves away. |
+| [Same](symbols/Descriptive%20Quantity/same.svg) | [Same](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/same.svg) | The two matching squares appear together. |
 
 ### [Descriptive Shape](symbols/Descriptive%20Shape/)
 
@@ -804,6 +807,13 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Frozen pizza](symbols/Food%20Meals%20and%20snacks/frozen_pizza.svg) | [Frozen pizza](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/frozen_pizza.svg) | The snowflake fades and returns. |
 | [Main course](symbols/Food%20Meals%20and%20snacks/main_course.svg) | [Main course](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/main_course.svg) | The arrow points back to the main plate. |
 | [Pizza](symbols/Food%20Meals%20and%20snacks/pizza.svg) | [Pizza](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pizza.svg) | The pizza turns. |
+| [Sandwich toasted](symbols/Food%20Meals%20and%20snacks/sandwich_toasted.svg) | [Sandwich toasted](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sandwich_toasted.svg) | Steam rises above the sandwich. |
+
+### [Food Meat](symbols/Food%20Meat/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Sausages 2](symbols/Food%20Meat/sausages_2.svg) | [Sausages 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sausages_2.svg) | The sausages swing on the string. |
 
 ### [Food Sweets and desserts](symbols/Food%20Sweets%20and%20desserts/)
 
@@ -849,6 +859,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Neck](symbols/Healthcare%20Body%20parts/neck.svg) | [Neck](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/neck.svg) | The arrow moves back toward the neck. |
 | [Nostril](symbols/Healthcare%20Body%20parts/nostril.svg) | [Nostril](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/nostril.svg) | The arrow points back toward the nostril. |
 | [Right hand](symbols/Healthcare%20Body%20parts/right_hand.svg) | [Right hand](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/right_hand.svg) | The arrow points back down at the right hand. |
+| [Scar](symbols/Healthcare%20Body%20parts/scar.svg) | [Scar](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/scar.svg) | The arrow points toward the scar. |
 
 ### [Healthcare Grooming activities](symbols/Healthcare%20Grooming%20activities/)
 
@@ -947,6 +958,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Correct thought](symbols/People%20Descriptive/correct_thought.svg) | [Correct thought](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/correct_thought.svg) | The check mark in the thought bubble becomes clear. |
 | [Lost](symbols/People%20Descriptive/lost.svg) | [Lost](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lost.svg) | The question and arrows reappear. |
+| [Scary](symbols/People%20Descriptive/scary.svg) | [Scary](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/scary.svg) | The person shivers. |
 
 ### [People Feelings](symbols/People%20Feelings/)
 
@@ -1056,6 +1068,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Mercury](symbols/Science%20Astronomy/Mercury.svg) | [Mercury](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Mercury.svg) | The planet turns once. |
 | [Milky Way](symbols/Science%20Astronomy/Milky_Way.svg) | [Milky Way](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Milky_Way.svg) | The galaxy turns with its stars. |
 | [Neptune](symbols/Science%20Astronomy/Neptune.svg) | [Neptune](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Neptune.svg) | The planet turns once. |
+| [Satellite](symbols/Science%20Astronomy/satellite.svg) | [Satellite](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/satellite.svg) | The satellite tilts. |
+| [Saturn](symbols/Science%20Astronomy/Saturn.svg) | [Saturn](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Saturn.svg) | Saturn and its rings tilt together. |
 
 ### [Science Eco](symbols/Science%20Eco/)
 
@@ -1101,6 +1115,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Lawnmower](symbols/Tools%20Garden/lawnmower.svg) | [Lawnmower](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lawnmower.svg) | The mower moves forward. |
 | [Rake](symbols/Tools%20Garden/rake.svg) | [Rake](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rake.svg) | The rake sweeps across. |
+| [Scarecrow](symbols/Tools%20Garden/scarecrow.svg) | [Scarecrow](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/scarecrow.svg) | The scarecrow sways. |
 
 ### [Tools Workshop](symbols/Tools%20Workshop/)
 
@@ -1110,6 +1125,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [File](symbols/Tools%20Workshop/file.svg) | [File](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/file.svg) | The file moves down and back. |
 | [Paint brush 2](symbols/Tools%20Workshop/paint_brush_2.svg) | [Paint brush 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/paint_brush_2.svg) | The brush moves down. |
 | [Plane](symbols/Tools%20Workshop/plane.svg) | [Plane](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/plane.svg) | The plane slides along. |
+| [Saw](symbols/Tools%20Workshop/saw.svg) | [Saw](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/saw.svg) | The saw slides back and forth. |
 
 ### [Transport Air](symbols/Transport%20Air/)
 

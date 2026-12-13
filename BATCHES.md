@@ -2155,3 +2155,49 @@ Reviewed 50 symbols from `right_click.svg` through `salami_sausage.svg`. Animate
 - `salad_packet.svg`
 - `salad_plate.svg`
 - `salami_sausage.svg`
+
+## Batch 54
+
+Reviewed 50 symbols from `salt.svg` through `screw.svg`. Animated 11 and left 39 still.
+
+### Left still
+
+- `salt.svg`
+- `salt_,_to.svg`
+- `salty.svg`
+- `sand_pit.svg`
+- `sandals.svg`
+- `sandpaper.svg`
+- `sandwich.svg`
+- `sandwich_cheese.svg`
+- `sandwich_chicken.svg`
+- `sandwich_ham.svg`
+- `sandwich_sausage.svg`
+- `sanitary_towel.svg`
+- `satsuma.svg`
+- `sauce_apple.svg`
+- `sauce_brown.svg`
+- `sauce_cranberry.svg`
+- `sauce_tomato.svg`
+- `saucepan.svg`
+- `saucer.svg`
+- `sausage_and_mash.svg`
+- `sausage_cumberland.svg`
+- `sausage_roll.svg`
+- `sausage_roll_small.svg`
+- `sausages.svg`
+- `save.svg`
+- `scales.svg`
+- `scales_2.svg`
+- `scarf.svg`
+- `school.svg`
+- `school_1.svg`
+- `school_bag.svg`
+- `science.svg`
+- `science_class.svg`
+- `science_room.svg`
+- `scissors.svg`
+- `scoop.svg`
+- `scoop_,_to.svg`
+- `score_goal_,_to.svg`
+- `screw.svg`

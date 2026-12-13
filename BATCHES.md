@@ -2489,3 +2489,42 @@ Reviewed 50 symbols from `swim_,_to.svg` through `tattoo.svg`. Animated 8 and le
 - `tartan.svg`
 - `taste_,_to.svg`
 - `tattoo.svg`
+
+## Batch 62
+
+Reviewed 50 symbols from `taxi.svg` through `this_month.svg`. Animated 18 and left 32 still.
+
+### Left still
+
+- `tea.svg`
+- `tea_instant.svg`
+- `tea_spoon.svg`
+- `tea_time.svg`
+- `tea_towel.svg`
+- `teacher_1a.svg`
+- `teacher_1b.svg`
+- `teacher_2a.svg`
+- `teacher_2b.svg`
+- `tear_,_to.svg`
+- `technology.svg`
+- `teddy_bear.svg`
+- `teeth.svg`
+- `teeth_2.svg`
+- `telephone_2_,_to.svg`
+- `telephone_handset.svg`
+- `telephone_mobile_,_to.svg`
+- `telephone_mobile_2_,_to.svg`
+- `ten.svg`
+- `terracotta.svg`
+- `test.svg`
+- `test_tube.svg`
+- `text_mobile_message_,_to.svg`
+- `text_phone.svg`
+- `theme_park.svg`
+- `thermometer.svg`
+- `thermometer_2.svg`
+- `thick.svg`
+- `thin.svg`
+- `thin_2.svg`
+- `thirteen.svg`
+- `thirty.svg`

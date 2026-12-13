@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-988 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+1006 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -732,6 +732,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Second](symbols/Descriptive%20Time/second.svg) | [Second](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/second.svg) | The arrow turns above the clock. |
 | [Summer](symbols/Descriptive%20Time/summer.svg) | [Summer](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/summer.svg) | The sun brightens beside the tree. |
 | [Sun](symbols/Descriptive%20Time/sun.svg) | [Sun](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sun.svg) | The rays brighten around the sun. |
+| [This month](symbols/Descriptive%20Time/this_month.svg) | [This month](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/this_month.svg) | The arrow dips back toward the calendar. |
 
 ### [Drink Containers and measures](symbols/Drink%20Containers%20and%20measures/)
 
@@ -751,6 +752,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Drink cold 2](symbols/Drink%20Description/drink_cold_2.svg) | [Drink cold 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drink_cold_2.svg) | The snowflake fades and returns. |
 | [Drink hot](symbols/Drink%20Description/drink_hot.svg) | [Drink hot](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drink_hot.svg) | Steam rises. |
 | [Drink hot 2](symbols/Drink%20Description/drink_hot_2.svg) | [Drink hot 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drink_hot_2.svg) | Steam rises. |
+
+### [Drink Type](symbols/Drink%20Type/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Tea bag](symbols/Drink%20Type/tea_bag.svg) | [Tea bag](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/tea_bag.svg) | The arrow points toward the tea bag. |
 
 ### [Electrical Computer](symbols/Electrical%20Computer/)
 
@@ -817,6 +824,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Good to eat 2](symbols/Food%20Feeding%20and%20eating/good_to_eat_2.svg) | [Good to eat 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/good_to_eat_2.svg) | The thumbs-up gesture rocks gently. |
 | [Hungry](symbols/Food%20Feeding%20and%20eating/hungry.svg) | [Hungry](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hungry.svg) | The thought of food appears. |
 | [Place mat](symbols/Food%20Feeding%20and%20eating/place_mat.svg) | [Place mat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/place_mat.svg) | The arrow points to the place setting. |
+| [Thirsty](symbols/Food%20Feeding%20and%20eating/thirsty.svg) | [Thirsty](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/thirsty.svg) | The thought bubble fades and returns. |
 
 ### [Food Kitchen actions](symbols/Food%20Kitchen%20actions/)
 
@@ -838,6 +846,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Mixer](symbols/Food%20Kitchen%20items/mixer.svg) | [Mixer](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mixer.svg) | The mixer vibrates. |
 | [Rolling pin](symbols/Food%20Kitchen%20items/rolling_pin.svg) | [Rolling pin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/rolling_pin.svg) | The rolling pin moves forward and back. |
 | [Sieve](symbols/Food%20Kitchen%20items/sieve.svg) | [Sieve](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sieve.svg) | The sieve shakes. |
+| [Teapot](symbols/Food%20Kitchen%20items/teapot.svg) | [Teapot](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/teapot.svg) | The teapot tips. |
 
 ### [Food Meals and snacks](symbols/Food%20Meals%20and%20snacks/)
 
@@ -913,6 +922,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Shin](symbols/Healthcare%20Body%20parts/shin.svg) | [Shin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/shin.svg) | The arrow points back to the shin. |
 | [Shoulder](symbols/Healthcare%20Body%20parts/shoulder.svg) | [Shoulder](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/shoulder.svg) | The arrow dips toward the shoulder. |
 | [Stomach 1](symbols/Healthcare%20Body%20parts/stomach_1.svg) | [Stomach 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/stomach_1.svg) | The arrow points toward the stomach. |
+| [Temple](symbols/Healthcare%20Body%20parts/temple.svg) | [Temple](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/temple.svg) | The arrow points back toward the temple. |
+| [Thigh](symbols/Healthcare%20Body%20parts/thigh.svg) | [Thigh](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/thigh.svg) | The arrow points back toward the thigh. |
 
 ### [Healthcare Grooming activities](symbols/Healthcare%20Grooming%20activities/)
 
@@ -1000,6 +1011,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Marbles](symbols/Leisure%20Toys/marbles.svg) | [Marbles](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/marbles.svg) | The marbles roll around one another. |
 | [Mirror ball](symbols/Leisure%20Toys/mirror_ball.svg) | [Mirror ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mirror_ball.svg) | The mirror ball swings. |
 | [Pull along toy](symbols/Leisure%20Toys/pull_along_toy.svg) | [Pull along toy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pull_along_toy.svg) | The person pulls the toy car. |
+| [Telephone toy](symbols/Leisure%20Toys/telephone_toy.svg) | [Telephone toy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/telephone_toy.svg) | The phone shakes as it rings. |
 
 ### [Music Instrument](symbols/Music%20Instrument/)
 
@@ -1075,6 +1087,14 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Speech language therapist 1b](symbols/People%20Profession/speech_language_therapist_1b.svg) | [Speech language therapist 1b](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/speech_language_therapist_1b.svg) | The speech bubble and lips fade and return. |
 | [Speech language therapist 2a](symbols/People%20Profession/speech_language_therapist_2a.svg) | [Speech language therapist 2a](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/speech_language_therapist_2a.svg) | The speech bubble and lips fade and return. |
 | [Speech language therapist 2b](symbols/People%20Profession/speech_language_therapist_2b.svg) | [Speech language therapist 2b](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/speech_language_therapist_2b.svg) | The speech bubble and lips fade and return. |
+| [Taxi driver 1a](symbols/People%20Profession/taxi_driver_1a.svg) | [Taxi driver 1a](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/taxi_driver_1a.svg) | The taxi rolls beside the driver. |
+| [Taxi driver 1b](symbols/People%20Profession/taxi_driver_1b.svg) | [Taxi driver 1b](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/taxi_driver_1b.svg) | The taxi rolls beside the driver. |
+| [Taxi driver 1c](symbols/People%20Profession/taxi_driver_1c.svg) | [Taxi driver 1c](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/taxi_driver_1c.svg) | The taxi rolls beside the driver. |
+| [Taxi driver 1d](symbols/People%20Profession/taxi_driver_1d.svg) | [Taxi driver 1d](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/taxi_driver_1d.svg) | The taxi rolls beside the driver. |
+| [Taxi driver 2a](symbols/People%20Profession/taxi_driver_2a.svg) | [Taxi driver 2a](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/taxi_driver_2a.svg) | The taxi rolls beside the driver. |
+| [Taxi driver 2b](symbols/People%20Profession/taxi_driver_2b.svg) | [Taxi driver 2b](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/taxi_driver_2b.svg) | The taxi rolls beside the driver. |
+| [Taxi driver 2c](symbols/People%20Profession/taxi_driver_2c.svg) | [Taxi driver 2c](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/taxi_driver_2c.svg) | The taxi rolls beside the driver. |
+| [Taxi driver 2d](symbols/People%20Profession/taxi_driver_2d.svg) | [Taxi driver 2d](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/taxi_driver_2d.svg) | The taxi rolls beside the driver. |
 
 ### [People Relationship](symbols/People%20Relationship/)
 
@@ -1176,6 +1196,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Run](symbols/Sport/run_,_to.svg) | [Run](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/run_,_to.svg) | The runner moves forward. |
 | [Ski](symbols/Sport/ski_,_to.svg) | [Ski](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ski_,_to.svg) | The skier glides right. |
 | [Swim](symbols/Sport/swim_,_to.svg) | [Swim](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/swim_,_to.svg) | The swimmer moves left. |
+| [Tennis](symbols/Sport/tennis.svg) | [Tennis](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/tennis.svg) | The ball drops toward the racket. |
 
 ### [Sport Accessories](symbols/Sport%20Accessories/)
 
@@ -1262,6 +1283,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Skateboard](symbols/Transport%20Road/skateboard.svg) | [Skateboard](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/skateboard.svg) | The skateboard tilts. |
 | [Sledge](symbols/Transport%20Road/sledge.svg) | [Sledge](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sledge.svg) | The sledge slides left. |
 | [Sleigh](symbols/Transport%20Road/sleigh.svg) | [Sleigh](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sleigh.svg) | The sleigh slides forward. |
+| [Taxi](symbols/Transport%20Road/taxi.svg) | [Taxi](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/taxi.svg) | The taxi drives left. |
 
 ### [Transport Space](symbols/Transport%20Space/)
 
@@ -1389,6 +1411,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Take](symbols/Verb/take_,_to.svg) | [Take](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/take_,_to.svg) | The arrow indicates the grasp. |
 | [Take off lid](symbols/Verb/take_off_lid_,_to.svg) | [Take off lid](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/take_off_lid_,_to.svg) | The arrow shows the lid lifting. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
+| [Think](symbols/Verb/think_,_to.svg) | [Think](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/think_,_to.svg) | The thought bubble fades and returns. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)
 

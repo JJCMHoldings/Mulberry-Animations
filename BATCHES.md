@@ -2311,3 +2311,40 @@ Reviewed 50 symbols from `sink_2.svg` through `sneeze_cold.svg`. Animated 19 and
 - `smoke_,_to.svg`
 - `sneering_lady.svg`
 - `sneering_man.svg`
+
+## Batch 58
+
+Reviewed 50 symbols from `snow.svg` through `spotty.svg`. Animated 20 and left 30 still.
+
+### Left still
+
+- `soap.svg`
+- `socks.svg`
+- `soldier_1a.svg`
+- `soldier_1b.svg`
+- `soldier_2a.svg`
+- `soldier_2b.svg`
+- `sole.svg`
+- `son.svg`
+- `sort_,_to.svg`
+- `soup_carrot.svg`
+- `soup_onion.svg`
+- `soup_pea.svg`
+- `sour.svg`
+- `sour_cream.svg`
+- `spade.svg`
+- `spaghetti.svg`
+- `spaghetti_bolognaise.svg`
+- `sparkler.svg`
+- `spatula.svg`
+- `spatula_2.svg`
+- `spell_,_to.svg`
+- `spicy.svg`
+- `spiders_web.svg`
+- `spill_,_to.svg`
+- `spine.svg`
+- `sponge.svg`
+- `spoon.svg`
+- `spoon_adapted.svg`
+- `spot_light.svg`
+- `spotty.svg`

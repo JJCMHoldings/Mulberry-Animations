@@ -165,3 +165,44 @@ Reviewed 50 symbols from `bed_four_poster.svg` through `bladder_kidneys.svg`. An
 - `blackcurrants.svg`
 - `bladder.svg`
 - `bladder_kidneys.svg`
+
+## Batch 05
+
+Reviewed 50 symbols from `blanket.svg` through `box_,_to.svg`. Animated 16 and left 34 still.
+
+### Left still
+
+- `blanket.svg`
+- `blanket_chest.svg`
+- `blender_drinks.svg`
+- `blind.svg`
+- `blind_2.svg`
+- `blinds.svg`
+- `blood_pressure.svg`
+- `blouse.svg`
+- `blow_,_to.svg`
+- `blow_kiss_,_to.svg`
+- `blue.svg`
+- `blue_dark.svg`
+- `blue_light.svg`
+- `blusher.svg`
+- `bobble_hat.svg`
+- `boccia_chute.svg`
+- `body_outline.svg`
+- `bolt.svg`
+- `bone.svg`
+- `bone_2.svg`
+- `book_shelf.svg`
+- `bookcase.svg`
+- `bootees.svg`
+- `boots.svg`
+- `both.svg`
+- `bow.svg`
+- `bow_and_arrow.svg`
+- `bow_tie.svg`
+- `bowl.svg`
+- `bowler_1.svg`
+- `bowling.svg`
+- `bowling_pins.svg`
+- `bowling_spare.svg`
+- `box_,_to.svg`

@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-69 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+85 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -61,6 +61,20 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Bell](symbols/Building%20Contents/bell.svg) | [Bell](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bell.svg) | The bell swings from its handle. |
+| [Book end](symbols/Building%20Contents/book_end.svg) | [Book end](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/book_end.svg) | The arrow dips toward the bookend. |
+| [Book ends](symbols/Building%20Contents/book_ends.svg) | [Book ends](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/book_ends.svg) | The arrows dip toward the bookends. |
+
+### [Building Garden and farm](symbols/Building%20Garden%20and%20farm/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Bonfire](symbols/Building%20Garden%20and%20farm/bonfire.svg) | [Bonfire](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bonfire.svg) | The tips of the flames flicker above the fire. |
+
+### [Celebration Event](symbols/Celebration%20Event/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Bonfire Night](symbols/Celebration%20Event/Bonfire_Night.svg) | [Bonfire Night](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Bonfire_Night.svg) | The tips of the flames flicker above the fire. |
 
 ### [Celebration Item](symbols/Celebration%20Item/)
 
@@ -98,6 +112,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Below](symbols/Descriptive%20Position/below.svg) | [Below](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/below.svg) | The dotted square drops below the box. |
 | [Beside next to](symbols/Descriptive%20Position/beside_next_to.svg) | [Beside next to](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beside_next_to.svg) | The dotted square moves out and back beside the box. |
 | [Between](symbols/Descriptive%20Position/between.svg) | [Between](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/between.svg) | The dotted square shifts between the two boxes. |
+| [Bottom](symbols/Descriptive%20Position/bottom.svg) | [Bottom](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bottom.svg) | The arrow rises back toward the dotted box. |
+| [Bottom 2](symbols/Descriptive%20Position/bottom_2.svg) | [Bottom 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bottom_2.svg) | The arrow moves left toward the bottom box. |
 
 ### [Descriptive State](symbols/Descriptive%20State/)
 
@@ -126,6 +142,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Airways](symbols/Healthcare%20Body%20parts/airways.svg) | [Airways](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/airways.svg) | The breath marks move out from the mouth. |
 | [Ankle](symbols/Healthcare%20Body%20parts/ankle.svg) | [Ankle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ankle.svg) | The arrow points in toward the ankle. |
 | [Back 1](symbols/Healthcare%20Body%20parts/back_1.svg) | [Back 1](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/back_1.svg) | The arrow points toward the back. |
+| [Bottom 3](symbols/Healthcare%20Body%20parts/bottom_3.svg) | [Bottom 3](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bottom_3.svg) | The arrow points inward. |
 
 ### [Healthcare Medical conditions](symbols/Healthcare%20Medical%20conditions/)
 
@@ -178,6 +195,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Advent](symbols/Religion%20Festival/Advent.svg) | [Advent](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Advent.svg) | The flames dim and brighten above the candles. |
 
+### [Religion General](symbols/Religion%20General/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Bless](symbols/Religion%20General/bless_,_to.svg) | [Bless](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bless_,_to.svg) | The raised hand lifts away from the forehead. |
+
 ### [Religion Person](symbols/Religion%20Person/)
 
 | Symbol | Original | Change |
@@ -196,12 +219,16 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Aerobics dance](symbols/Sport/aerobics_dance.svg) | [Aerobics dance](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/aerobics_dance.svg) | The dancer shifts from side to side. |
 | [Badminton](symbols/Sport/badminton.svg) | [Badminton](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/badminton.svg) | The shuttlecock drops toward the racket. |
+| [Boccia](symbols/Sport/boccia.svg) | [Boccia](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/boccia.svg) | The ball travels away from the player. |
 
 ### [Sport Accessories](symbols/Sport%20Accessories/)
 
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Basketball ball](symbols/Sport%20Accessories/basketball_ball.svg) | [Basketball ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/basketball_ball.svg) | The ball bounces twice. |
+| [Bowling ball](symbols/Sport%20Accessories/bowling_ball.svg) | [Bowling ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bowling_ball.svg) | The bowling ball spins. |
+| [Bowling gutter](symbols/Sport%20Accessories/bowling_gutter.svg) | [Bowling gutter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bowling_gutter.svg) | The arrow moves back and then toward the pins. |
+| [Bowling strike](symbols/Sport%20Accessories/bowling_strike.svg) | [Bowling strike](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bowling_strike.svg) | The pins tumble around the ball. |
 
 ### [Transport Air](symbols/Transport%20Air/)
 
@@ -215,12 +242,21 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Ambulance](symbols/Transport%20Road/ambulance.svg) | [Ambulance](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ambulance.svg) | The ambulance travels left. |
 
+### [Transport Water](symbols/Transport%20Water/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Boat](symbols/Transport%20Water/boat.svg) | [Boat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/boat.svg) | The boat rocks on the water. |
+
 ### [Verb](symbols/Verb/)
 
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Ask](symbols/Verb/ask_,_to.svg) | [Ask](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ask_,_to.svg) | The question mark appears more clearly in the bubble. |
 | [Attract](symbols/Verb/attract_,_to.svg) | [Attract](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/attract_,_to.svg) | The arrow curls back above the fingertip. |
+| [Blink](symbols/Verb/blink_,_to.svg) | [Blink](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/blink_,_to.svg) | The arrow dips back toward the eyelid. |
+| [Bounce](symbols/Verb/bounce_,_to.svg) | [Bounce](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bounce_,_to.svg) | The person bounces above the curved marks. |
+| [Bounce ball](symbols/Verb/bounce_ball_,_to.svg) | [Bounce ball](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bounce_ball_,_to.svg) | The ball drops and rebounds. |
 | [Go](symbols/Verb/go_,_to.svg) | [Go](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_,_to.svg) | The arrow moves forward. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 

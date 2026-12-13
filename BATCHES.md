@@ -1,10 +1,12 @@
 # Mulberry animation batches
 
-Each batch reviews 50 original English SVGs in case-insensitive filename order, excluding the five animations already present at the start. The final batch covers the remainder. The [animation table](README.md) describes each change and links to the original. The lists below record the files left still. They include static concepts and scenes where moving a part in isolation would distort the drawing or imply a different meaning.
+The first review recorded decisions at the time of each commit. See the [daily communication review](#daily-communication-review) for later additions.
 
-## Review index
+Each original batch reviews 50 original English SVGs in case-insensitive filename order, excluding the five animations already present at the start. The final batch covers the remainder. The [animation table](README.md) describes each change and links to the original. The lists below record the files left still. They include static concepts and scenes where moving a part in isolation would distort the drawing or imply a different meaning.
 
-The 69 batches cover 3,431 symbols. They add 1,105 animations to the five already in the repository. The 2,326 files listed below remain still. Some originals already reach the canvas edge or have joined outlines that make it difficult to move one part cleanly.
+## First review index
+
+The 69 batches cover 3,431 symbols. They add 1,105 animations to the five already in the repository. The 2,326 files listed below were initially left still. Some originals already reach the canvas edge or have joined outlines that make it difficult to move one part cleanly.
 
 [Browse categories](symbols/README.md) · [View the upstream English SVGs](https://github.com/mulberrysymbols/mulberry-symbols/tree/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN)
 
@@ -2882,3 +2884,62 @@ Reviewed 31 symbols from `wrench.svg` through `zoom_,_to.svg`. Animated 14 and l
 - `z_-_lower_case.svg`
 - `zebra_crossing.svg`
 - `Zero.svg`
+
+## Daily communication review
+
+These follow-up batches revisit the original lists. A file here supersedes its earlier “left still” entry. Each link opens the animated SVG. No new drawings were added.
+
+## Batch 70
+
+Added 50 previously skipped symbols. None in this batch were left out.
+
+- [help_,_to.svg](symbols/Verb/help_%2C_to.svg)
+- [quiet.svg](symbols/People%20Descriptive/quiet.svg)
+- [more.svg](symbols/Descriptive%20Quantity/more.svg)
+- [telephone_mobile_,_to.svg](symbols/Verb/telephone_mobile_%2C_to.svg)
+- [rest_,_to.svg](symbols/Verb/rest_%2C_to.svg)
+- [wait_,_to.svg](symbols/Verb/wait_%2C_to.svg)
+- [break_time_1.svg](symbols/Work%20and%20School%20Timetable/break_time_1.svg)
+- [toilet.svg](symbols/Healthcare%20Grooming%20items/toilet.svg)
+- [drink.svg](symbols/Drink%20Type/drink.svg)
+- [water.svg](symbols/Drink%20Type/water.svg)
+- [drink_2_,_to.svg](symbols/Verb/drink_2_%2C_to.svg)
+- [eat_,_to.svg](symbols/Verb/eat_%2C_to.svg)
+- [sleep_female_,_to.svg](symbols/Verb/sleep_female_%2C_to.svg)
+- [sleep_male_,_to.svg](symbols/Verb/sleep_male_%2C_to.svg)
+- [dry_hands_2_,_to.svg](symbols/Healthcare%20Grooming%20activities/dry_hands_2_%2C_to.svg)
+- [shower_2_,_to.svg](symbols/Healthcare%20Grooming%20activities/shower_2_%2C_to.svg)
+- [feed_someone_,_to.svg](symbols/Verb/feed_someone_%2C_to.svg)
+- [drink_3_,_to.svg](symbols/Verb/drink_3_%2C_to.svg)
+- [eat_2_,_to.svg](symbols/Verb/eat_2_%2C_to.svg)
+- [chest_female.svg](symbols/Healthcare%20Body%20parts/chest_female.svg)
+- [tooth.svg](symbols/Healthcare%20Body%20parts/tooth.svg)
+- [eyes.svg](symbols/Healthcare%20Body%20parts/eyes.svg)
+- [lungs.svg](symbols/Healthcare%20Body%20parts/lungs.svg)
+- [arms.svg](symbols/Healthcare%20Body%20parts/arms.svg)
+- [feet.svg](symbols/Healthcare%20Body%20parts/feet.svg)
+- [legs.svg](symbols/Healthcare%20Body%20parts/legs.svg)
+- [teeth.svg](symbols/Healthcare%20Body%20parts/teeth.svg)
+- [fingernails.svg](symbols/Healthcare%20Body%20parts/fingernails.svg)
+- [haircut.svg](symbols/Healthcare%20Grooming%20activities/haircut.svg)
+- [dry_face_,_to.svg](symbols/Healthcare%20Grooming%20activities/dry_face_%2C_to.svg)
+- [dry_hair_,_to.svg](symbols/Healthcare%20Grooming%20activities/dry_hair_%2C_to.svg)
+- [clip_nails_,_to.svg](symbols/Healthcare%20Grooming%20activities/clip_nails_%2C_to.svg)
+- [change_nappy_,_to.svg](symbols/Healthcare%20Grooming%20activities/change_nappy_%2C_to.svg)
+- [bathe_,_to.svg](symbols/Healthcare%20Grooming%20activities/bathe_%2C_to.svg)
+- [file_nails_,_to.svg](symbols/Healthcare%20Grooming%20activities/file_nails_%2C_to.svg)
+- [aftershave_1.svg](symbols/Healthcare%20Grooming%20items/aftershave_1.svg)
+- [emery_board.svg](symbols/Healthcare%20Grooming%20items/emery_board.svg)
+- [make_up.svg](symbols/Healthcare%20Grooming%20items/make_up.svg)
+- [blusher.svg](symbols/Healthcare%20Grooming%20items/blusher.svg)
+- [mouthwash_1.svg](symbols/Healthcare%20Grooming%20items/mouthwash_1.svg)
+- [razor.svg](symbols/Healthcare%20Grooming%20items/razor.svg)
+- [hair_curler.svg](symbols/Healthcare%20Grooming%20items/hair_curler.svg)
+- [hair_curlers_electric.svg](symbols/Healthcare%20Grooming%20items/hair_curlers_electric.svg)
+- [hair_curling_tongs.svg](symbols/Healthcare%20Grooming%20items/hair_curling_tongs.svg)
+- [hair_dye.svg](symbols/Healthcare%20Grooming%20items/hair_dye.svg)
+- [hair_dye_1.svg](symbols/Healthcare%20Grooming%20items/hair_dye_1.svg)
+- [lipstick.svg](symbols/Healthcare%20Grooming%20items/lipstick.svg)
+- [mascara.svg](symbols/Healthcare%20Grooming%20items/mascara.svg)
+- [eyebrow_pencil.svg](symbols/Healthcare%20Grooming%20items/eyebrow_pencil.svg)
+- [eye_shadow.svg](symbols/Healthcare%20Grooming%20items/eye_shadow.svg)

@@ -2,7 +2,7 @@
 
 [Animation guide and attribution](../README.md) · [Batch log](../BATCHES.md) · [Native layers](../layers.json)
 
-The 3,436 English originals include 1,110 symbols with animations and 2,326 left still. Choose a folder to browse SVGs or open its table to compare each animation with the original. Folder names follow the [Mulberry English catalogue](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/scripts/data/symbol-info.csv).
+The 3,436 English originals include 1,160 symbols with animations and 2,276 left still. Choose a folder to browse SVGs or open its table to compare each animation with the original. Folder names follow the [Mulberry English catalogue](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/scripts/data/symbol-info.csv).
 
 | Category | Animated | Left still | Original and change |
 | --- | ---: | ---: | --- |
@@ -46,14 +46,14 @@ The 3,436 English originals include 1,110 symbols with animations and 2,326 left
 | Country Maps | 0 | 188 | — |
 | [Descriptive Direction](Descriptive%20Direction/) | 25 | 1 | [View table](../README.md#descriptive-direction) |
 | [Descriptive Position](Descriptive%20Position/) | 31 | 5 | [View table](../README.md#descriptive-position) |
-| [Descriptive Quantity](Descriptive%20Quantity/) | 27 | 20 | [View table](../README.md#descriptive-quantity) |
+| [Descriptive Quantity](Descriptive%20Quantity/) | 28 | 19 | [View table](../README.md#descriptive-quantity) |
 | [Descriptive Shape](Descriptive%20Shape/) | 6 | 35 | [View table](../README.md#descriptive-shape) |
 | [Descriptive State](Descriptive%20State/) | 18 | 23 | [View table](../README.md#descriptive-state) |
 | [Descriptive Time](Descriptive%20Time/) | 22 | 12 | [View table](../README.md#descriptive-time) |
 | Drink Actions | 0 | 2 | — |
 | [Drink Containers and measures](Drink%20Containers%20and%20measures/) | 5 | 3 | [View table](../README.md#drink-containers-and-measures) |
 | [Drink Description](Drink%20Description/) | 4 | 1 | [View table](../README.md#drink-description) |
-| [Drink Type](Drink%20Type/) | 1 | 27 | [View table](../README.md#drink-type) |
+| [Drink Type](Drink%20Type/) | 3 | 25 | [View table](../README.md#drink-type) |
 | [Electrical Computer](Electrical%20Computer/) | 3 | 23 | [View table](../README.md#electrical-computer) |
 | [Electrical General](Electrical%20General/) | 3 | 25 | [View table](../README.md#electrical-general) |
 | [Electrical Media](Electrical%20Media/) | 3 | 19 | [View table](../README.md#electrical-media) |
@@ -79,9 +79,9 @@ The 3,436 English originals include 1,110 symbols with animations and 2,326 left
 | [Food Sweets and desserts](Food%20Sweets%20and%20desserts/) | 2 | 34 | [View table](../README.md#food-sweets-and-desserts) |
 | Food Vegetables and salad | 0 | 3 | — |
 | [Food Vegetables and salads](Food%20Vegetables%20and%20salads/) | 3 | 52 | [View table](../README.md#food-vegetables-and-salads) |
-| [Healthcare Body parts](Healthcare%20Body%20parts/) | 42 | 51 | [View table](../README.md#healthcare-body-parts) |
-| [Healthcare Grooming activities](Healthcare%20Grooming%20activities/) | 4 | 30 | [View table](../README.md#healthcare-grooming-activities) |
-| [Healthcare Grooming items](Healthcare%20Grooming%20items/) | 3 | 73 | [View table](../README.md#healthcare-grooming-items) |
+| [Healthcare Body parts](Healthcare%20Body%20parts/) | 51 | 42 | [View table](../README.md#healthcare-body-parts) |
+| [Healthcare Grooming activities](Healthcare%20Grooming%20activities/) | 13 | 21 | [View table](../README.md#healthcare-grooming-activities) |
+| [Healthcare Grooming items](Healthcare%20Grooming%20items/) | 19 | 57 | [View table](../README.md#healthcare-grooming-items) |
 | [Healthcare Medical conditions](Healthcare%20Medical%20conditions/) | 7 | 12 | [View table](../README.md#healthcare-medical-conditions) |
 | Healthcare Medical items | 0 | 24 | — |
 | [Holiday and travel](Holiday%20and%20travel/) | 7 | 9 | [View table](../README.md#holiday-and-travel) |
@@ -95,7 +95,7 @@ The 3,436 English originals include 1,110 symbols with animations and 2,326 left
 | Number | 0 | 39 | — |
 | [Number Activity](Number%20Activity/) | 1 | 10 | [View table](../README.md#number-activity) |
 | People Actions | 0 | 5 | — |
-| [People Descriptive](People%20Descriptive/) | 6 | 34 | [View table](../README.md#people-descriptive) |
+| [People Descriptive](People%20Descriptive/) | 7 | 33 | [View table](../README.md#people-descriptive) |
 | [People Feelings](People%20Feelings/) | 20 | 14 | [View table](../README.md#people-feelings) |
 | [People Profession](People%20Profession/) | 32 | 132 | [View table](../README.md#people-profession) |
 | [People Relationship](People%20Relationship/) | 1 | 27 | [View table](../README.md#people-relationship) |
@@ -118,8 +118,8 @@ The 3,436 English originals include 1,110 symbols with animations and 2,326 left
 | [Transport Road](Transport%20Road/) | 32 | 10 | [View table](../README.md#transport-road) |
 | [Transport Space](Transport%20Space/) | 2 | 0 | [View table](../README.md#transport-space) |
 | [Transport Water](Transport%20Water/) | 4 | 2 | [View table](../README.md#transport-water) |
-| [Verb](Verb/) | 122 | 196 | [View table](../README.md#verb) |
+| [Verb](Verb/) | 133 | 185 | [View table](../README.md#verb) |
 | Work and School Education | 0 | 6 | — |
 | [Work and School Stationery](Work%20and%20School%20Stationery/) | 2 | 36 | [View table](../README.md#work-and-school-stationery) |
 | [Work and School Subjects](Work%20and%20School%20Subjects/) | 1 | 8 | [View table](../README.md#work-and-school-subjects) |
-| [Work and School Timetable](Work%20and%20School%20Timetable/) | 1 | 18 | [View table](../README.md#work-and-school-timetable) |
+| [Work and School Timetable](Work%20and%20School%20Timetable/) | 2 | 17 | [View table](../README.md#work-and-school-timetable) |

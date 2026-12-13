@@ -1071,3 +1071,46 @@ Reviewed 50 symbols from `email_attachment.svg` through `farmer_1a.svg`. Animate
 - `fancy.svg`
 - `fangs.svg`
 - `farmer_1a.svg`
+
+## Batch 24
+
+Reviewed 50 symbols from `farmer_1b.svg` through `fire.svg`. Animated 14 and left 36 still.
+
+### Left still
+
+- `farmer_1b.svg`
+- `farmer_2a.svg`
+- `farmer_2b.svg`
+- `fasten_,_to.svg`
+- `fat.svg`
+- `Father_Christmas.svg`
+- `Father_Christmas_sack.svg`
+- `fats.svg`
+- `fax_machine.svg`
+- `features_facial.svg`
+- `feed_cat_,_to.svg`
+- `feed_dog_,_to.svg`
+- `feed_someone_,_to.svg`
+- `feed_someone_2_,_to.svg`
+- `feet.svg`
+- `felt_tips.svg`
+- `female_body.svg`
+- `female_side.svg`
+- `fennel.svg`
+- `fibre_optic_lamp.svg`
+- `field.svg`
+- `fifteen.svg`
+- `fifty.svg`
+- `fifty_percent.svg`
+- `fig.svg`
+- `fight_,_to.svg`
+- `file_metal_,_to.svg`
+- `file_nails_,_to.svg`
+- `file_wood_,_to.svg`
+- `filing_cabinet.svg`
+- `fill_2_,_to.svg`
+- `find_,_to.svg`
+- `finger_painting.svg`
+- `finger_puppet.svg`
+- `fingernails.svg`
+- `fir_tree.svg`

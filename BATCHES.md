@@ -1321,3 +1321,52 @@ Reviewed 50 symbols from `grapefruit.svg` through `hairdryer.svg`. Animated 7 an
 - `hairbrush.svg`
 - `haircut.svg`
 - `hairdryer.svg`
+
+## Batch 35
+
+Reviewed 50 symbols from `hairspray.svg` through `hear_,_to.svg`. Animated 8 and left 42 still.
+
+### Left still
+
+- `hairspray.svg`
+- `half.svg`
+- `ham.svg`
+- `ham_packet.svg`
+- `hamburger.svg`
+- `hamburger_carton.svg`
+- `hammer.svg`
+- `hamster_food.svg`
+- `hamster_maze.svg`
+- `hand_bag.svg`
+- `hand_cream.svg`
+- `hand_mixer.svg`
+- `hand_punch.svg`
+- `handcuffs.svg`
+- `handle_bars.svg`
+- `handsome.svg`
+- `hang_,_to.svg`
+- `hang_coat_,_to.svg`
+- `hankerchief.svg`
+- `hard_hat.svg`
+- `harvest.svg`
+- `Harvest_Festival.svg`
+- `hat_-_ladies.svg`
+- `hat_-_mans.svg`
+- `hat_Christmas.svg`
+- `hat_too_big.svg`
+- `hatch_,_to.svg`
+- `haunted_house.svg`
+- `hazelnut.svg`
+- `head.svg`
+- `head_teacher_1a.svg`
+- `head_teacher_1b.svg`
+- `head_teacher_2a.svg`
+- `head_teacher_2b.svg`
+- `headband.svg`
+- `headboard.svg`
+- `headlamp.svg`
+- `headmouse.svg`
+- `headphones.svg`
+- `headpointer_2.svg`
+- `healthy.svg`
+- `hear_,_to.svg`

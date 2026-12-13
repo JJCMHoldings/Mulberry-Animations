@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-617 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+625 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -102,6 +102,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Giraffe](symbols/Animal%20Mammal/giraffe.svg) | [Giraffe](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/giraffe.svg) | The giraffe moves forward. |
 | [Gorilla](symbols/Animal%20Mammal/gorilla.svg) | [Gorilla](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/gorilla.svg) | The gorilla moves forward. |
 | [Guinea pig](symbols/Animal%20Mammal/guinea_pig.svg) | [Guinea pig](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/guinea_pig.svg) | The guinea pig moves forward. |
+| [Hamster](symbols/Animal%20Mammal/hamster.svg) | [Hamster](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hamster.svg) | The hamster hops. |
+| [Hare](symbols/Animal%20Mammal/hare.svg) | [Hare](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hare.svg) | The hare hops. |
 
 ### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
 
@@ -179,6 +181,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Celebrate 2](symbols/Celebration%20Event/celebrate_2_,_to.svg) | [Celebrate 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/celebrate_2_,_to.svg) | The pair jumps in celebration. |
 | [Celebrate 3](symbols/Celebration%20Event/celebrate_3_,_to.svg) | [Celebrate 3](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/celebrate_3_,_to.svg) | The balloon floats upward. |
 | [Celebration](symbols/Celebration%20Event/celebration.svg) | [Celebration](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/celebration.svg) | The pair jumps in celebration. |
+| [Halloween](symbols/Celebration%20Event/Halloween.svg) | [Halloween](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Halloween.svg) | The witch flies forward with the pumpkin. |
 
 ### [Celebration Item](symbols/Celebration%20Item/)
 
@@ -594,6 +597,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Fire](symbols/Descriptive%20State/fire.svg) | [Fire](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fire.svg) | The flames sway. |
 | [Flame](symbols/Descriptive%20State/flame.svg) | [Flame](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flame.svg) | The flame sways. |
 | [Great](symbols/Descriptive%20State/great.svg) | [Great](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/great.svg) | The hands move together. |
+| [Hard](symbols/Descriptive%20State/hard.svg) | [Hard](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hard.svg) | The arrow presses down against the line. |
 
 ### [Descriptive Time](symbols/Descriptive%20Time/)
 
@@ -729,6 +733,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Acne spots](symbols/Healthcare%20Medical%20conditions/acne_spots.svg) | [Acne spots](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/acne_spots.svg) | The spots fade and return. |
 | [Back ache](symbols/Healthcare%20Medical%20conditions/back_ache.svg) | [Back ache](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/back_ache.svg) | The pain marks fade and return. |
+| [Headache](symbols/Healthcare%20Medical%20conditions/headache.svg) | [Headache](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/headache.svg) | The pain mark fades and returns. |
 
 ### [Holiday and travel](symbols/Holiday%20and%20travel/)
 
@@ -790,6 +795,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Disgusted man](symbols/People%20Feelings/disgusted_man.svg) | [Disgusted man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/disgusted_man.svg) | The head shakes in disgust. |
 | [Excited lady](symbols/People%20Feelings/excited_lady.svg) | [Excited lady](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/excited_lady.svg) | The face lifts with excitement. |
 | [Excited man](symbols/People%20Feelings/excited_man.svg) | [Excited man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/excited_man.svg) | The face lifts with excitement. |
+| [Happy lady](symbols/People%20Feelings/happy_lady.svg) | [Happy lady](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/happy_lady.svg) | The smiling face lifts. |
+| [Happy man](symbols/People%20Feelings/happy_man.svg) | [Happy man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/happy_man.svg) | The smiling face lifts. |
 
 ### [People Profession](symbols/People%20Profession/)
 
@@ -881,6 +888,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Aeroplane](symbols/Transport%20Air/aeroplane.svg) | [Aeroplane](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/aeroplane.svg) | The plane flies to the left. |
+| [Hangar](symbols/Transport%20Air/hangar.svg) | [Hangar](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hangar.svg) | The plane flies above the hangar. |
 
 ### [Transport Road](symbols/Transport%20Road/)
 

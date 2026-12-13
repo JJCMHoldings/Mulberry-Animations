@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-719 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+739 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -113,6 +113,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Kangaroo](symbols/Animal%20Mammal/kangaroo.svg) | [Kangaroo](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/kangaroo.svg) | The kangaroo hops. |
 | [Lamb 2](symbols/Animal%20Mammal/lamb_2.svg) | [Lamb 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lamb_2.svg) | The lamb moves forward. |
 | [Leopard](symbols/Animal%20Mammal/leopard.svg) | [Leopard](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/leopard.svg) | The leopard moves left. |
+| [Mouse](symbols/Animal%20Mammal/mouse.svg) | [Mouse](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mouse.svg) | The mouse scurries left. |
 
 ### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
 
@@ -148,6 +149,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Earwig](symbols/Animal%20Spiders%20and%20Insects/earwig.svg) | [Earwig](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/earwig.svg) | The insect crawls upward. |
 | [Fly](symbols/Animal%20Spiders%20and%20Insects/fly.svg) | [Fly](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fly.svg) | The fly rises. |
 | [Gnat](symbols/Animal%20Spiders%20and%20Insects/gnat.svg) | [Gnat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/gnat.svg) | The gnat flies up. |
+| [Moth](symbols/Animal%20Spiders%20and%20Insects/moth.svg) | [Moth](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/moth.svg) | The moth rises. |
 
 ### [Building Contents](symbols/Building%20Contents/)
 
@@ -161,6 +163,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Iron](symbols/Building%20Contents/iron.svg) | [Iron](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/iron.svg) | The iron slides left. |
 | [Lampshade](symbols/Building%20Contents/lampshade.svg) | [Lampshade](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lampshade.svg) | The lampshade sways. |
 | [Lampshade 2](symbols/Building%20Contents/lampshade_2.svg) | [Lampshade 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lampshade_2.svg) | The arrow points toward the shade. |
+| [Mop](symbols/Building%20Contents/mop.svg) | [Mop](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mop.svg) | The mop sweeps from side to side. |
 
 ### [Building Furniture](symbols/Building%20Furniture/)
 
@@ -213,6 +216,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Fireworks](symbols/Celebration%20Item/fireworks.svg) | [Fireworks](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fireworks.svg) | The sparks brighten. |
 | [Fireworks 2](symbols/Celebration%20Item/fireworks_2.svg) | [Fireworks 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fireworks_2.svg) | The sparkler swings. |
 | [Ghost](symbols/Celebration%20Item/ghost.svg) | [Ghost](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ghost.svg) | The ghost sways in the air. |
+| [Monster](symbols/Celebration%20Item/monster.svg) | [Monster](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/monster.svg) | The monster lurches. |
 
 ### [Clothes Jewellery](symbols/Clothes%20Jewellery/)
 
@@ -604,6 +608,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Large](symbols/Descriptive%20Quantity/large.svg) | [Large](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/large.svg) | The arrow dips toward the selected square. |
 | [Light](symbols/Descriptive%20Quantity/light.svg) | [Light](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/light.svg) | The dotted square rises. |
 | [Little](symbols/Descriptive%20Quantity/little.svg) | [Little](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/little.svg) | The arrow dips toward the smallest square. |
+| [Most](symbols/Descriptive%20Quantity/most.svg) | [Most](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/most.svg) | The slice moves out from the circle. |
 
 ### [Descriptive Shape](symbols/Descriptive%20Shape/)
 
@@ -643,6 +648,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Future](symbols/Descriptive%20Time/future.svg) | [Future](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/future.svg) | The arrow moves forward from the clock. |
 | [Last month](symbols/Descriptive%20Time/last_month.svg) | [Last month](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/last_month.svg) | The arrow turns toward the previous calendar. |
 | [Minute](symbols/Descriptive%20Time/minute.svg) | [Minute](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/minute.svg) | The arrow turns clockwise above the clock. |
+| [Morning](symbols/Descriptive%20Time/morning.svg) | [Morning](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/morning.svg) | The sun brightens over the horizon. |
 
 ### [Drink Containers and measures](symbols/Drink%20Containers%20and%20measures/)
 
@@ -681,6 +687,14 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Cctv](symbols/Electrical%20Media/cctv.svg) | [Cctv](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cctv.svg) | The camera tilts on its mount. |
 | [Memory card 2](symbols/Electrical%20Media/memory_card_2.svg) | [Memory card 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/memory_card_2.svg) | The card slides away from the camera. |
+| [Multi media](symbols/Electrical%20Media/multi_media.svg) | [Multi media](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/multi_media.svg) | The sound waves fade and return. |
+
+### [Electrical Phone](symbols/Electrical%20Phone/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Mobile phone ring tone](symbols/Electrical%20Phone/mobile_phone_ring_tone.svg) | [Mobile phone ring tone](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mobile_phone_ring_tone.svg) | The notes rise above the phone. |
+| [Mobile phone text message](symbols/Electrical%20Phone/mobile_phone_text_message.svg) | [Mobile phone text message](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mobile_phone_text_message.svg) | The envelope moves away from the phone. |
 
 ### [Environment Weather](symbols/Environment%20Weather/)
 
@@ -776,6 +790,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Left hand](symbols/Healthcare%20Body%20parts/left_hand.svg) | [Left hand](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/left_hand.svg) | The arrow points to the left hand. |
 | [Lip bottom](symbols/Healthcare%20Body%20parts/lip_bottom.svg) | [Lip bottom](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lip_bottom.svg) | The arrow draws attention to the lip. |
 | [Lip top](symbols/Healthcare%20Body%20parts/lip_top.svg) | [Lip top](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lip_top.svg) | The arrow draws attention to the lip. |
+| [Mole](symbols/Healthcare%20Body%20parts/mole.svg) | [Mole](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mole.svg) | The arrow highlights the mole. |
 
 ### [Healthcare Grooming activities](symbols/Healthcare%20Grooming%20activities/)
 
@@ -798,6 +813,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Beach](symbols/Holiday%20and%20travel/beach.svg) | [Beach](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beach.svg) | The rays dim and brighten. |
 | [Big wheel](symbols/Holiday%20and%20travel/big_wheel.svg) | [Big wheel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/big_wheel.svg) | The wheel turns on its stand. |
+| [Mountains](symbols/Holiday%20and%20travel/mountains.svg) | [Mountains](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mountains.svg) | The sun brightens above the mountains. |
 
 ### [Leisure Games](symbols/Leisure%20Games/)
 
@@ -887,6 +903,10 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Florist 1b](symbols/People%20Profession/florist_1b.svg) | [Florist 1b](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/florist_1b.svg) | The flower sways beside the florist. |
 | [Florist 2a](symbols/People%20Profession/florist_2a.svg) | [Florist 2a](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/florist_2a.svg) | The flower sways beside the florist. |
 | [Florist 2b](symbols/People%20Profession/florist_2b.svg) | [Florist 2b](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/florist_2b.svg) | The flower sways beside the florist. |
+| [Musician 1a](symbols/People%20Profession/musician_1a.svg) | [Musician 1a](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/musician_1a.svg) | The guitar rocks beside the musician. |
+| [Musician 1b](symbols/People%20Profession/musician_1b.svg) | [Musician 1b](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/musician_1b.svg) | The guitar rocks beside the musician. |
+| [Musician 2a](symbols/People%20Profession/musician_2a.svg) | [Musician 2a](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/musician_2a.svg) | The guitar rocks beside the musician. |
+| [Musician 2b](symbols/People%20Profession/musician_2b.svg) | [Musician 2b](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/musician_2b.svg) | The guitar rocks beside the musician. |
 
 ### [Plants and Trees](symbols/Plants%20and%20Trees/)
 
@@ -1009,6 +1029,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Lorry](symbols/Transport%20Road/lorry.svg) | [Lorry](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lorry.svg) | The lorry drives right. |
 | [Lorry 2](symbols/Transport%20Road/lorry_2.svg) | [Lorry 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/lorry_2.svg) | The lorry drives left. |
 | [Mini bus](symbols/Transport%20Road/mini_bus.svg) | [Mini bus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mini_bus.svg) | The minibus drives left. |
+| [Moped](symbols/Transport%20Road/moped.svg) | [Moped](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/moped.svg) | The scooter drives right. |
+| [Motor home](symbols/Transport%20Road/motor_home.svg) | [Motor home](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/motor_home.svg) | The vehicle moves right. |
+| [Motorcycle](symbols/Transport%20Road/motorcycle.svg) | [Motorcycle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/motorcycle.svg) | The vehicle moves right. |
 
 ### [Transport Water](symbols/Transport%20Water/)
 
@@ -1076,6 +1099,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Knock](symbols/Verb/knock_,_to.svg) | [Knock](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/knock_,_to.svg) | The fist moves toward the door. |
 | [Look](symbols/Verb/look_,_to.svg) | [Look](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/look_,_to.svg) | The arrows point downward. |
 | [Miss bus](symbols/Verb/miss_bus_,_to.svg) | [Miss bus](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/miss_bus_,_to.svg) | The bus moves away from the runner. |
+| [Move](symbols/Verb/move_,_to.svg) | [Move](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/move_,_to.svg) | The arrows highlight the arm movement. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)
@@ -1083,6 +1107,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Glitter](symbols/Work%20and%20School%20Stationery/glitter.svg) | [Glitter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/glitter.svg) | The glitter falls back down. |
+
+### [Work and School Subjects](symbols/Work%20and%20School%20Subjects/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Music](symbols/Work%20and%20School%20Subjects/music.svg) | [Music](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/music.svg) | The notes rise on the staff. |
 
 ### [Work and School Timetable](symbols/Work%20and%20School%20Timetable/)
 

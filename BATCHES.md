@@ -1675,3 +1675,40 @@ Reviewed 50 symbols from `measuring_spoons.svg` through `mixer.svg`. Animated 14
 - `mirror_1.svg`
 - `mirror_2.svg`
 - `mittens.svg`
+
+## Batch 43
+
+Reviewed 50 symbols from `mobile_phone.svg` through `nail_care.svg`. Animated 20 and left 30 still.
+
+### Left still
+
+- `mobile_phone.svg`
+- `mobile_phone_camera.svg`
+- `mobile_phone_case.svg`
+- `mobile_phone_cover.svg`
+- `mobile_phone_no.svg`
+- `mobile_phone_number.svg`
+- `mobile_phone_silent.svg`
+- `mobile_phone_video.svg`
+- `money.svg`
+- `Moon.svg`
+- `more.svg`
+- `mouse_mat.svg`
+- `mouth.svg`
+- `mouthwash.svg`
+- `mouthwash_1.svg`
+- `muesli.svg`
+- `mug_2.svg`
+- `multiply.svg`
+- `mum_parent.svg`
+- `muscles.svg`
+- `mushroom.svg`
+- `music_class.svg`
+- `music_room.svg`
+- `musical_instruments.svg`
+- `mussel.svg`
+- `my_computer_icon.svg`
+- `N.svg`
+- `n_-_lower_case.svg`
+- `nail.svg`
+- `nail_care.svg`

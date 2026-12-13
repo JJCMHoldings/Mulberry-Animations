@@ -1029,3 +1029,45 @@ Reviewed 50 symbols from `dry_hands_2_,_to.svg` through `email.svg`. Animated 10
 - `elf.svg`
 - `emagazine.svg`
 - `email.svg`
+
+## Batch 23
+
+Reviewed 50 symbols from `email_attachment.svg` through `farmer_1a.svg`. Animated 15 and left 35 still.
+
+### Left still
+
+- `email_attachment.svg`
+- `email_send_,_to.svg`
+- `emery_board.svg`
+- `energy_monitor.svg`
+- `engine.svg`
+- `english.svg`
+- `english_class.svg`
+- `enough.svg`
+- `enter_door_,_to.svg`
+- `envelope.svg`
+- `escalator.svg`
+- `escape_,_to.svg`
+- `even.svg`
+- `exercise_,_to.svg`
+- `exit_door_,_to.svg`
+- `extension_lead.svg`
+- `eye.svg`
+- `eye_drops.svg`
+- `eye_shadow.svg`
+- `eyebrow_pencil.svg`
+- `eyelash_curler.svg`
+- `eyes.svg`
+- `eyes_blue.svg`
+- `eyes_brown.svg`
+- `eyes_closed.svg`
+- `eyes_green.svg`
+- `F.svg`
+- `f_-_lower_case.svg`
+- `fabric.svg`
+- `face_neutral_3.svg`
+- `family.svg`
+- `family_2.svg`
+- `fancy.svg`
+- `fangs.svg`
+- `farmer_1a.svg`

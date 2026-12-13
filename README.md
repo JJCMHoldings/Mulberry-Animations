@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-231 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+246 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -162,6 +162,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Christmas bauble](symbols/Celebration%20Item/Christmas_bauble.svg) | [Christmas bauble](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Christmas_bauble.svg) | The ornament swings on its hook. |
 | [Christmas bell](symbols/Celebration%20Item/Christmas_bell.svg) | [Christmas bell](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Christmas_bell.svg) | The bell swings beneath the bow. |
 | [Christmas lights](symbols/Celebration%20Item/Christmas_lights.svg) | [Christmas lights](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/Christmas_lights.svg) | The string of lights sways. |
+| [Fairy](symbols/Celebration%20Item/fairy.svg) | [Fairy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fairy.svg) | The fairy floats up. |
 
 ### [Clothes Jewellery](symbols/Clothes%20Jewellery/)
 
@@ -194,6 +195,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Begin start](symbols/Descriptive%20Direction/begin_start.svg) | [Begin start](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/begin_start.svg) | The arrow moves out through the opening. |
 | [Down](symbols/Descriptive%20Direction/down.svg) | [Down](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/down.svg) | The arrow moves down. |
 | [East](symbols/Descriptive%20Direction/east.svg) | [East](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/east.svg) | The arrow moves east. |
+| [Enter](symbols/Descriptive%20Direction/enter_,_to.svg) | [Enter](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/enter_,_to.svg) | The arrow moves inside the dotted boundary. |
+| [Exit](symbols/Descriptive%20Direction/exit_,_to.svg) | [Exit](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/exit_,_to.svg) | The arrow moves out through the opening. |
 | [Finished](symbols/Descriptive%20Direction/finish.svg) | [Finish](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/finish.svg) | The arrow reaches its destination. |
 
 ### [Descriptive Position](symbols/Descriptive%20Position/)
@@ -222,6 +225,11 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Clothes small](symbols/Descriptive%20Quantity/clothes_small.svg) | [Clothes small](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clothes_small.svg) | The arrow rises and dips toward the small shirt. |
 | [Deep](symbols/Descriptive%20Quantity/deep.svg) | [Deep](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/deep.svg) | The arrow moves down into the water. |
 | [Either](symbols/Descriptive%20Quantity/either.svg) | [Either](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/either.svg) | The question and arrows reappear over the choices. |
+| [Empty](symbols/Descriptive%20Quantity/empty.svg) | [Empty](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/empty.svg) | The arrow points to the empty glass. |
+| [Every](symbols/Descriptive%20Quantity/every.svg) | [Every](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/every.svg) | The arrows dip toward the three boxes. |
+| [Extra](symbols/Descriptive%20Quantity/extra.svg) | [Extra](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/extra.svg) | The arrow points toward the extra amount. |
+| [Extra 2](symbols/Descriptive%20Quantity/extra_2.svg) | [Extra 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/extra_2.svg) | The arrow points toward the extra amount. |
+| [Extra large](symbols/Descriptive%20Quantity/extra_large.svg) | [Extra large](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/extra_large.svg) | The arrow dips back toward the largest box. |
 
 ### [Descriptive Shape](symbols/Descriptive%20Shape/)
 
@@ -326,6 +334,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Cheek](symbols/Healthcare%20Body%20parts/cheek.svg) | [Cheek](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cheek.svg) | The arrow reappears beside the cheek. |
 | [Chin](symbols/Healthcare%20Body%20parts/chin.svg) | [Chin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/chin.svg) | The arrow points up to the chin. |
 | [Elbow](symbols/Healthcare%20Body%20parts/elbow.svg) | [Elbow](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/elbow.svg) | The arrow points to the elbow. |
+| [Eyebrow](symbols/Healthcare%20Body%20parts/eyebrow.svg) | [Eyebrow](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/eyebrow.svg) | The arrow draws attention to the eyebrow. |
+| [Eyebrow bushy](symbols/Healthcare%20Body%20parts/eyebrow_bushy.svg) | [Eyebrow bushy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/eyebrow_bushy.svg) | The arrow draws attention to the eyebrow. |
+| [Eyelash](symbols/Healthcare%20Body%20parts/eyelash.svg) | [Eyelash](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/eyelash.svg) | The arrow highlights the eyelashes. |
 
 ### [Healthcare Grooming activities](symbols/Healthcare%20Grooming%20activities/)
 
@@ -397,6 +408,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Confused man](symbols/People%20Feelings/confused_man.svg) | [Confused man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/confused_man.svg) | The head tilts in puzzlement. |
 | [Disgusted lady](symbols/People%20Feelings/disgusted_lady.svg) | [Disgusted lady](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/disgusted_lady.svg) | The head shakes in disgust. |
 | [Disgusted man](symbols/People%20Feelings/disgusted_man.svg) | [Disgusted man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/disgusted_man.svg) | The head shakes in disgust. |
+| [Excited lady](symbols/People%20Feelings/excited_lady.svg) | [Excited lady](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/excited_lady.svg) | The face lifts with excitement. |
+| [Excited man](symbols/People%20Feelings/excited_man.svg) | [Excited man](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/excited_man.svg) | The face lifts with excitement. |
 
 ### [People Profession](symbols/People%20Profession/)
 
@@ -533,6 +546,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Dig](symbols/Verb/dig_,_to.svg) | [Dig](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dig_,_to.svg) | The person rocks forward with the spade. |
 | [Dream](symbols/Verb/dream_,_to.svg) | [Dream](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/dream_,_to.svg) | The dream bubble fades in and out. |
 | [Drip](symbols/Verb/drip_,_to.svg) | [Drip](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/drip_,_to.svg) | The drops rise and fall. |
+| [Fall off](symbols/Verb/fall_off_,_to.svg) | [Fall off](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fall_off_,_to.svg) | The person falls from the edge. |
+| [Fall over](symbols/Verb/fall_over_,_to.svg) | [Fall over](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fall_over_,_to.svg) | The person tips forward. |
 | [Go](symbols/Verb/go_,_to.svg) | [Go](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/go_,_to.svg) | The arrow moves forward. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 

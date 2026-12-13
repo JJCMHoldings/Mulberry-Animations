@@ -639,3 +639,60 @@ Reviewed 50 symbols from `cornet.svg` through `country_Chile.svg`. Animated 2 an
 - `country_Cayman_Islands.svg`
 - `country_Chad.svg`
 - `country_Chile.svg`
+
+## Batch 15
+
+Reviewed 50 symbols from `country_China.svg` through `country_Jersey.svg`. Animated 0 and left 50 still.
+
+### Left still
+
+- `country_China.svg`
+- `country_Colombia.svg`
+- `country_Comoros.svg`
+- `country_Congo_Brazzaville.svg`
+- `country_Congo_Kinshasa.svg`
+- `country_Costa_Rica.svg`
+- `country_Croatia.svg`
+- `country_Cuba.svg`
+- `country_Cyprus.svg`
+- `country_Denmark.svg`
+- `country_Djbouti.svg`
+- `country_Dominican_Republic.svg`
+- `country_Ecuador.svg`
+- `country_England.svg`
+- `country_Eritrea.svg`
+- `country_Estonia.svg`
+- `country_Ethiopia.svg`
+- `country_Falkland_Islands.svg`
+- `country_Finland.svg`
+- `country_France.svg`
+- `country_Gabon.svg`
+- `country_Georgia.svg`
+- `country_Germany.svg`
+- `country_Ghana.svg`
+- `country_Gibraltar.svg`
+- `country_Greece.svg`
+- `country_Greenland.svg`
+- `country_Grenada.svg`
+- `country_Guernsey.svg`
+- `country_Guinea.svg`
+- `country_Guinea_Bissau.svg`
+- `country_Guyana.svg`
+- `country_Haiti.svg`
+- `country_Hawaii.svg`
+- `country_Honduras.svg`
+- `country_Hong_Kong.svg`
+- `country_Hungary.svg`
+- `country_Iceland.svg`
+- `country_India.svg`
+- `country_Indonesia.svg`
+- `country_Iran.svg`
+- `country_Iraq.svg`
+- `country_Ireland.svg`
+- `country_Isle_of_Man.svg`
+- `country_Israel.svg`
+- `country_Italy.svg`
+- `country_Ivory_Coast.svg`
+- `country_Jamaica.svg`
+- `country_Japan.svg`
+- `country_Jersey.svg`

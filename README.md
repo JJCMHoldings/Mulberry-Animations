@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-980 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+988 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -316,6 +316,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Sensory tube](symbols/Communication%20Aid/sensory_tube.svg) | [Sensory tube](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/sensory_tube.svg) | The tube shakes side to side. |
 | [Step by step](symbols/Communication%20Aid/step_by_step.svg) | [Step by step](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/step_by_step.svg) | The shoe drops toward the button. |
+| [Switch mount](symbols/Communication%20Aid/switch_mount.svg) | [Switch mount](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/switch_mount.svg) | The switch arm tilts. |
 
 ### [Communication Conversation](symbols/Communication%20Conversation/)
 
@@ -928,6 +929,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Powder puff](symbols/Healthcare%20Grooming%20items/powder_puff.svg) | [Powder puff](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/powder_puff.svg) | The arrow points back toward the powder. |
 | [Shower](symbols/Healthcare%20Grooming%20items/shower.svg) | [Shower](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/shower.svg) | The water falls from the shower. |
+| [Tap](symbols/Healthcare%20Grooming%20items/tap.svg) | [Tap](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/tap.svg) | Water falls from the tap. |
 
 ### [Healthcare Medical conditions](symbols/Healthcare%20Medical%20conditions/)
 
@@ -977,6 +979,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | --- | --- | --- |
 | [Merry go round](symbols/Leisure%20Playground/merry_go_round.svg) | [Merry go round](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/merry_go_round.svg) | The roundabout rocks. |
 | [See saw](symbols/Leisure%20Playground/see_saw.svg) | [See saw](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/see_saw.svg) | The seesaw tips about the middle. |
+| [Swing](symbols/Leisure%20Playground/swing.svg) | [Swing](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/swing.svg) | The swing moves side to side. |
+| [Swing](symbols/Leisure%20Playground/swing_,_to.svg) | [Swing](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/swing_,_to.svg) | The rider swings. |
 
 ### [Leisure Toys](symbols/Leisure%20Toys/)
 
@@ -1171,6 +1175,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Ride horse](symbols/Sport/ride_horse_,_to.svg) | [Ride horse](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ride_horse_,_to.svg) | The horse and rider move forward. |
 | [Run](symbols/Sport/run_,_to.svg) | [Run](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/run_,_to.svg) | The runner moves forward. |
 | [Ski](symbols/Sport/ski_,_to.svg) | [Ski](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ski_,_to.svg) | The skier glides right. |
+| [Swim](symbols/Sport/swim_,_to.svg) | [Swim](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/swim_,_to.svg) | The swimmer moves left. |
 
 ### [Sport Accessories](symbols/Sport%20Accessories/)
 
@@ -1380,6 +1385,9 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Squeeze](symbols/Verb/squeeze_,_to.svg) | [Squeeze](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/squeeze_,_to.svg) | The arrows point inward. |
 | [Stamp](symbols/Verb/stamp_,_to.svg) | [Stamp](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/stamp_,_to.svg) | The arrow drops beneath the foot. |
 | [Stroke 2](symbols/Verb/stroke_2_,_to.svg) | [Stroke 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/stroke_2_,_to.svg) | The hand follows the curved strokes. |
+| [Swim 2](symbols/Verb/swim_2_,_to.svg) | [Swim 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/swim_2_,_to.svg) | The swimmer moves left. |
+| [Take](symbols/Verb/take_,_to.svg) | [Take](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/take_,_to.svg) | The arrow indicates the grasp. |
+| [Take off lid](symbols/Verb/take_off_lid_,_to.svg) | [Take off lid](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/take_off_lid_,_to.svg) | The arrow shows the lid lifting. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)

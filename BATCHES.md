@@ -2440,3 +2440,52 @@ Reviewed 50 symbols from `stir_fry_,_to.svg` through `sweetcorn.svg`. Animated 1
 - `sweet_2.svg`
 - `sweet_potato.svg`
 - `sweetcorn.svg`
+
+## Batch 61
+
+Reviewed 50 symbols from `swim_,_to.svg` through `tattoo.svg`. Animated 8 and left 42 still.
+
+### Left still
+
+- `swimming_cap.svg`
+- `swimming_class.svg`
+- `swimming_costume.svg`
+- `swimming_trunks.svg`
+- `swiss_roll.svg`
+- `switch_access.svg`
+- `switch_low_profile_1.svg`
+- `switch_low_profile_2.svg`
+- `switch_low_profile_3.svg`
+- `switch_on_television_,_to.svg`
+- `syringe.svg`
+- `T.svg`
+- `t-shirt.svg`
+- `t_-_lower_case.svg`
+- `table.svg`
+- `table_2.svg`
+- `table_cloth.svg`
+- `tablecloth.svg`
+- `tablet_blister_pack.svg`
+- `tablets.svg`
+- `take_a_work_break_,_to.svg`
+- `take_care_of_,_to.svg`
+- `take_off_cap_,_to.svg`
+- `take_out_,_to.svg`
+- `take_picture_,_to.svg`
+- `takeaway_burger.svg`
+- `takeaway_burger_and_chips.svg`
+- `takeaway_chinese.svg`
+- `takeaway_container.svg`
+- `takeaway_indian.svg`
+- `takeaway_pizza.svg`
+- `talk_1_,_to.svg`
+- `talk_3_,_to.svg`
+- `talk_4_,_to.svg`
+- `tall.svg`
+- `tampon.svg`
+- `tape_measure.svg`
+- `tape_recorder.svg`
+- `tart.svg`
+- `tartan.svg`
+- `taste_,_to.svg`
+- `tattoo.svg`

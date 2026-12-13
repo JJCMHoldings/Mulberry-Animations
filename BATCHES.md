@@ -1149,3 +1149,12 @@ Reviewed 50 symbols from `flag_France.svg` through `flag_Macedonia.svg`. Animate
 
 - `flag_Kazakhstan.svg`
 - `flag_Lesotho.svg`
+
+## Batch 28
+
+Reviewed 50 symbols from `flag_Madagascar.svg` through `flag_Red_Cross.svg`. Animated 48 and left 2 still.
+
+### Left still
+
+- `flag_Northern_Cyprus.svg`
+- `flag_Pakistan.svg`

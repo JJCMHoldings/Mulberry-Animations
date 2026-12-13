@@ -1370,3 +1370,43 @@ Reviewed 50 symbols from `hairspray.svg` through `hear_,_to.svg`. Animated 8 and
 - `headpointer_2.svg`
 - `healthy.svg`
 - `hear_,_to.svg`
+
+## Batch 36
+
+Reviewed 50 symbols from `hearing_aid_1.svg` through `horse.svg`. Animated 17 and left 33 still.
+
+### Left still
+
+- `hearing_aid_1.svg`
+- `hearing_aid_2.svg`
+- `hedge.svg`
+- `hedge_cutters.svg`
+- `heel_of_shoe.svg`
+- `helmet.svg`
+- `helmet_pilot.svg`
+- `help_,_to.svg`
+- `heptagon.svg`
+- `hexagon.svg`
+- `high.svg`
+- `high_chair.svg`
+- `hike_2_,_to.svg`
+- `hip.svg`
+- `history.svg`
+- `history_class.svg`
+- `hit_,_to.svg`
+- `hoe.svg`
+- `hoist.svg`
+- `hold_,_to.svg`
+- `hold_hands_,_to.svg`
+- `hold_sledge_hammer_,_to.svg`
+- `holdall.svg`
+- `hole_punch.svg`
+- `hole_punch_2.svg`
+- `hollow.svg`
+- `holly.svg`
+- `homepage.svg`
+- `honey.svg`
+- `hood_hoodie.svg`
+- `hooded_top.svg`
+- `hoof.svg`
+- `hoover_,_to.svg`

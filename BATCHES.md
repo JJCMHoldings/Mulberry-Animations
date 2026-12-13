@@ -1140,3 +1140,12 @@ Reviewed 50 symbols from `fire_engine.svg` through `flag_Belgium.svg`. Animated 
 ## Batch 26
 
 Reviewed 50 symbols from `flag_Belize.svg` through `flag_Finland.svg`. Animated 50 and left 0 still.
+
+## Batch 27
+
+Reviewed 50 symbols from `flag_France.svg` through `flag_Macedonia.svg`. Animated 48 and left 2 still.
+
+### Left still
+
+- `flag_Kazakhstan.svg`
+- `flag_Lesotho.svg`

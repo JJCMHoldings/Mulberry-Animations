@@ -1938,3 +1938,44 @@ Reviewed 50 symbols from `personal_passport.svg` through `plane.svg`. Animated 1
 - `pizza_2.svg`
 - `pizza_cutter.svg`
 - `place_setting.svg`
+
+## Batch 49
+
+Reviewed 50 symbols from `plane_landing.svg` through `porter_hospital_1a.svg`. Animated 16 and left 34 still.
+
+### Left still
+
+- `planets.svg`
+- `plant_,_to.svg`
+- `plaster.svg`
+- `plastic.svg`
+- `plastic_bag.svg`
+- `plastic_pocket.svg`
+- `plate.svg`
+- `plate_guard.svg`
+- `plate_lipped.svg`
+- `play_,_to.svg`
+- `play_area.svg`
+- `playdough.svg`
+- `playing_cards_patience.svg`
+- `playstation.svg`
+- `pliers.svg`
+- `pluck_,_to.svg`
+- `plug_2.svg`
+- `plum.svg`
+- `plum_tomato.svg`
+- `Pluto.svg`
+- `pocket.svg`
+- `police_1a.svg`
+- `police_1b.svg`
+- `police_helmet.svg`
+- `police_radio.svg`
+- `polish_nails_,_to.svg`
+- `pool_hoist.svg`
+- `pool_snooker.svg`
+- `pop_champagne_cork_,_to.svg`
+- `pop_socks.svg`
+- `poppadoms.svg`
+- `porcupine.svg`
+- `pork_chop.svg`
+- `porter_hospital_1a.svg`

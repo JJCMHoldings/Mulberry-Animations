@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-798 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+814 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -120,6 +120,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Leopard](symbols/Animal%20Mammal/leopard.svg) | [Leopard](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/leopard.svg) | The leopard moves left. |
 | [Mouse](symbols/Animal%20Mammal/mouse.svg) | [Mouse](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/mouse.svg) | The mouse scurries left. |
 | [Piglet](symbols/Animal%20Mammal/piglet.svg) | [Piglet](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/piglet.svg) | The piglet moves forward. |
+| [Polar bear](symbols/Animal%20Mammal/polar_bear.svg) | [Polar bear](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/polar_bear.svg) | The polar bear moves forward. |
 
 ### [Animal Other Invertebrates](symbols/Animal%20Other%20Invertebrates/)
 
@@ -182,6 +183,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Bonfire](symbols/Building%20Garden%20and%20farm/bonfire.svg) | [Bonfire](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bonfire.svg) | The tips of the flames flicker above the fire. |
+| [Pond](symbols/Building%20Garden%20and%20farm/pond.svg) | [Pond](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pond.svg) | The ripples fade and return. |
 
 ### [Building Residential](symbols/Building%20Residential/)
 
@@ -571,6 +573,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [North east](symbols/Descriptive%20Direction/north_east.svg) | [North east](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/north_east.svg) | The diagonal arrow fades and returns. |
 | [North west](symbols/Descriptive%20Direction/north_west.svg) | [North west](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/north_west.svg) | The diagonal arrow fades and returns. |
 | [Out](symbols/Descriptive%20Direction/out.svg) | [Out](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/out.svg) | The arrow moves outward. |
+| [Point](symbols/Descriptive%20Direction/point_,_to.svg) | [Point](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/point_,_to.svg) | The hand points forward. |
 
 ### [Descriptive Position](symbols/Descriptive%20Position/)
 
@@ -637,6 +640,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Curly](symbols/Descriptive%20Shape/curly.svg) | [Curly](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/curly.svg) | The spring bounces. |
 | [Flat](symbols/Descriptive%20Shape/flat.svg) | [Flat](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/flat.svg) | The arrow points at the line. |
 | [Heart shape](symbols/Descriptive%20Shape/heart_shape.svg) | [Heart shape](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/heart_shape.svg) | The heart pulses upward twice. |
+| [Pointed](symbols/Descriptive%20Shape/pointed.svg) | [Pointed](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pointed.svg) | The arrow points back to the tip. |
 
 ### [Descriptive State](symbols/Descriptive%20State/)
 
@@ -728,6 +732,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Cloudy](symbols/Environment%20Weather/cloudy.svg) | [Cloudy](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/cloudy.svg) | The clouds drift across. |
+
+### [Food Breads and baking](symbols/Food%20Breads%20and%20baking/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Porridge](symbols/Food%20Breads%20and%20baking/porridge.svg) | [Porridge](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/porridge.svg) | Steam rises from the porridge. |
 
 ### [Food Diet](symbols/Food%20Diet/)
 
@@ -853,6 +863,12 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Jigsaw puzzle piece](symbols/Leisure%20Games/jigsaw_puzzle_piece.svg) | [Jigsaw puzzle piece](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jigsaw_puzzle_piece.svg) | The arrow highlights the loose piece. |
+| [Playing card picture](symbols/Leisure%20Games/playing_card_picture.svg) | [Playing card picture](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/playing_card_picture.svg) | The card tilts. |
+| [Playing cards](symbols/Leisure%20Games/playing_cards.svg) | [Playing cards](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/playing_cards.svg) | The card tilts. |
+| [Playing cards clubs](symbols/Leisure%20Games/playing_cards_clubs.svg) | [Playing cards clubs](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/playing_cards_clubs.svg) | The card tilts. |
+| [Playing cards diamonds](symbols/Leisure%20Games/playing_cards_diamonds.svg) | [Playing cards diamonds](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/playing_cards_diamonds.svg) | The card tilts. |
+| [Playing cards hearts](symbols/Leisure%20Games/playing_cards_hearts.svg) | [Playing cards hearts](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/playing_cards_hearts.svg) | The card tilts. |
+| [Playing cards spades](symbols/Leisure%20Games/playing_cards_spades.svg) | [Playing cards spades](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/playing_cards_spades.svg) | The card tilts. |
 
 ### [Leisure General](symbols/Leisure%20General/)
 
@@ -967,6 +983,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Palm](symbols/Plants%20and%20Trees/palm.svg) | [Palm](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/palm.svg) | The palm sways. |
 | [Passion flower](symbols/Plants%20and%20Trees/passion_flower.svg) | [Passion flower](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/passion_flower.svg) | The petals rotate around the centre. |
 | [Petal](symbols/Plants%20and%20Trees/petal.svg) | [Petal](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/petal.svg) | The arrow points toward a petal. |
+| [Plant](symbols/Plants%20and%20Trees/plant.svg) | [Plant](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/plant.svg) | The leaves sway. |
 
 ### [Religion Festival](symbols/Religion%20Festival/)
 
@@ -1067,6 +1084,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Hot air balloon](symbols/Transport%20Air/hot_air_balloon.svg) | [Hot air balloon](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/hot_air_balloon.svg) | The balloon rises. |
 | [Jet plane](symbols/Transport%20Air/jet_plane.svg) | [Jet plane](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/jet_plane.svg) | The jet flies left. |
 | [Parachute](symbols/Transport%20Air/parachute.svg) | [Parachute](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/parachute.svg) | The parachute descends. |
+| [Plane landing](symbols/Transport%20Air/plane_landing.svg) | [Plane landing](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/plane_landing.svg) | The plane descends toward the runway. |
+| [Plane take off](symbols/Transport%20Air/plane_take_off.svg) | [Plane take off](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/plane_take_off.svg) | The plane climbs away from the runway. |
 
 ### [Transport Road](symbols/Transport%20Road/)
 
@@ -1092,6 +1111,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Motor home](symbols/Transport%20Road/motor_home.svg) | [Motor home](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/motor_home.svg) | The vehicle moves right. |
 | [Motorcycle](symbols/Transport%20Road/motorcycle.svg) | [Motorcycle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/motorcycle.svg) | The vehicle moves right. |
 | [Petrol tanker](symbols/Transport%20Road/petrol_tanker.svg) | [Petrol tanker](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/petrol_tanker.svg) | The tanker drives left. |
+| [Police car](symbols/Transport%20Road/police_car.svg) | [Police car](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/police_car.svg) | The police car drives right. |
 
 ### [Transport Water](symbols/Transport%20Water/)
 
@@ -1168,6 +1188,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Order 2](symbols/Verb/order_2_,_to.svg) | [Order 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/order_2_,_to.svg) | The speech marks appear beside the mouth. |
 | [Paint](symbols/Verb/paint_,_to.svg) | [Paint](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/paint_,_to.svg) | The hand makes a brushstroke. |
 | [Pick up](symbols/Verb/pick_up_,_to.svg) | [Pick up](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/pick_up_,_to.svg) | The arrow points upward. |
+| [Plough](symbols/Verb/plough_,_to.svg) | [Plough](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/plough_,_to.svg) | The tractor moves right. |
 | [Say it again](symbols/Verb/talk_2_,_to.svg) | [Talk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/talk_2_,_to.svg) | Three new dots appear in the speech bubble. |
 
 ### [Work and School Stationery](symbols/Work%20and%20School%20Stationery/)

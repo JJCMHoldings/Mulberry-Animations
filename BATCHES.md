@@ -2619,3 +2619,45 @@ Reviewed 50 symbols from `tomato_slice.svg` through `triangle_right-angled.svg`.
 - `triangle_isosceles.svg`
 - `triangle_obtuse.svg`
 - `triangle_right-angled.svg`
+
+## Batch 65
+
+Reviewed 50 symbols from `triangle_scalene.svg` through `Uranus.svg`. Animated 15 and left 35 still.
+
+### Left still
+
+- `triangle_scalene.svg`
+- `trick_or_treat.svg`
+- `tripod.svg`
+- `trousers.svg`
+- `trowel.svg`
+- `tuna.svg`
+- `turkey_2.svg`
+- `turn_down_heat_,_to.svg`
+- `turn_down_light_,_to.svg`
+- `turn_off_,_to.svg`
+- `turn_off_light_switch_,_to.svg`
+- `turn_on_light_switch_,_to.svg`
+- `turn_up_heat_,_to.svg`
+- `turnip.svg`
+- `tv_drama.svg`
+- `twelve.svg`
+- `twenty.svg`
+- `twenty_five_percent.svg`
+- `two.svg`
+- `two_dots.svg`
+- `two_thirds.svg`
+- `type_,_to.svg`
+- `U.svg`
+- `u_-_lower_case.svg`
+- `ugly.svg`
+- `unbuckle_,_to.svg`
+- `unbutton_,_to.svg`
+- `unbutton_2_,_to.svg`
+- `uncle_maternal.svg`
+- `uncle_paternal.svg`
+- `underarm_hair.svg`
+- `underground_sign.svg`
+- `undress_,_to.svg`
+- `unlock_,_to.svg`
+- `untie_,_to.svg`

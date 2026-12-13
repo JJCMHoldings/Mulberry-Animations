@@ -122,3 +122,46 @@ Reviewed 50 symbols from `baked_beans_2.svg` through `bear.svg`. Animated 8 and 
 - `beanbag.svg`
 - `beans_on_toast.svg`
 - `beansprouts.svg`
+
+## Batch 04
+
+Reviewed 50 symbols from `bed_four_poster.svg` through `bladder_kidneys.svg`. Animated 14 and left 36 still.
+
+### Left still
+
+- `bed_four_poster.svg`
+- `bed_time.svg`
+- `beef.svg`
+- `beer.svg`
+- `beetroot.svg`
+- `behind.svg`
+- `belt.svg`
+- `bench.svg`
+- `bend_,_to.svg`
+- `bend_2_,_to.svg`
+- `bendy.svg`
+- `bendy_1.svg`
+- `berry.svg`
+- `bib.svg`
+- `bicycle.svg`
+- `big_mac_switch.svg`
+- `bikini.svg`
+- `bin_bag.svg`
+- `bin_bags.svg`
+- `bingo.svg`
+- `bingo_marker.svg`
+- `bird_bath.svg`
+- `bird_cage.svg`
+- `bird_feeder.svg`
+- `bird_seed.svg`
+- `birthday_card.svg`
+- `biscuit_chocolate_chip.svg`
+- `biscuits.svg`
+- `bite_,_to.svg`
+- `black.svg`
+- `blackberry.svg`
+- `blackboard.svg`
+- `blackcurrant_juice.svg`
+- `blackcurrants.svg`
+- `bladder.svg`
+- `bladder_kidneys.svg`

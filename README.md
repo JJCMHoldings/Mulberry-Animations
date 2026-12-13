@@ -1,6 +1,6 @@
 # Mulberry Animations
 
-55 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
+69 optional, single-play animations for augmentative and alternative communication (AAC). This is an independent contribution from JJCM Holdings. Feedback from AAC users and the Mulberry community is welcome.
 
 Download and open an SVG in a browser to play it once. Reload to replay. Each file contains editable paths and CSS keyframes. A reduced motion preference leaves the symbol still.
 
@@ -16,6 +16,12 @@ For native apps, [layers.json](layers.json) contains the base and moving SVGs wi
 
 Browse [all animation folders](symbols/) by [Mulberry English categories](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/scripts/data/symbol-info.csv). Each folder appears when its first animation is added.
 
+### [Animal Birds](symbols/Animal%20Birds/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Bird](symbols/Animal%20Birds/bird.svg) | [Bird](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bird.svg) | The bird moves left. |
+
 ### [Animal Features](symbols/Animal%20Features/)
 
 | Symbol | Original | Change |
@@ -27,6 +33,8 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Aquarium](symbols/Animal%20Habitat/aquarium.svg) | [Aquarium](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/aquarium.svg) | The lower fish swims to the left. |
+| [Beehive](symbols/Animal%20Habitat/beehive.svg) | [Beehive](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beehive.svg) | The bee flies higher. |
+| [Bees nest](symbols/Animal%20Habitat/bees_nest.svg) | [Bees nest](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bees_nest.svg) | The bee flies away from the nest. |
 
 ### [Animal Mammal](symbols/Animal%20Mammal/)
 
@@ -44,12 +52,22 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Ant](symbols/Animal%20Spiders%20and%20Insects/ant.svg) | [Ant](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ant.svg) | The ant crawls forward. |
+| [Bee bumble](symbols/Animal%20Spiders%20and%20Insects/bee_bumble.svg) | [Bee bumble](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bee_bumble.svg) | The bee lifts into the air. |
+| [Bee honey](symbols/Animal%20Spiders%20and%20Insects/bee_honey.svg) | [Bee honey](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bee_honey.svg) | The bee lifts into the air. |
+| [Beetle](symbols/Animal%20Spiders%20and%20Insects/beetle.svg) | [Beetle](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beetle.svg) | The beetle crawls forward. |
+
+### [Building Contents](symbols/Building%20Contents/)
+
+| Symbol | Original | Change |
+| --- | --- | --- |
+| [Bell](symbols/Building%20Contents/bell.svg) | [Bell](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/bell.svg) | The bell swings from its handle. |
 
 ### [Celebration Item](symbols/Celebration%20Item/)
 
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Balloon](symbols/Celebration%20Item/balloon.svg) | [Balloon](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/balloon.svg) | The balloon rises. |
+| [Birthday cake](symbols/Celebration%20Item/birthday_cake.svg) | [Birthday cake](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/birthday_cake.svg) | The candle flames dim and brighten. |
 
 ### [Communication Conversation](symbols/Communication%20Conversation/)
 
@@ -65,6 +83,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Around](symbols/Descriptive%20Direction/around.svg) | [Around](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/around.svg) | The arrows circle the green disc. |
 | [Away](symbols/Descriptive%20Direction/away.svg) | [Away](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/away.svg) | The dotted square moves farther away. |
 | [Backwards](symbols/Descriptive%20Direction/backwards.svg) | [Backwards](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/backwards.svg) | The arrow moves backward. |
+| [Begin start](symbols/Descriptive%20Direction/begin_start.svg) | [Begin start](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/begin_start.svg) | The arrow moves out through the opening. |
 | [Finished](symbols/Descriptive%20Direction/finish.svg) | [Finish](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/finish.svg) | The arrow reaches its destination. |
 
 ### [Descriptive Position](symbols/Descriptive%20Position/)
@@ -75,6 +94,10 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [After](symbols/Descriptive%20Position/after.svg) | [After](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/after.svg) | The dotted square moves farther past the line. |
 | [Against](symbols/Descriptive%20Position/against.svg) | [Against](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/against.svg) | The dotted square pulls away and settles against the box. |
 | [Ahead](symbols/Descriptive%20Position/ahead.svg) | [Ahead](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/ahead.svg) | The dotted square moves farther ahead. |
+| [Before](symbols/Descriptive%20Position/before.svg) | [Before](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/before.svg) | The dotted square moves farther before the line. |
+| [Below](symbols/Descriptive%20Position/below.svg) | [Below](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/below.svg) | The dotted square drops below the box. |
+| [Beside next to](symbols/Descriptive%20Position/beside_next_to.svg) | [Beside next to](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beside_next_to.svg) | The dotted square moves out and back beside the box. |
+| [Between](symbols/Descriptive%20Position/between.svg) | [Between](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/between.svg) | The dotted square shifts between the two boxes. |
 
 ### [Descriptive State](symbols/Descriptive%20State/)
 
@@ -116,6 +139,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | Symbol | Original | Change |
 | --- | --- | --- |
 | [Beach](symbols/Holiday%20and%20travel/beach.svg) | [Beach](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beach.svg) | The rays dim and brighten. |
+| [Big wheel](symbols/Holiday%20and%20travel/big_wheel.svg) | [Big wheel](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/big_wheel.svg) | The wheel turns on its stand. |
 
 ### [Leisure Toys](symbols/Leisure%20Toys/)
 

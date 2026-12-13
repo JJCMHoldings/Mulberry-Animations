@@ -69,7 +69,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 
 | Symbol | Original | Change |
 | --- | --- | --- |
-| [Beak](symbols/Animal%20Features/beak.svg) | [Beak](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beak.svg) | The arrow points down at the beak. |
+| [Beak](symbols/Animal%20Features/beak.svg) | [Beak](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/beak.svg) | The arrow dips back toward the beak. |
 | [Feather](symbols/Animal%20Features/feather.svg) | [Feather](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/feather.svg) | The feather turns as it drifts. |
 | [Fin](symbols/Animal%20Features/fin.svg) | [Fin](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/fin.svg) | The arrow points to the fin. |
 | [Horns](symbols/Animal%20Features/horns.svg) | [Horns](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/horns.svg) | The arrow dips toward the horns. |
@@ -710,7 +710,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Clothes small](symbols/Descriptive%20Quantity/clothes_small.svg) | [Clothes small](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/clothes_small.svg) | The arrow rises and dips toward the small shirt. |
 | [Deep](symbols/Descriptive%20Quantity/deep.svg) | [Deep](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/deep.svg) | The arrow moves down into the water. |
 | [Either](symbols/Descriptive%20Quantity/either.svg) | [Either](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/either.svg) | The question and arrows reappear over the choices. |
-| [Empty](symbols/Descriptive%20Quantity/empty.svg) | [Empty](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/empty.svg) | The arrow points to the empty glass. |
+| [Empty](symbols/Descriptive%20Quantity/empty.svg) | [Empty](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/empty.svg) | The arrow highlights the empty glass. |
 | [Every](symbols/Descriptive%20Quantity/every.svg) | [Every](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/every.svg) | The arrows dip toward the three boxes. |
 | [Extra](symbols/Descriptive%20Quantity/extra.svg) | [Extra](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/extra.svg) | The arrow points toward the extra amount. |
 | [Extra 2](symbols/Descriptive%20Quantity/extra_2.svg) | [Extra 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/extra_2.svg) | The arrow points toward the extra amount. |
@@ -730,7 +730,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Same](symbols/Descriptive%20Quantity/same.svg) | [Same](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/same.svg) | The two matching squares appear together. |
 | [Shallow](symbols/Descriptive%20Quantity/shallow.svg) | [Shallow](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/shallow.svg) | The arrow dips toward the shallow water. |
 | [Short 2](symbols/Descriptive%20Quantity/short_2.svg) | [Short 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/short_2.svg) | The arrow highlights the shorter bar. |
-| [Some](symbols/Descriptive%20Quantity/some.svg) | [Some](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/some.svg) | The arrow points to the selected squares. |
+| [Some](symbols/Descriptive%20Quantity/some.svg) | [Some](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/some.svg) | The arrow points back toward the dotted squares. |
 | [Whole](symbols/Descriptive%20Quantity/whole.svg) | [Whole](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/whole.svg) | The arrow goes all the way around the circle. |
 
 ### [Descriptive Shape](symbols/Descriptive%20Shape/)
@@ -1273,7 +1273,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 
 | Symbol | Original | Change |
 | --- | --- | --- |
-| [Permeable](symbols/Science%20Eco/permeable.svg) | [Permeable](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/permeable.svg) | The drops pass through the surface. |
+| [Permeable](symbols/Science%20Eco/permeable.svg) | [Permeable](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/permeable.svg) | The upper drops fall toward the permeable surface. |
 | [Recycle logo](symbols/Science%20Eco/recycle_logo.svg) | [Recycle logo](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/recycle_logo.svg) | The recycling arrows turn together. |
 
 ### [Sport](symbols/Sport/)
@@ -1526,7 +1526,7 @@ Browse [all animation folders](symbols/) by [Mulberry English categories](https:
 | [Trim](symbols/Verb/trim_,_to.svg) | [Trim](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/trim_,_to.svg) | The shears tilt as they trim. |
 | [Trim hedge](symbols/Verb/trim_hedge_,_to.svg) | [Trim hedge](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/trim_hedge_,_to.svg) | The shears tilt as they trim. |
 | [Turn](symbols/Verb/turn_,_to.svg) | [Turn](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/turn_,_to.svg) | The arrow curves around. |
-| [Turn on](symbols/Verb/turn_on_,_to.svg) | [Turn on](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/turn_on_,_to.svg) | The curved arrow shows which way to turn. |
+| [Turn on](symbols/Verb/turn_on_,_to.svg) | [Turn on](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/turn_on_,_to.svg) | The arrow shows which way to turn. |
 | [Turn up light](symbols/Verb/turn_up_light_,_to.svg) | [Turn up light](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/turn_up_light_,_to.svg) | The arrow turns above the control. |
 | [Vomit 2](symbols/Verb/vomit_2_,_to.svg) | [Vomit 2](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/vomit_2_,_to.svg) | The drops fall. |
 | [Walk](symbols/Verb/walk_,_to.svg) | [Walk](https://github.com/mulberrysymbols/mulberry-symbols/blob/fa94a93ca1b5357c0b6e0d9f8a81c426a1dfefdf/EN/walk_,_to.svg) | The walker moves forward. |

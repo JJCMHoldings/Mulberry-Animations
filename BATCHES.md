@@ -2238,3 +2238,38 @@ Reviewed 50 symbols from `screwdriver.svg` through `sharp.svg`. Animated 20 and 
 - `shape_puzzle.svg`
 - `shapes.svg`
 - `shapesorter.svg`
+
+## Batch 56
+
+Reviewed 50 symbols from `sharpen_,_to.svg` through `sink_,_to.svg`. Animated 22 and left 28 still.
+
+### Left still
+
+- `sharpen_,_to.svg`
+- `shave_,_to.svg`
+- `shave_underarm_,_to.svg`
+- `shaving_cream.svg`
+- `shells.svg`
+- `shepherd_1a.svg`
+- `shepherd_1b.svg`
+- `shirt.svg`
+- `shoe_-_ladies.svg`
+- `shoe_-_mans.svg`
+- `shoot_,_to.svg`
+- `shop.svg`
+- `shop_2.svg`
+- `short.svg`
+- `short_hair.svg`
+- `shorts.svg`
+- `show_me_,_to.svg`
+- `shower_1_,_to.svg`
+- `shower_2_,_to.svg`
+- `shower_cap.svg`
+- `shower_gel.svg`
+- `shrimp.svg`
+- `signpost.svg`
+- `silence.svg`
+- `simnel_cake.svg`
+- `single_bed.svg`
+- `sink.svg`
+- `sink_,_to.svg`
